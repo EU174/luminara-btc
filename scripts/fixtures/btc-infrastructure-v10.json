@@ -1,0 +1,424 @@
+{
+  "manifest": "luminara_btc_v1",
+  "target_version": 10,
+  "course": "bitcoin-atlas-v2",
+  "chapters": [
+    "bitcoin-atlas-v2-ch01",
+    "bitcoin-atlas-v2-ch02",
+    "bitcoin-atlas-v2-ch03",
+    "bitcoin-atlas-v2-ch04",
+    "bitcoin-atlas-v2-ch05",
+    "bitcoin-atlas-v2-ch06",
+    "bitcoin-atlas-v2-ch07",
+    "bitcoin-atlas-v2-ch08",
+    "bitcoin-atlas-v2-ch09",
+    "bitcoin-atlas-v2-ch10",
+    "bitcoin-atlas-v2-ch11",
+    "bitcoin-atlas-v2-ch12",
+    "bitcoin-atlas-v2-ch13"
+  ],
+  "previewSceneKeys": [
+    "bitcoin-atlas-v2-ch01:s01",
+    "bitcoin-atlas-v2-ch01:s02",
+    "bitcoin-atlas-v2-ch01:s03",
+    "bitcoin-atlas-v2-ch01:s04",
+    "bitcoin-atlas-v2-ch01:s05",
+    "bitcoin-atlas-v2-ch02:s01",
+    "bitcoin-atlas-v2-ch02:s02",
+    "bitcoin-atlas-v2-ch02:s03",
+    "bitcoin-atlas-v2-ch02:s04",
+    "bitcoin-atlas-v2-ch02:s05"
+  ],
+  "pairs": [
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s01",
+      "source_id": 707,
+      "source_hash": "9b72f5a813a402f061292dc04d4e48bb3e45f91ff51f02975b56f1a08062bccb",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s02",
+      "source_id": 708,
+      "source_hash": "d0014e6d051907f13985d0341f90e38c3855f4f40d7a5c830554ba117ade71e6",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s03",
+      "source_id": 709,
+      "source_hash": "8f6677f37f2fb9957ea3df224ccc9289f910a5a9adf2f21d9800aba38f618fe7",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s04",
+      "source_id": 710,
+      "source_hash": "bb82d28f15b021d5475dedddbb4d07e7f5fcbed11e51d26ff610eb9fe23a5693",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s05",
+      "source_id": 711,
+      "source_hash": "9476153ff0d8f2a2085cd63a7045234c8404d40a18685ac84712f9edaac561aa",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s01",
+      "source_id": 712,
+      "source_hash": "ab568a1fedb0eed37ed9b8031fd64dd6c4f051752715c9ac4637f19b113e3d6b",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s02",
+      "source_id": 713,
+      "source_hash": "53657efb38b0cade01000d1d441f4c3de21667ba013a87e59bc7680923c03e80",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s03",
+      "source_id": 714,
+      "source_hash": "8b75b032f7b19e0bf7c901f574366dcea091b083991af94835f4bdc03f47d195",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s04",
+      "source_id": 715,
+      "source_hash": "37064342505daaccf75e0fb466f95687a7e38a9f7bbd765894cfaa6e37e2cd38",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s05",
+      "source_id": 716,
+      "source_hash": "e76af4cbbbf78314a647438a0797e575ec850fafa0a8a407840826614a68d7ae",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s01",
+      "source_id": 717,
+      "source_hash": "4ebaf47b8bd668d9f6f38f94f105cac70a20e070c57d9804f54ddb885cb4092c",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s02",
+      "source_id": 718,
+      "source_hash": "9d80983b2a905bed067c0bdc7d54fa3e19fba598c639bed771b027117c58bb75",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s03",
+      "source_id": 719,
+      "source_hash": "a73a279de69caa4be734684cf5248104f0c400ac4f0a02271e93b22dc61b50a0",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s04",
+      "source_id": 720,
+      "source_hash": "f15e292cc90cbef3236c837e43404e67b5c1ec8af06ed8fe7c5cf31b02fd8b60",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s05",
+      "source_id": 721,
+      "source_hash": "85840b016763622f94704efdf362b946e0531fe5a6c0d6736ef480b4e8b7b60c",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s01",
+      "source_id": 722,
+      "source_hash": "32d50c877451b7d21ba645b611e4c7b2fa4fa99e226c4bfc9726795c69e8bab6",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s02",
+      "source_id": 723,
+      "source_hash": "29fcbd21bb5d578e2d73bcba9df89f8d722b6f3fb7b2f9879d609a60e14dd1aa",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s03",
+      "source_id": 724,
+      "source_hash": "42b1805d9cd27837b298ec169515b9a5258792627bb5457d36c4e836bfc119a1",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s04",
+      "source_id": 725,
+      "source_hash": "d1ebfc88eb6ddd97545b10c272266db22b38d3217e74d5695fd9ade0098913e0",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s05",
+      "source_id": 726,
+      "source_hash": "a485a3eb0ea84e570305c6c25c8cab489d6d7cba701cb05cfea7c5b67c1dbd91",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s01",
+      "source_id": 727,
+      "source_hash": "07641871fa90c123065fec2af387d15fc4208ef56f62e5c6aeae952a9412d45a",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s02",
+      "source_id": 728,
+      "source_hash": "2c93ef090ba38474648646814ee06139e70187cdf7fa4caa50c38ccdf513a369",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s03",
+      "source_id": 729,
+      "source_hash": "3740b5b3061d00698c6e85fc0b40d5035a85f2421724350b6da4f18c25a6b101",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s04",
+      "source_id": 730,
+      "source_hash": "f49fe4312621287de78764e5d80d149353d99b70b860fd45cbdff3ca1c14f7c8",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s05",
+      "source_id": 731,
+      "source_hash": "24bce0052696e5f4dbd9df3cff9d8414dbde4975f1075c92ecb3fc0b590b1e31",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s01",
+      "source_id": 732,
+      "source_hash": "5cbeaa933a027084e5fec36872b87fb8bf39769eb209bfe097e4ffb579681bf9",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s02",
+      "source_id": 733,
+      "source_hash": "cc9f42cc14bcac8ed08016e89abcb0e10d7758af827f2a09fa46ef0a09a622c3",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s03",
+      "source_id": 734,
+      "source_hash": "e288dab46e290cb50ad10e5a479766fe0aa4767c8c6ada9f735e2f468282a31f",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s04",
+      "source_id": 735,
+      "source_hash": "4dd6a6b78a59cd551937c97f9fee84a6004166fdef5bee1e28b86b45bf4bb1ba",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s05",
+      "source_id": 736,
+      "source_hash": "d0acf971bbcf70a4888737ea9f6ed896e3b1769d4ad6bd3cc60afeb6fbcd1fff",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s01",
+      "source_id": 737,
+      "source_hash": "5ef15b1ab49b1b04ada1b3f87d05d08630650112719d0739740b068a4b89a77e",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s02",
+      "source_id": 738,
+      "source_hash": "88cbd4d2b74dd7e03a7bfa4dca25dcdf68acf234093d317804a213bdf680fc72",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s03",
+      "source_id": 739,
+      "source_hash": "470b593d59f2118a556e5c4e64ce2a2dd1fda69919bbef5e03cc33776eb8386f",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s04",
+      "source_id": 740,
+      "source_hash": "ab5868b59359808116804db236e99a6495ca50eab5eb76d73011aaed23bd0e12",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s05",
+      "source_id": 741,
+      "source_hash": "3f6b9555d041aa10136c201d911854396150bff57f332f275bba13b059e99cd2",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s01",
+      "source_id": 742,
+      "source_hash": "0a6981cf32b1ae1a9979d3e23cf3ffa0e6a9f9945cd94217ca390ff3ff00bea1",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s02",
+      "source_id": 743,
+      "source_hash": "f1ce806a675539a2fd29d203e12e15467b27a387643135ff6b1619bedf141253",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s03",
+      "source_id": 744,
+      "source_hash": "ff44d6a5fa4b16e03c497f0a78e393b338d096a609d675c809dff2b252c1c4c1",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s04",
+      "source_id": 745,
+      "source_hash": "4d5ca4db959ac71a2423afb72653f459b16da73dec72b5b9186a99c28feae1fb",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s05",
+      "source_id": 746,
+      "source_hash": "04d3c7f2a445ce1509de9e99d9d8c419e57219b2a61ae70ba49e0cf0d1d475ca",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s01",
+      "source_id": 747,
+      "source_hash": "6a66fa188c5397bf000febe321de8d131b829b54b1130128194a6d942885d90e",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s02",
+      "source_id": 748,
+      "source_hash": "4dcb908455c5d0f50b39893e274eb2816bc716ce4501776548c9bc84187cc5d2",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s03",
+      "source_id": 749,
+      "source_hash": "84f24dab1afddd5fe53e3c8d45fcfe6d1963a509a212c61d4713f2cd1fec28ae",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s04",
+      "source_id": 750,
+      "source_hash": "5537136fe2170726113707001abf8bb037072b5240d079dabae185248ce55f8d",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s05",
+      "source_id": 751,
+      "source_hash": "999bec51ccaf65e16d981d42460012b36d2a7efc55b2e2d517e75750fb034e07",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s01",
+      "source_id": 752,
+      "source_hash": "4181f4790429bc57e6d0ea4e1263198529eeed9cfd384ab129a257166f0049c1",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s02",
+      "source_id": 753,
+      "source_hash": "013e591b5a5ff2fe916230235aa6ec9295ae474c4060e35578b390a7752a99d8",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s03",
+      "source_id": 754,
+      "source_hash": "35f718af99232beedc99b067aa446dd7cfaaa4e5ce101e429018981678dca1ef",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s04",
+      "source_id": 755,
+      "source_hash": "073eb0083d919982ae0a936949dfa74bb7a6c983017e7b9dcd3d51b3fd702574",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s05",
+      "source_id": 756,
+      "source_hash": "966550aaddb0530ecdad0521d5145ae237ea3a0694540c8385c2a2117e806124",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s01",
+      "source_id": 757,
+      "source_hash": "3882dc83c6527279314bff0afba7a4aec86348544bee87bc99d5bbc2c3b721de",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s02",
+      "source_id": 758,
+      "source_hash": "d73a1282ae8a77b806cd6af83f0a92751d4a2b985d8917172e1febb1e83e48d5",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s03",
+      "source_id": 759,
+      "source_hash": "ce780df02e036508e55009e8ac51e287385a4138933e11e87c9cced22f3d400d",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s04",
+      "source_id": 760,
+      "source_hash": "1494ba141afa9af0a0aa9730fa7d2677e3f216908a7ca5f51ca5d42fac5bd991",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s05",
+      "source_id": 761,
+      "source_hash": "91246de0b0836735907273d1307d5a7e0715429c005408082b5f8913e5daccba",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s01",
+      "source_id": 762,
+      "source_hash": "2d22812eacd68ff5d85b4cefa01733b6567814b7cfb5a21ddd0f55524be43a29",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s02",
+      "source_id": 763,
+      "source_hash": "43a3b4f17fe4483de4241b7edcdb51547972f5b39a639df4c6d4974c7f9c4f59",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s03",
+      "source_id": 764,
+      "source_hash": "80de657335c007796835e4f5e17254bd2cc51dc951857195e756850c8459be14",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s04",
+      "source_id": 765,
+      "source_hash": "a64d219e6599356992ddd7cde73adbccf78aa389a7c3bd260cdc3a32910be07e",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s05",
+      "source_id": 766,
+      "source_hash": "ed916f1a7ff7d14c64834659df3c97209135a067997dee650b6a1f3355f5c49b",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s01",
+      "source_id": 767,
+      "source_hash": "a52b887c6d24849db677ab48c0a028e0b4f1faee94528307c9d5225a859fd2cb",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s02",
+      "source_id": 768,
+      "source_hash": "db5b56375ebb9b2a2c89dc74530e11159421141e30dc893909975227d4109c16",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s03",
+      "source_id": 769,
+      "source_hash": "df7d22eb8b0564537d1eb4bf50dbe86588726fc17b39a315620dce675d7f4591",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s04",
+      "source_id": 770,
+      "source_hash": "96c43987ea927b0c60ed8d13c6d48cc54f788cccc1e0259b02aa36f140316fa0",
+      "chunk": "btc-infrastructure-editorial-v2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s05",
+      "source_id": 771,
+      "source_hash": "e0a78b31626a9b34eebbc1cb57227e4749cb6f62be75ff7ad3e9b82d960e83c0",
+      "chunk": "btc-infrastructure-editorial-v2"
+    }
+  ]
+}

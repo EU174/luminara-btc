@@ -6,9 +6,9 @@ teams.
 
 ## Status
 
-**Pre-alpha · public audit snapshot for hosted BTC v2.15 · content manifest v9**
+**Pre-alpha · public audit snapshot for hosted BTC v2.16 · content manifest v10**
 
-The hosted BTC release is **v2.15**, verified on 13 November 2026 at
+The hosted BTC release is **v2.16**, verified on 28 November 2026 at
 [luminarabtc.academy](https://luminarabtc.academy/atlas). This public source snapshot
 is prepared separately; it does not contain the full hosted runtime. Current
 snapshot metadata is recorded in [PUBLIC-SNAPSHOT.json](PUBLIC-SNAPSHOT.json).
@@ -27,7 +27,7 @@ credentials, database exports, or source history from the main Luminara product.
 The planned learning surface includes:
 
 - Foundations;
-- the Bitcoin ecosystem and future Bitcoin-focused courses;
+- the Bitcoin ecosystem, including Bitcoin Atlas and Bitcoin Infrastructure;
 - artificial intelligence;
 - privacy-preserving learning progress and exercises;
 - lightweight materials for slow or unreliable internet connections.
@@ -40,7 +40,7 @@ material outside the BTC product. Their presence is provenance, not an available
 course or an endorsement.
 
 The active catalogue is defined by the versioned, server-owned
-[`luminara_btc_v1` manifest, version 9](src/lib/btc-content-manifest.js):
+[`luminara_btc_v1` manifest, version 10](src/lib/btc-content-manifest.js):
 **Foundations, the Bitcoin ecosystem, and AI**. Exact course membership, explicit
 lesson ownership, and exact scene-key exclusions are applied before content is
 returned by the server. Excluded material remains in the shared CMS; it is not
@@ -50,31 +50,31 @@ BTC-specific editorial versions are described below.
 
 Exclusions are intentionally public so reviewers can inspect the product boundary.
 The identifier-only test fixture records 252 scene identities from the previous
-catalogue: version 9 retains 127 and excludes 125. It contains no lesson bodies,
-account data, credentials, or operational database dump. Historical content-review
+catalogue. Of those, 127 remain available and 125 remain excluded. Version 10
+adds 65 scenes from Bitcoin Infrastructure. The fixture contains no lesson
+bodies, account data, credentials, or operational database dump. Historical content-review
 evidence is retained separately from the evidence for the active catalogue;
 catalogue membership does not certify translation quality, rights, or launch readiness.
 
 ### BTC scene editions (OS-0b)
 
-Manifest v9 declares **40 exact scene replacements**: the original `ck`, source
-row ID, SHA-256 `source_hash`, and editorial chunk for each reviewed BTC version.
-The metadata-only [review fixture](scripts/fixtures/btc-scene-overrides-v9.json)
-contains the same accepted pairs. These replacements preserve the 127-scene
-catalogue; they do not add or delete lessons.
+Manifest v10 declares **105 exact BTC scene editions**. Each entry records the
+original `ck`, source row ID, SHA-256 `source_hash`, and editorial chunk. The
+metadata-only review fixtures record the [40 earlier editions](scripts/fixtures/btc-scene-overrides-v9.json)
+and the [65 new course editions](scripts/fixtures/btc-infrastructure-v10.json).
 
 On the hosted BTC site, the separate `lum_scenes_btc` collection holds one BTC
 version per `ck`; shared originals remain in `lum_scenes`. The server selects the
 whole BTC version under the original lesson key and URL, retaining slug and
 progress identities. A declared version that is missing, invalid, or unpublished
 fails closed without falling back to the original. AI material is unchanged,
-and Bitcoin chapter 12 remains outside the replacement table and excluded.
+and chapter 12 of the original Bitcoin Atlas remains excluded.
 
 The same manifest records eight internal map substitutions:
 `preinternet.{ru,en,uk,kk,uz,es,fr,hy}.html` → the corresponding `*.btc.html`.
 The original map URLs are preserved; `economy.ru.html` remains 404.
 
-This public snapshot publishes the v9 declarations for audit. Its lightweight
+This public snapshot publishes the v10 declarations for audit. Its lightweight
 content handlers read `lum_scenes`; the hosted override resolver, separate CMS
 collection, and replacement map payloads belong to the hosted runtime. A
 deployment from this snapshot needs that integration to serve the declared BTC
@@ -89,10 +89,21 @@ client is separate from the hosted application's full interface. Updating this
 snapshot does not deploy the hosted service or establish which artifact is running
 there. See [the content boundary](docs/ai/CONTENT-BOUNDARY.md) for local checks.
 
-The hosted BTC service has a 71-scene anonymous preview. A learner session or a
-personal reviewer link opens the 127-scene catalogue; these access modes are not
-payment requirements. All available BTC reading levels, including Deep and
-Academic, are free. The BTC profile has no subscription or payment routes.
+The hosted BTC service has an 81-scene anonymous preview. A learner session or
+a personal reviewer link opens the full 192-scene catalogue. All available BTC
+reading levels, including Deep and Academic where offered, are free. The BTC
+profile has no subscription or payment routes.
+
+### Bitcoin Infrastructure
+
+[Bitcoin Infrastructure](https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2&g=ecosystems)
+is the second Bitcoin course, with 13 chapters and 65 scenes in Russian,
+English, Ukrainian, Kazakh, Uzbek, Spanish, French, and Armenian. It covers
+transactions and Script, self-custody, privacy, mining, Bitcoin Core governance,
+quantum risk, second layers and their exit conditions, payment verification,
+and operating and recovering your own infrastructure. The first two chapters
+include 10 scenes available without signing in. The course is available on the
+hosted site. The public repository carries its manifest and edition metadata.
 
 ## OpenSats application scope
 
@@ -147,9 +158,9 @@ the same or a compatible licence. Full terms:
 Production configuration, user data, wallet identifiers, credentials,
 and operational database dumps are never committed to this repository.
 
-## Hosted release v2.15 and this public snapshot
+## Hosted release history and this public snapshot
 
-The hosted BTC release v2.15 preserves manifest v9 and its 40 exact scene
+The hosted BTC release v2.15 used manifest v9 and its 40 exact scene
 variants, including web2:6.
 Four Web30 interactive editions have complete Russian and English payloads;
 the display title of web30:0 is localized in eight languages after raw version
@@ -167,7 +178,7 @@ and exposes repeat copy for eligible reviewer links. Those full hosted UI and
 reviewer implementations are not supplied by this lightweight audit snapshot.
 
 The educational export in `content/scenes/` reflects the accepted v9 CMS snapshot
-of 13 November 2026, used unchanged by v2.15. It contains 63 Foundations scenes and
+of 13 November 2026. It contains 63 Foundations scenes and
 11 Bitcoin Atlas chapters. No missing translation or reading level is invented,
 and inclusion does not certify third-party rights or completion of native-language review.
 The [initial export record](EXPORT-PROVENANCE.json) remains historical evidence

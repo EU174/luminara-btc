@@ -204,12 +204,34 @@ ACTIVE_SOURCE_GROUPS.push({
   review: reviewUnverified(),
 });
 
+ACTIVE_SOURCE_GROUPS.push({
+  id: 'bitcoin-infrastructure-public-evidence-pending',
+  courseIds: ['bitcoin-atlas-v2'],
+  provenance: 'manifest-v10-hosted-course',
+  packageAudit: {
+    status: 'unverified',
+    evidenceRef: 'public-course-export-review-required:bitcoin-atlas-v2',
+    note: 'The hosted course is described in README. This snapshot carries its manifest metadata.',
+  },
+  localeCoverage: localeMap((locale) => localeEvidence({
+    availability: 'unverified',
+    unitsExpected: 65,
+    fallback: fallbackFor(locale),
+    evidenceRef: `public-course-export-review-required:bitcoin-atlas-v2:${locale}`,
+  })),
+  rights: {
+    status: 'unverified', rightsBasis: 'unverified', licenseId: null,
+    evidenceRefs: ['public-course-export-review-required:bitcoin-atlas-v2'],
+  },
+  review: reviewUnverified(),
+});
+
 export const BTC_CONTENT_EVIDENCE = deepFreeze({
   evidenceId: BTC_CONTENT_EVIDENCE_ID,
   version: BTC_CONTENT_EVIDENCE_VERSION,
   siteProfile: 'luminara_btc',
   auditedAt: '2026-08-16',
-  scopeUpdatedAt: '2026-11-07',
+  scopeUpdatedAt: '2026-11-28',
   manifestVersion: BTC_CONTENT_MANIFEST.version,
   scopeNote: 'Manifest membership and override declarations do not re-audit historical package unit counts, translations or rights evidence.',
   requestedLocales: [...BTC_CONTENT_LOCALES],

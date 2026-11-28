@@ -13,6 +13,8 @@ import {
   APPROVED_SECTION_IDS,
   BTC_CONTENT_MANIFEST as MANIFEST,
   BTC_SCENE_OVERRIDE_PAIRS, BTC_MAP_OVERRIDES, sceneOverrideForCk,
+  BTC_INFRASTRUCTURE_COURSE_ID, BTC_INFRASTRUCTURE_CHAPTER_IDS, BTC_INFRASTRUCTURE_PREVIEW_KEYS,
+  courseIdForTopic, isApprovedScene,
   isApprovedCourseId,
   isApprovedSectionId,
   publicManifestView,
@@ -24,7 +26,7 @@ const read = (file) => readFileSync(join(ROOT, file), 'utf8');
 
 // ── 1. exact identity, version and access policy ─────────────────────────────
 assert.equal(MANIFEST.manifestId, 'luminara_btc_v1', 'stable manifest identity');
-assert.equal(MANIFEST.version, 9, 'explicit reviewable version');
+assert.equal(MANIFEST.version, 10, 'explicit reviewable version');
 assert.equal(MANIFEST.siteProfile, 'luminara_btc', 'site profile');
 assert.equal(MANIFEST.siteId, 'luminara-btc', 'site id');
 assert.equal(MANIFEST.accessPolicy, 'free', 'approved content is free/noncommercial');
@@ -57,7 +59,7 @@ const coursesOf = (sectionId) => MANIFEST.sections
 assert.deepEqual(coursesOf('foundations'), [
   'preinternet', 'web1', 'web2', 'social', 'web30', 'economy', 'kripto-yasli',
 ], 'foundations catalogue order');
-assert.deepEqual(coursesOf('bitcoin'), ['bitcoin-atlas'], 'bitcoin ecosystem catalogue');
+assert.deepEqual(coursesOf('bitcoin'), ['bitcoin-atlas', 'bitcoin-atlas-v2'], 'bitcoin ecosystem catalogue');
 assert.deepEqual(coursesOf('ai'), ['ai', 'ai-open-stack', 'ai-production'], 'ai industry');
 // The Bitcoin section is a catalogue, not a single hardcoded field.
 const bitcoinSection = MANIFEST.sections.find((section) => section.id === 'bitcoin');
@@ -69,7 +71,7 @@ assert.equal(/bitcoinCourse/.test(read('src/lib/btc-content-manifest.js')), fals
 // ── 4. every approved id is allowed ──────────────────────────────────────────
 const APPROVED = [
   'preinternet', 'web1', 'web2', 'social', 'web30', 'economy',
-  'kripto-yasli', 'bitcoin-atlas', 'ai', 'ai-open-stack', 'ai-production',
+  'kripto-yasli', 'bitcoin-atlas', 'bitcoin-atlas-v2', 'ai', 'ai-open-stack', 'ai-production',
 ];
 assert.deepEqual(APPROVED_COURSE_IDS, APPROVED, 'the ordered approved set is exact');
 for (const id of APPROVED) {
@@ -134,20 +136,51 @@ for (const [label, [from, to]] of Object.entries(mutations)) {
   assert.ok(threw, `a manifest with a ${label} must fail at construction`);
 }
 
-// OS-0b v9: the approved package is an independent, metadata-only review fixture.
+// OS-0b and Bitcoin Infrastructure use separate metadata-only review fixtures.
 const overrides = JSON.parse(read('scripts/fixtures/btc-scene-overrides-v9.json'));
 assert.equal(overrides.manifest, MANIFEST.manifestId);
-assert.equal(overrides.target_version, MANIFEST.version);
-assert.deepEqual(BTC_SCENE_OVERRIDE_PAIRS, overrides.pairs, 'all 40 accepted ck/id/hash/chunk pairs');
-assert.equal(BTC_SCENE_OVERRIDE_PAIRS.length, 40);
-assert.equal(new Set(BTC_SCENE_OVERRIDE_PAIRS.map(p => p.ck)).size, 40);
+assert.equal(overrides.target_version, 9);
+assert.equal(overrides.pairs.length, 40);
+const infrastructure = JSON.parse(read('scripts/fixtures/btc-infrastructure-v10.json'));
+assert.equal(infrastructure.manifest, MANIFEST.manifestId);
+assert.equal(infrastructure.target_version, MANIFEST.version);
+assert.equal(infrastructure.pairs.length, 65);
+assert.deepEqual(BTC_SCENE_OVERRIDE_PAIRS, [...overrides.pairs, ...infrastructure.pairs],
+  'all 105 accepted ck/id/hash/chunk pairs');
+assert.equal(new Set(BTC_SCENE_OVERRIDE_PAIRS.map(p => p.ck)).size, 105);
 const identities = new Map(JSON.parse(read('scripts/fixtures/btc-os0-scenes.json')).scenes.map(([id,ck]) => [ck,id]));
+for (const pair of infrastructure.pairs) {
+  assert.equal(identities.has(pair.ck), false, 'no collision with historical identifiers');
+  assert.deepEqual(Object.keys(pair).sort(), ['chunk', 'ck', 'source_hash', 'source_id']);
+  identities.set(pair.ck, pair.source_id);
+}
+assert.equal(infrastructure.course, BTC_INFRASTRUCTURE_COURSE_ID);
+assert.deepEqual(MANIFEST.chapteredCourses, [infrastructure.course]);
+assert.deepEqual(BTC_INFRASTRUCTURE_CHAPTER_IDS, infrastructure.chapters);
+assert.equal(infrastructure.chapters.length, 13);
+assert.deepEqual(BTC_INFRASTRUCTURE_PREVIEW_KEYS, infrastructure.previewSceneKeys);
+const byChapter = (topic) => infrastructure.pairs.filter(pair => pair.ck.split(':')[0] === topic);
+assert.deepEqual(infrastructure.previewSceneKeys,
+  infrastructure.chapters.slice(0, 2).flatMap(topic => byChapter(topic).map(pair => pair.ck)));
+assert.equal(infrastructure.previewSceneKeys.length, 10);
+for (const topic of infrastructure.chapters) {
+  assert.equal(courseIdForTopic(topic), infrastructure.course);
+  assert.equal(byChapter(topic).length, 5);
+  for (const pair of byChapter(topic)) {
+    assert.ok(isApprovedScene(pair.ck, topic));
+    assert.equal(isApprovedScene(pair.ck, 'bitcoin-atlas'), false);
+  }
+  assert.equal(isApprovedScene(topic + ':s06', topic), false);
+}
+assert.equal(courseIdForTopic('bitcoin-atlas-v2-ch14'), null);
+assert.equal(isApprovedScene('bitcoin-atlas-v2-ch01:s01', 'bitcoin-atlas-v2-ch02'), false);
+assert.equal(isApprovedScene('bitcoin-atlas-v2:1', infrastructure.course), false);
 for (const pair of BTC_SCENE_OVERRIDE_PAIRS) {
   assert.equal(identities.get(pair.ck), pair.source_id, pair.ck + ': source identity unchanged');
   assert.equal(sceneOverrideForCk(pair.ck), pair);
   assert.ok(Object.isFrozen(pair));
   assert.match(pair.source_hash, /^[a-f0-9]{64}$/);
-  assert.ok(!pair.ck.startsWith('ai') && !pair.ck.includes('ch12'));
+  assert.ok(!pair.ck.startsWith('ai') && pair.ck !== 'bitcoin-atlas:12-bitcoin-atlas-ch12');
 }
 assert.equal(BTC_SCENE_OVERRIDE_PAIRS.filter(p => p.ck.startsWith('bitcoin-atlas:')).length, 11);
 for (const key of ['unknown:0', 'constructor', '__proto__', null, {ck: overrides.pairs[0].ck}]) {
@@ -157,7 +190,7 @@ const mapPairs = Object.fromEntries(['ru','en','uk','kk','uz','es','fr','hy']
   .map(locale => [`/maps/preinternet.${locale}.html`, `/maps/preinternet.${locale}.btc.html`]));
 assert.deepEqual(BTC_MAP_OVERRIDES, mapPairs, 'eight exact hosted map substitutions');
 assert.equal(Object.hasOwn(BTC_MAP_OVERRIDES, '/maps/economy.ru.html'), false);
-assert.deepEqual(MANIFEST.sceneOverrides, overrides.pairs);
+assert.deepEqual(MANIFEST.sceneOverrides, [...overrides.pairs, ...infrastructure.pairs]);
 assert.deepEqual(MANIFEST.mapOverrides, mapPairs);
 assert.ok(Object.isFrozen(BTC_SCENE_OVERRIDE_PAIRS));
 assert.ok(Object.isFrozen(BTC_MAP_OVERRIDES));

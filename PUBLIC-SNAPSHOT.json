@@ -1,19 +1,25 @@
 {
   "schema": "luminara_btc_public_snapshot_v1",
-  "preparedOn": "2026-11-13",
+  "preparedOn": "2026-11-28",
   "repository": "EU174/luminara-btc",
-  "preparedFromPublicMain": "a071e069895b40e28b1b947400fe32b190f720fa",
+  "preparedFromPublicMain": "6e021b33719516c66e239455a05722b8f6c36cc9",
   "publicationIsSeparate": true,
   "hostedReference": {
     "url": "https://luminarabtc.academy/atlas",
-    "release": "v2.15",
-    "verifiedOn": "2026-11-13",
-    "manifestVersion": 9,
-    "exactSceneOverrides": 40,
+    "release": "v2.16",
+    "verifiedOn": "2026-11-28",
+    "manifestVersion": 10,
+    "exactSceneOverrides": 105,
     "mapOverrides": 8,
-    "visibleScenes": 127,
-    "anonymousPreviewScenes": 71,
-    "hiddenScenes": 125
+    "visibleScenes": 192,
+    "anonymousPreviewScenes": 81,
+    "hiddenScenes": 125,
+    "bitcoinInfrastructure": {
+      "courseId": "bitcoin-atlas-v2",
+      "chapters": 13,
+      "scenes": 65,
+      "anonymousPreviewScenes": 10
+    }
   },
   "educationalExport": {
     "index": "content/index.json",
@@ -39,6 +45,7 @@
   ],
   "historyRewrite": false,
   "notIncluded": [
+    "Bitcoin Infrastructure lesson bodies and hosted CMS data",
     "Full hosted resolver and protected-media integration",
     "Full hosted interface and reviewer administration",
     "Production configuration and credentials",

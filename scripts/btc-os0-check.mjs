@@ -23,8 +23,8 @@ assert.equal(rows.length, 252);
 assert.equal(hidden.length, 125);
 assert.equal(visible.length, 127);
 assert.deepEqual(BTC_CONTENT_MANIFEST.excludedSceneKeys, hiddenKeys);
-assert.equal(BTC_CONTENT_MANIFEST.version, 9);
-assert.equal(BTC_CONTENT_POLICY.cacheNamespace, 'luminara_btc|luminara_btc_v1|v9');
+assert.equal(BTC_CONTENT_MANIFEST.version, 10);
+assert.equal(BTC_CONTENT_POLICY.cacheNamespace, 'luminara_btc|luminara_btc_v1|v10');
 for (const row of rows) assert.equal(allowsScene(BTC_CONTENT_POLICY, row), visible.includes(row), row.ck);
 assert.equal(visible.filter(row => ['ai', 'ai-open-stack', 'ai-production'].includes(row.topic_key)).length, 53);
 const topics = [...new Set(rows.map(row => row.topic_key))].map(key => ({ key, title: { en: key }, status: 'published' }));
@@ -71,7 +71,9 @@ try {
   for (const row of hidden) for (const suffix of ['', '/level/deep', '/level/academic']) {
     assert.equal((await send(`/api/v1/content/scene/${encodeURIComponent(row.ck)}${suffix}`)).statusCode, 404, row.ck);
   }
-  for (const key of Object.keys(BTC_TOPIC_OWNERS)) assert.equal((await send(`/api/v1/content/topic/${key}`)).statusCode, 200, key);
+  for (const key of Object.keys(BTC_TOPIC_OWNERS).filter(key => BTC_TOPIC_OWNERS[key] === 'kripto-yasli')) {
+    assert.equal((await send(`/api/v1/content/topic/${key}`)).statusCode, 200, key);
+  }
   for (const row of visible) assert.equal((await send(`/api/v1/content/scene/${encodeURIComponent(row.ck)}`)).statusCode, 200, row.ck);
   for (const topic of ['web3','netocracy']) assert.equal((await send(`/api/v1/quiz?topic=${topic}`)).statusCode, 404);
   const economy = await send('/api/v1/quiz?topic=economy');
@@ -124,4 +126,4 @@ const direction = readme.split('## Product direction')[1].split('\n## ')[0];
 assert.ok(!/trading/i.test(direction));
 assert.match(readme, /grew out of the broader Luminara/);
 assert.match(readme, /Exclusions are intentionally public/);
-console.log('Public OS-0 v9: OK — 125 hidden / 127 retained, topic ownership, direct API/levels, quizzes/maps and shipped client');
+console.log('Public OS-0 under v10: OK — historical 125 hidden / 127 retained, topic ownership, direct API/levels, quizzes/maps and shipped client');

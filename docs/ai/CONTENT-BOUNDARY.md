@@ -2,22 +2,23 @@
 scope: btc-content-boundary
 status: canonical
 owner: engineering
-last_verified: 2026-11-13
+last_verified: 2026-11-28
 ---
 
 # Versioned BTC catalogue boundary
 
 `src/lib/btc-content-manifest.js` is the authoritative, immutable membership
-contract. Version 9 contains three sections and eleven courses. Child lesson IDs
+contract. Version 10 contains three sections and twelve courses. Child lesson IDs
 resolve only through `topicOwners`; individual exclusions use exact canonical
 scene keys. Course membership never overrides a scene exclusion. Wildcards,
 prefix-based ownership, CMS group names and request flags cannot grant membership.
 
-Version 9 also publishes forty exact `sceneOverrides` pairs and eight
-`mapOverrides` entries. Source IDs and hashes are review commitments, not CMS
+Version 10 publishes 105 exact `sceneOverrides` pairs and eight `mapOverrides`
+entries. It preserves 40 earlier pairs and adds the 65 scene identities of
+Bitcoin Infrastructure under 13 exact chapter topics. Source IDs and hashes are review commitments, not CMS
 credentials. The hosted runtime selects whole versions from `lum_scenes_btc`
 under original lesson keys and URLs, with no fallback for an invalid declared
-version. AI and chapter 12 are absent from the replacement table;
+version. AI and chapter 12 of the original Bitcoin Atlas are absent from the replacement table;
 `economy.ru.html` remains denied.
 
 The lightweight handlers distributed in this audit snapshot read `lum_scenes`.
@@ -49,6 +50,7 @@ explicitly unverified and keep the publication gate blocked.
 
 Run `npm ci`, `npm test`, and `git diff --check`. The OS-0 suite uses synthetic
 prose and an identifier-only fixture to verify 125 excluded and 127 retained
-scenes, exact membership, direct API denial, quiz filtering, map refusal and the
-shipped lightweight client. It does not certify a hosted deployment, current CMS
+scenes in the historical 252-scene inventory, exact membership, direct API
+denial, quiz filtering, map refusal and the shipped lightweight client. The
+manifest test checks the 65 additional scene pairs and their chapter ownership. It does not certify a hosted deployment, current CMS
 inventory, translation quality, or production-interface parity.
