@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch06&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch06:s02",
+  "topic_key": "bitcoin-atlas-v2-ch06",
+  "sort": 2,
+  "title": {
+    "ru": "Оценки ресурсов квантовой атаки",
+    "en": "Resource estimates for a quantum attack",
+    "uk": "Resource estimates for a quantum attack",
+    "kk": "Кванттық шабуылға арналған ресурстарды бағалау",
+    "uz": "Kvant hujumi uchun resurs taxminlari",
+    "es": "Estimaciones de recursos para un ataque cuántico",
+    "fr": "Estimations des ressources pour une attaque quantique",
+    "hy": "Ռեսուրսների գնահատումներ քվանտային հարձակման համար"
+  },
+  "body": {
+    "ru": "## Оценки ресурсов квантовой атаки\n\nВ работе Google Research 2026 года рассматривается вычисление дискретного логарифма на secp256k1. Авторы приводят варианты с не более чем 1 200 логическими кубитами и 90 млн вентилей Toffoli либо 1 450 логическими кубитами и 70 млн таких вентилей.\n\nЛогический кубит не равен физическому элементу готового процессора. Для практической атаки нужны коррекция ошибок, достаточная точность операций, связность и время выполнения. Оценка алгоритма при заданных предположениях не является демонстрацией взлома кошелька.\n\nСравнение оценок разных исследований требует одинаковых предположений об архитектуре и ошибках. Поэтому краткая фраза «требуется в двадцать раз меньше кубитов» без указания базовой оценки может вводить в заблуждение.\n\nВывод для курса — следить за проверяемыми исследованиями и ограничениями моделей, не превращая их в точную дату появления опасной машины. Обновление Bitcoin потребует технической проверки и согласования, а не реакции на один тревожный заголовок.\n",
+    "en": "## Resource estimates for a quantum attack\n\nA 2026 Google Research paper examines the secp256k1 discrete-logarithm problem. Its authors describe variants using at most 1,200 logical qubits and 90 million Toffoli gates, or 1,450 logical qubits and 70 million such gates.\n\nA logical qubit is not a physical component in an available processor. A practical attack also needs error correction, operation fidelity, connectivity and execution time. An algorithmic estimate under assumptions is not a demonstrated wallet compromise.\n\nComparing studies requires comparable architecture and error assumptions. Saying “twenty times fewer qubits” without identifying the baseline can mislead.\n\nFollow checkable research and model limitations rather than infer an exact arrival date for a dangerous machine. Bitcoin upgrades need technical review and agreement, not a reaction to one alarming headline.\n",
+    "uk": "## Resource estimates for a quantum attack\n\nУ дослідницькій статті 2026 Google розглядається проблема дискретного логарифмування secp256k1. Його автори описують варіанти, використовуючи щонайбільше 1,200 логічних кубітів і 90 мільйонів Toffoli вентилів, або 1,450 логічних кубітів і 70 мільйонів таких вентилів.\n\nЛогічний кубіт не є фізичним компонентом доступного процесора. Практична атака також потребує виправлення помилок, точності роботи, підключення та часу виконання. Алгоритмічна оцінка за припущень не є продемонстрованим компромісом гаманця.\n\nПорівняння досліджень вимагає порівнянної архітектури та припущень про помилки. Сказати «у двадцять разів менше кубітів» без визначення базової лінії може ввести в оману.\n\nСлідкуйте за перевіреними дослідженнями та обмеженнями моделі, а не визначайте точну дату надходження небезпечної машини. Оновлення Bitcoin потребують технічної перевірки та погодження, а не реакції на один тривожний заголовок.",
+    "kk": "## Кванттық шабуылға арналған ресурстарды бағалау\n\nGoogle Research-тің 2026 жылғы еңбегі secp256k1 қисығындағы дискретті логарифм есебін қарастырады. Авторлар ең көбі 1,200 логикалық кубит пен 90 миллион Toffoli вентилін немесе 1,450 логикалық кубит пен 70 миллион осындай вентильді пайдаланатын нұсқаларды сипаттайды.\n\nЛогикалық кубит қолжетімді процессордағы физикалық құрамдас болып табылмайды. Сондай-ақ практикалық шабуыл қатені түзетуді, операцияның дұрыстығын, қосылымды және орындау уақытын қажет етеді. Болжамдар бойынша алгоритмдік бағалау әмиянның ымыраға келуі емес.\n\nЗерттеулерді салыстыру салыстырмалы архитектура мен қате жорамалдарды қажет етеді. Негізді анықтамай «жиырма есе аз кубит» деп айту жаңылыстыруы мүмкін.\n\nҚауіпті машинаның нақты келу күнін болжаудың орнына тексерілетін зерттеулер мен үлгі шектеулерін орындаңыз. Bitcoin жаңартулар бір алаңдатарлық тақырыпқа реакция емес, техникалық шолу мен келісімді қажет етеді.",
+    "uz": "## Kvant hujumi uchun resurs taxminlari\n\nGoogle Researchʻning 2026-yilgi maqolasida secp256k1 boʻyicha diskret logarifm masalasi oʻrganiladi. Mualliflar koʻpi bilan 1,200 mantiqiy kubit va 90 million Toffoli ventili yoki 1,450 mantiqiy kubit va 70 million shunday ventil talab qiladigan variantlarni tasvirlaydi.\n\nMantiqiy kubit mavjud protsessorda jismoniy komponent emas. Amaliy hujum shuningdek, xatolarni tuzatish, operatsiyaning ishonchliligi, ulanish va bajarish vaqtini talab qiladi. Taxminlarga koʻra algoritmik baholash koʻrsatilgan hamyon kelishuvi emas.\n\nTadqiqotlarni solishtirish taqqoslanadigan arxitektura va xato taxminlarni talab qiladi. Asosiy chiziqni aniqlamasdan \"yigirma baravar kam kubitlar\" deyish chalgʻitishi mumkin.\n\nXavfli mashinaning aniq kelish sanasini taxmin qilishdan koʻra, tekshirilishi mumkin boʻlgan tadqiqot va model cheklovlariga rioya qiling. Bitcoin yangilanishlar bitta tashvishli sarlavhaga munosabat emas, balki texnik koʻrib chiqish va kelishuvni talab qiladi.",
+    "es": "## Estimaciones de recursos para un ataque cuántico\n\nUn artículo de investigación 2026 Google examina el problema de logaritmo discreto secp256k1. Sus autores describen variantes que utilizan como máximo qubits lógicos 1,200 y millones de puertas 90 Toffoli, o qubits lógicos 1,450 y millones de puertas 70.\n\nUn qubit lógico no es un componente físico de un procesador disponible. Un ataque práctico también necesita corrección de errores, fidelidad de operación, conectividad y tiempo de ejecución. Una estimación algorítmica bajo suposiciones no es un compromiso demostrado de la billetera.\n\nComparar estudios requiere arquitectura comparable y supuestos de error. Decir “veinte veces menos qubits” sin identificar la línea de base puede inducir a error.\n\nSiga las investigaciones comprobables y las limitaciones del modelo en lugar de inferir una fecha exacta de llegada de una máquina peligrosa. Las actualizaciones de Bitcoin necesitan revisión y acuerdo técnicos, no una reacción a un titular alarmante.",
+    "fr": "## Estimations des ressources pour une attaque quantique\n\nUn document de recherche 2026 Google examine le problème du logarithme discret secp256k1. Ses auteurs décrivent des variantes utilisant au plus 1,200 qubits logiques et 90 millions de Toffoli portes, ou 1,450 qubits logiques et 70 millions de ces portes.\n\nUn qubit logique n'est pas un composant physique dans un processeur disponible. Une attaque pratique nécessite également une correction d’erreurs, une fidélité des opérations, une connectivité et un temps d’exécution. Une estimation algorithmique sous hypothèses ne constitue pas un compromis démontré sur le portefeuille.\n\nLa comparaison d’études nécessite une architecture et des hypothèses d’erreur comparables. Dire « vingt fois moins de qubits » sans identifier la ligne de base peut induire en erreur.\n\nSuivez les recherches vérifiables et les limitations du modèle plutôt que de déduire une date d’arrivée exacte d’une machine dangereuse. Les mises à niveau Bitcoin nécessitent un examen et un accord techniques, et non une réaction à un titre alarmant.",
+    "hy": "## Ռեսուրսների գնահատումներ քվանտային հարձակման համար\n\n2026 Google Հետազոտական աշխատանքն ուսումնասիրում է secp256k1 դիսկրետ-լոգարիթմի խնդիրը: Դրա հեղինակները նկարագրում են տարբերակներ՝ օգտագործելով առավելագույնը 1,200 տրամաբանական քյուբիթներ և 90 միլիոն Toffoli դարպասներ, կամ 1,450 տրամաբանական քուբիթներ և 70 միլիոնավոր գեյթեր։\n\nՏրամաբանական qubit-ը հասանելի պրոցեսորի ֆիզիկական բաղադրիչ չէ: Գործնական հարձակման համար անհրաժեշտ է նաև սխալի ուղղում, շահագործման հավատարմություն, միացում և կատարման ժամանակ: Ենթադրումներով ալգորիթմական գնահատումը դրամապանակի ցուցադրված փոխզիջում չէ։\n\nՈւսումնասիրությունների համեմատությունը պահանջում է համեմատելի ճարտարապետություն և սխալի ենթադրություններ: «Քսան անգամ ավելի քիչ քյուբիթ» ասելը՝ առանց բազային գծի նույնականացման, կարող է մոլորության մեջ գցել։\n\nՀետևեք ստուգելի հետազոտությանը և մոդելի սահմանափակումներին, այլ ոչ թե վտանգավոր մեքենայի ժամանման ճշգրիտ ամսաթիվը եզրակացնելու համար: Bitcoin թարմացումները տեխնիկական վերանայման և համաձայնության կարիք ունեն, այլ ոչ թե արձագանքելու մեկ տագնապալի վերնագրի։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "BIP 360 — Pay-to-Merkle-Root",
+        "en": "BIP 360 — Pay-to-Merkle-Root",
+        "uk": "BIP 360 — Pay-to-Merkle-Root",
+        "kk": "BIP 360 — Pay-to-Merkle-Root",
+        "uz": "BIP 360 — Pay-to-Merkle-Root",
+        "es": "BIP 360 — Pay-to-Merkle-Root",
+        "fr": "BIP 360 — Pay-to-Merkle-Root",
+        "hy": "BIP 360 — Pay-to-Merkle-Root"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Quantum resistance",
+        "en": "Bitcoin Optech — Quantum resistance",
+        "uk": "Bitcoin Optech — Quantum resistance",
+        "kk": "Bitcoin Optech — Quantum resistance",
+        "uz": "Bitcoin Optech — Quantum resistance",
+        "es": "Bitcoin Optech — Quantum resistance",
+        "fr": "Bitcoin Optech — Quantum resistance",
+        "hy": "Bitcoin Optech — Quantum resistance"
+      },
+      "url": "https://bitcoinops.org/en/topics/quantum-resistance/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "en": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "uk": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "kk": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "uz": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "es": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "fr": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "hy": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities"
+      },
+      "url": "https://research.google/pubs/securing-elliptic-curve-cryptocurrencies-against-quantum-vulnerabilities-resource-estimates-and-mitigations-2/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

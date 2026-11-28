@@ -1,0 +1,103 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch10:s05",
+  "topic_key": "bitcoin-atlas-v2-ch10",
+  "sort": 5,
+  "title": {
+    "ru": "Пять вопросов к платёжному кошельку",
+    "en": "Five questions for a payment wallet",
+    "uk": "П'ять питань для платіжного гаманця",
+    "kk": "Төлем әмиянына арналған бес сұрақ",
+    "uz": "Toʻlov hamyoni uchun beshta savol",
+    "es": "Cinco preguntas para una billetera de pagos",
+    "fr": "Cinq questions pour un portefeuille de paiement",
+    "hy": "Հինգ հարց վճարման դրամապանակի համար"
+  },
+  "body": {
+    "ru": "## Пять вопросов к платёжному кошельку\n\nХороший платёжный кошелёк помогает понять, где находятся деньги и какие действия требуют участия сервиса. Он не должен заставлять пользователя угадывать модель хранения по названию протокола.\n\nПеред использованием проверьте: кто подписывает; какие данные сохраняются; как восстановиться после потери телефона; как выйти при отказе оператора; сколько стоят обычный и аварийный пути. Время подтверждения в основной сети и сроки протокола могут влиять на последний ответ.\n\nНе переносите свойства одного режима приложения на другой. Один интерфейс может одновременно предлагать некастодиальную операцию и баланс, который хранит посредник.\n\nВопрос для размышления: можете ли вы объяснить другому человеку путь возврата без слов «приложение само всё сделает»? Если нет, найдите соответствующую документацию до пополнения.\n",
+    "en": "## Five questions for a payment wallet\n\nA good payment wallet explains where funds are and which actions need a service. Users should not have to infer custody from a protocol's name.\n\nCheck who signs, what data is retained, how recovery works after losing a phone, how to exit if an operator fails, and the costs of routine and emergency paths. On-chain confirmation times and protocol deadlines can affect the last answer.\n\nDo not transfer one app mode's properties to another. A single interface may offer both a non-custodial operation and an intermediary-held balance.\n\nCan you explain the return path without saying “the app handles everything”? If not, find its documentation before funding it.\n",
+    "uk": "## П'ять питань для платіжного гаманця\n\nХороший платіжний гаманець пояснює, де знаходяться кошти та які дії потребують послуги. Користувачі не повинні робити висновок про опіку з назви протоколу.\n\nПеревірте, хто підписує, які дані зберігаються, як відбувається відновлення після втрати телефону, як вийти, якщо оператор відмовився, а також вартість звичайних і екстрених шляхів. Час підтвердження в мережі та кінцеві терміни протоколу можуть вплинути на останню відповідь.\n\nНе переносьте властивості одного режиму програми в інший. Єдиний інтерфейс може запропонувати як операцію, що не є зберігачем, так і баланс, який утримує посередник.\n\nЧи можете ви пояснити шлях повернення, не кажучи «програма обробляє все»? Якщо ні, знайдіть його документацію, перш ніж фінансувати його.",
+    "kk": "## Төлем әмиянына арналған бес сұрақ\n\nЖақсы төлем әмияны қаражаттың қайда екенін және қандай әрекеттер үшін қызмет қажет екенін түсіндіреді. Пайдаланушылар протокол атауынан қорғаншылық туралы қорытынды жасамауы керек.\n\nКім қол қоятынын, қандай деректер сақталғанын, телефонды жоғалтқаннан кейін қалпына келтірудің қалай жұмыс істейтінін, оператор сәтсіздікке ұшыраған жағдайда қалай шығуға болатынын, сондай-ақ әдеттегі және төтенше жағдай жолдарының шығындарын тексеріңіз. Тізбектегі растау уақыты мен хаттаманың мерзімі соңғы жауапқа әсер етуі мүмкін.\n\nБір қолданба режимінің сипаттарын екіншісіне тасымалдамаңыз. Бір интерфейс қамаудан тыс операцияны да, делдалдық балансты да ұсына алады.\n\nҚайтару жолын «қолданба бәрін реттейді» деп айтпай түсіндіре аласыз ба? Егер жоқ болса, оны қаржыландыру алдында оның құжаттарын табыңыз.",
+    "uz": "## Toʻlov hamyoni uchun beshta savol\n\nYaxshi toʻlov hamyoni mablagʻlar qayerda ekanligini va qaysi harakatlar uchun xizmat kerakligini tushuntiradi. Foydalanuvchilar protokol nomidan vasiylik haqida xulosa chiqarishlari shart emas.\n\nKim imzo qoʻyganini, qanday maʻlumotlar saqlanishini, telefonni yoʻqotgandan keyin tiklash qanday ishlashini, operator muvaffaqiyatsizlikka uchragan taqdirda qanday chiqish kerakligini va muntazam va favqulodda yoʻllar xarajatlarini tekshiring. Zanjirdagi tasdiqlash vaqtlari va protokol muddatlari oxirgi javobga taʻsir qilishi mumkin.\n\nBir ilova rejimining xususiyatlarini boshqasiga oʻtkazmang. Yagona interfeys qamoqqa olinmaydigan operatsiyani ham, vositachi balansini ham taklif qilishi mumkin.\n\nQaytish yoʻlini \"ilova hamma narsani hal qiladi\" demasdan tushuntira olasizmi? Agar yoʻq boʻlsa, uni moliyalashtirishdan oldin uning hujjatlarini toping.",
+    "es": "## Cinco preguntas para una billetera de pagos\n\nUna buena billetera de pagos explica dónde están los fondos y qué acciones necesitan un servicio. Los usuarios no deberían tener que deducir la custodia del nombre de un protocolo.\n\nCompruebe quién firma, qué datos se conservan, cómo funciona la recuperación tras perder un teléfono, cómo salir si falla un operador y los costes de las vías de rutina y de emergencia. Los tiempos de confirmación en cadena y los plazos del protocolo pueden afectar la última respuesta.\n\nNo transfiera las propiedades de un modo de aplicación a otro. Una única interfaz puede ofrecer tanto una operación sin custodia como un saldo en poder de un intermediario.\n\n¿Puedes explicar la ruta de regreso sin decir \"la aplicación se encarga de todo\"? En caso contrario, busque su documentación antes de financiarlo.",
+    "fr": "## Cinq questions pour un portefeuille de paiement\n\nUn bon portefeuille de paiement explique où se trouvent les fonds et quelles actions nécessitent un service. Les utilisateurs ne devraient pas avoir à déduire la garde à partir du nom d'un protocole.\n\nVérifiez qui signe, quelles données sont conservées, comment fonctionne la récupération après la perte d'un téléphone, comment quitter en cas de défaillance d'un opérateur et les coûts des chemins de routine et d'urgence. Les délais de confirmation en chaîne et les délais du protocole peuvent affecter la dernière réponse.\n\nNe transférez pas les propriétés d’un mode d’application à un autre. Une seule interface peut proposer à la fois une opération non dépositaire et un solde détenu par un intermédiaire.\n\nPouvez-vous expliquer le chemin de retour sans dire « l’application s’occupe de tout » ? Sinon, retrouvez sa documentation avant de le financer.",
+    "hy": "## Հինգ հարց վճարման դրամապանակի համար\n\nԼավ վճարային դրամապանակը բացատրում է, թե որտեղ են միջոցները և որ գործողությունների կարիքն ունի ծառայություն: Օգտագործողները չպետք է ենթադրեն, որ խնամակալությունը արձանագրության անունից։\n\nՍտուգեք, թե ով է ստորագրում, ինչ տվյալներ են պահպանվում, ինչպես է աշխատում վերականգնումը հեռախոսը կորցնելուց հետո, ինչպես դուրս գալ, եթե օպերատորը ձախողվի, և սովորական և արտակարգ իրավիճակների ուղիների ծախսերը: Շղթայական հաստատման ժամանակները և արձանագրության ժամկետները կարող են ազդել վերջին պատասխանի վրա։\n\nՄի փոխանցեք մի հավելվածի ռեժիմի հատկությունները մյուսին: Մեկ ինտերֆեյսը կարող է առաջարկել և՛ ոչ ազատազրկման գործողություն, և՛ միջնորդի կողմից պահվող մնացորդ։\n\nԿարո՞ղ եք բացատրել վերադարձի ուղին առանց ասելու «հավելվածն ամեն ինչ լուծում է»: Եթե ոչ, գտեք դրա փաստաթղթերը նախքան ֆինանսավորելը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Statechains",
+        "en": "Bitcoin Optech — Statechains",
+        "uk": "Bitcoin Optech — Statechains",
+        "kk": "Bitcoin Optech — Statechains",
+        "uz": "Bitcoin Optech — Statechains",
+        "es": "Bitcoin Optech — Statechains",
+        "fr": "Bitcoin Optech — Statechains",
+        "hy": "Bitcoin Optech — Statechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/statechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Cashu — NUT specifications",
+        "en": "Cashu — NUT specifications",
+        "uk": "Cashu — NUT specifications",
+        "kk": "Cashu — NUT specifications",
+        "uz": "Cashu — NUT specifications",
+        "es": "Cashu — NUT specifications",
+        "fr": "Cashu — NUT specifications",
+        "hy": "Cashu — NUT specifications"
+      },
+      "url": "https://cashubtc.github.io/nuts/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Fedimint — Official documentation",
+        "en": "Fedimint — Official documentation",
+        "uk": "Fedimint — Official documentation",
+        "kk": "Fedimint — Official documentation",
+        "uz": "Fedimint — Official documentation",
+        "es": "Fedimint — Official documentation",
+        "fr": "Fedimint — Official documentation",
+        "hy": "Fedimint — Official documentation"
+      },
+      "url": "https://fedimint.org/users/intro",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BOLT 11 — Payment encoding",
+        "en": "BOLT 11 — Payment encoding",
+        "uk": "BOLT 11 — Payment encoding",
+        "kk": "BOLT 11 — Payment encoding",
+        "uz": "BOLT 11 — Payment encoding",
+        "es": "BOLT 11 — Payment encoding",
+        "fr": "BOLT 11 — Payment encoding",
+        "hy": "BOLT 11 — Payment encoding"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/11-payment-encoding.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,89 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch02&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch02:s04",
+  "topic_key": "bitcoin-atlas-v2-ch02",
+  "sort": 4,
+  "title": {
+    "ru": "Наследование: условия доступа и документы",
+    "en": "Inheritance: access conditions and documents",
+    "uk": "Спадщина: умови доступу та документи",
+    "kk": "Мұрагерлік: қол жеткізу шарттары мен құжаттар",
+    "uz": "Meros: kirish shartlari va hujjatlar",
+    "es": "Herencia: condiciones de acceso y documentos",
+    "fr": "Succession : conditions d'accès et documents",
+    "hy": "Ժառանգություն՝ մուտքի պայմաններ և փաստաթղթեր"
+  },
+  "body": {
+    "ru": "## Наследование: условия доступа и документы\n\nПраво наследника и техническая возможность потратить BTC — разные вопросы. Документ о наследовании сам по себе не восстанавливает потерянный ключ; наличие ключа само по себе не разрешает юридические вопросы.\n\nBitcoin-скрипт может задавать несколько путей расходования. Например, основной ключ действует сразу, а запасной путь — после относительного таймлока. Это не датчик смерти владельца: условие связано с возрастом выхода или другим предусмотренным скриптом временем.\n\nMiniscript помогает описывать и анализировать такие условия. Bitcoin Core 25.0 добавил возможность расходовать средства из P2WSH Miniscript-дескрипторов; это точнее, чем утверждение, будто вся поддержка Miniscript появилась впервые только в этой версии.\n\nВ схеме с относительной задержкой периодическое создание нового выхода может запускать отсчёт заново. Задержка в блоках соответствует лишь приблизительному календарному сроку. Наследникам нужны ключи, описание кошелька и ясная инструкция; для сложной схемы одной резервной фразы может быть недостаточно.\n\nСначала проверяют учебное восстановление и подходящие юридические документы. Таймлок не заменяет ни эту проверку, ни план наследования.\n",
+    "en": "## Inheritance: access conditions and documents\n\nAn heir's rights and the technical ability to spend BTC are separate questions. Inheritance documents do not recover a lost key; possessing a key does not settle legal questions.\n\nA Bitcoin script can provide several spending paths. A primary key might work immediately and a backup path after a relative timelock. This does not detect the owner's death: the condition depends on output age or another time condition specified by the script.\n\nMiniscript helps describe and analyse such conditions. Bitcoin Core 25.0 added spending from P2WSH Miniscript descriptors; this is more precise than claiming all Miniscript support first appeared in that release.\n\nWith a relative delay, creating a new output can restart the clock. Block delays correspond only approximately to calendar periods. Heirs need keys, wallet configuration and clear instructions; a seed phrase alone may not recover a complex arrangement.\n\nTest recovery with a practice wallet and arrange suitable legal documents. A timelock replaces neither verification nor inheritance planning.\n",
+    "uk": "## Спадщина: умови доступу та документи\n\nПрава спадкоємця та технічна можливість витратити BTC – це окремі питання. Документи про спадщину не повертають втрачений ключ; наявність ключа не вирішує юридичних питань.\n\nСценарій Bitcoin може надати кілька шляхів витрачання. Первинний ключ може працювати негайно, а шлях резервного копіювання – після відносного блокування часу. Це не визначає смерть власника: умова залежить від віку виводу або іншої умови часу, визначеної сценарієм.\n\nMiniscript допомагає описати та проаналізувати такі умови. Bitcoin Core 25.0 додано витрати з дескрипторів P2WSH Miniscript; це більш точно, ніж стверджувати, що вся підтримка Miniscript вперше з’явилася в цьому випуску.\n\nЗ відносною затримкою створення нового виводу може перезапустити годинник. Затримки блоків відповідають лише приблизно календарним періодам. Спадкоємцям потрібні ключі, конфігурація гаманця та чіткі інструкції; одна початкова фраза може не відновити складну аранжування.\n\nПеревірте відновлення за допомогою практичного гаманця та оформіть відповідні юридичні документи. Блокування часу не замінює ані перевірку, ані планування успадкування.",
+    "kk": "## Мұрагерлік: қол жеткізу шарттары мен құжаттар\n\nМұрагердің құқықтары мен BTC жұмсаудың техникалық мүмкіндігі бөлек сұрақтар. Мұрагерлік құжаттар жоғалған кілтті қалпына келтірмейді; кілтке ие болу заңды мәселелерді шешпейді.\n\nBitcoin сценарийі бірнеше шығыс жолдарын қамтамасыз ете алады. Бастапқы кілт бірден жұмыс істей алады, ал сақтық көшірме жолы салыстырмалы уақыт құлыпынан кейін жұмыс істей алады. Бұл иесінің өлімін анықтамайды: шарт шығу жасына немесе сценарийде көрсетілген басқа уақыт шартына байланысты.\n\nMiniscript мұндай жағдайларды сипаттауға және талдауға көмектеседі. Bitcoin Core 25.0 P2WSH Miniscript дескрипторларынан қосылған шығыстар; бұл барлық Miniscript қолдауы бірінші рет осы шығарылымда пайда болды деп айтудан дәлірек.\n\nСалыстырмалы кідіріспен жаңа шығыс жасау сағатты қайта бастауы мүмкін. Блоктың кешігулері шамамен күнтізбелік кезеңдерге ғана сәйкес келеді. Мұрагерлерге кілттер, әмиян конфигурациясы және анық нұсқаулар қажет; тек бір тұқымды сөйлем күрделі құрылымды қалпына келтіре алмайды.\n\nҚалпына келтіруді тәжірибелік әмиянмен сынап көріңіз және сәйкес заңды құжаттарды реттеңіз. Уақыт құлпы тексеруді де, мұрагерлік жоспарлауды да алмастырмайды.",
+    "uz": "## Meros: kirish shartlari va hujjatlar\n\nMerosxoʻrning huquqlari va BTC sarflashning texnik qobiliyati alohida savollardir. Meros hujjatlari yoʻqolgan kalitni tiklamaydi; kalitga ega boʻlish huquqiy masalalarni hal qilmaydi.\n\nBitcoin skripti bir nechta sarflash yoʻllarini taqdim etishi mumkin. Birlamchi kalit darhol ishlashi mumkin va nisbiy vaqt blokirovkasidan keyin zaxira yoʻli. Bu egasining oʻlimini aniqlamaydi: holat chiqish yoshiga yoki skript tomonidan belgilangan boshqa vaqt shartiga bogʻliq.\n\nMiniscript bunday sharoitlarni tavsiflash va tahlil qilishga yordam beradi. Bitcoin Core 25.0 P2WSH Miniscript tavsiflovchilaridan qoʻshilgan xarajatlar; Bu barcha Miniscript qoʻllab-quvvatlashi birinchi marta ushbu nashrda paydo boʻlganini daʻvo qilishdan koʻra aniqroqdir.\n\nNisbatan kechikish bilan yangi chiqish yaratish soatni qayta ishga tushirishi mumkin. Blokdagi kechikishlar faqat taxminan kalendar davrlariga toʻgʻri keladi. Vorislarga kalitlar, hamyon konfiguratsiyasi va aniq koʻrsatmalar kerak; faqat urug ʻiborasi murakkab tartibni tiklay olmaydi.\n\nTiklanishni amaliyot hamyoni bilan sinab koʻring va tegishli huquqiy hujjatlarni tuzing. Vaqt blokirovkasi na tekshirishni, na merosni rejalashtirishni almashtirmaydi.",
+    "es": "## Herencia: condiciones de acceso y documentos\n\nLos derechos de un heredero y la capacidad técnica para gastar BTC son cuestiones distintas. Los documentos de herencia no recuperan una clave perdida; poseer una clave no resuelve cuestiones legales.\n\nUn script Bitcoin puede proporcionar varias rutas de gasto. Una clave principal podría funcionar inmediatamente y una ruta de respaldo después de un bloqueo de tiempo relativo. Esto no detecta la muerte del propietario: la condición depende de la antigüedad de la salida u otra condición de tiempo especificada por el script.\n\nMiniscript ayuda a describir y analizar dichas condiciones. Bitcoin Core 25.0 gasto agregado de los descriptores P2WSH Miniscript; esto es más preciso que afirmar que todo el soporte para Miniscript apareció por primera vez en esa versión.\n\nCon un retraso relativo, la creación de una nueva salida puede reiniciar el reloj. Los retrasos entre bloques corresponden sólo aproximadamente a períodos naturales. Los herederos necesitan llaves, configuración de billetera e instrucciones claras; Es posible que una frase inicial por sí sola no recupere un arreglo complejo.\n\nPruebe la recuperación con una billetera de práctica y organice los documentos legales adecuados. Un bloqueo de tiempo no reemplaza ni la verificación ni la planificación sucesoria.",
+    "fr": "## Succession : conditions d'accès et documents\n\nLes droits d'un héritier et la capacité technique de dépenser BTC sont des questions distinctes. Les documents de succession ne permettent pas de récupérer une clé perdue ; posséder une clé ne règle pas les questions juridiques.\n\nUn script Bitcoin peut fournir plusieurs chemins de dépenses. Une clé primaire peut fonctionner immédiatement et un chemin de sauvegarde après un timelock relatif. Ceci ne détecte pas le décès du propriétaire : la condition dépend de l'âge de sortie ou d'une autre condition temporelle spécifiée par le script.\n\nMiniscript aide à décrire et à analyser ces conditions. Bitcoin Core 25.0 dépenses ajoutées à partir des descripteurs P2WSH Miniscript ; c'est plus précis que de revendiquer toute la prise en charge de Miniscript apparue pour la première fois dans cette version.\n\nAvec un délai relatif, la création d'une nouvelle sortie peut relancer l'horloge. Les délais de blocage ne correspondent qu'approximativement aux périodes calendaires. Les héritiers ont besoin de clés, d'une configuration de portefeuille et d'instructions claires ; une phrase de départ à elle seule peut ne pas récupérer un arrangement complexe.\n\nTestez la récupération avec un portefeuille pratique et organisez les documents juridiques appropriés. Un timelock ne remplace ni la vérification ni la planification de l'héritage.",
+    "hy": "## Ժառանգություն՝ մուտքի պայմաններ և փաստաթղթեր\n\nԺառանգի իրավունքները և BTC ծախսելու տեխնիկական հնարավորությունը առանձին հարցեր են: Ժառանգության փաստաթղթերը չեն վերականգնում կորցրած բանալին. բանալի ունենալը չի լուծում իրավական հարցերը։\n\nBitcoin սկրիպտը կարող է տրամադրել ծախսերի մի քանի ուղիներ: Առաջնային բանալին կարող է աշխատել անմիջապես, իսկ պահուստային ուղին հարաբերական ժամանակի կողպումից հետո: Սա չի հայտնաբերում սեփականատիրոջ մահը. պայմանը կախված է ելքային տարիքից կամ սկրիպտում նշված մեկ այլ ժամանակային պայմանից։\n\nMiniscript-ն օգնում է նկարագրել և վերլուծել նման պայմանները: Bitcoin Core 25.0 ավելացված ծախսեր P2WSH Miniscript նկարագրիչներից; սա ավելի ճշգրիտ է, քան պնդելը, որ Miniscript աջակցությունն առաջին անգամ հայտնվել է այդ թողարկումում։\n\nՀարաբերական ուշացումով, նոր ելքի ստեղծումը կարող է վերագործարկել ժամացույցը: Արգելափակման հետաձգումները համապատասխանում են միայն մոտավորապես օրացուցային ժամանակաշրջաններին: Ժառանգներին անհրաժեշտ են բանալիներ, դրամապանակի կոնֆիգուրացիա և հստակ հրահանգներ. միայն սկզբնական արտահայտությունը չի կարող վերականգնել բարդ դասավորությունը։\n\nՓորձարկեք վերականգնումը պրակտիկայի դրամապանակով և կազմակերպեք համապատասխան իրավական փաստաթղթեր: Ժամկետային կողպեքը չի փոխարինում ոչ ստուգման, ոչ ժառանգության պլանավորմանը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 174 — PSBT",
+        "en": "BIP 174 — PSBT",
+        "uk": "BIP 174 — PSBT",
+        "kk": "BIP 174 — PSBT",
+        "uz": "BIP 174 — PSBT",
+        "es": "BIP 174 — PSBT",
+        "fr": "BIP 174 — PSBT",
+        "hy": "BIP 174 — PSBT"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core 25.0 — Release notes",
+        "en": "Bitcoin Core 25.0 — Release notes",
+        "uk": "Bitcoin Core 25.0 — Release notes",
+        "kk": "Bitcoin Core 25.0 — Release notes",
+        "uz": "Bitcoin Core 25.0 — Release notes",
+        "es": "Bitcoin Core 25.0 — Release notes",
+        "fr": "Bitcoin Core 25.0 — Release notes",
+        "hy": "Bitcoin Core 25.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/25.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 68 — Relative lock-time",
+        "en": "BIP 68 — Relative lock-time",
+        "uk": "BIP 68 — Relative lock-time",
+        "kk": "BIP 68 — Relative lock-time",
+        "uz": "BIP 68 — Relative lock-time",
+        "es": "BIP 68 — Relative lock-time",
+        "fr": "BIP 68 — Relative lock-time",
+        "hy": "BIP 68 — Relative lock-time"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0068.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

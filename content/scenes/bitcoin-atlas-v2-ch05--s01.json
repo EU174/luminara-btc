@@ -1,0 +1,89 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=1",
+  "ck": "bitcoin-atlas-v2-ch05:s01",
+  "topic_key": "bitcoin-atlas-v2-ch05",
+  "sort": 1,
+  "title": {
+    "ru": "Кто определяет правила проверки",
+    "en": "Who determines validation rules",
+    "uk": "Хто визначає правила перевірки",
+    "kk": "Валидация ережелерін кім анықтайды",
+    "uz": "Tasdiqlash qoidalarini kim belgilaydi",
+    "es": "¿Quién determina las reglas de validación?",
+    "fr": "Qui détermine les règles de validation",
+    "hy": "Ով է որոշում վավերացման կանոնները"
+  },
+  "body": {
+    "ru": "## Кто определяет правила проверки\n\nУ Bitcoin нет единственного руководителя, который может обязать всех установить новые правила. Авторы предлагают изменения, разработчики реализуют их, а операторы выбирают программное обеспечение и проверяют полученные блоки.\n\nНужно различать консенсус и политику узла. Консенсус определяет допустимость блока. Политика касается, например, приёма неподтверждённых транзакций в мемпул и их ретрансляции. Отказ одного узла передавать транзакцию не обязательно делает блок с ней недействительным.\n\nСофт-форк ужесточает условия допустимости относительно прежних правил; хард-форк может допустить то, что прежние правила отвергали. Совместимость и риск разделения зависят от конкретного изменения и его принятия. Даже широко обсуждаемое предложение не становится действующим только из-за номера BIP или заявления разработчика.\n\nСобственный узел позволяет проверять правила для своей работы. Он не даёт права единолично выбирать программное обеспечение остальных участников. Различение этих полномочий важнее попытки назвать одну группу единственным «хозяином Bitcoin».\n",
+    "en": "## Who determines validation rules\n\nBitcoin has no single director who can require everyone to install new rules. Authors propose changes, developers implement them, and operators choose software and validate received blocks.\n\nDistinguish consensus from node policy. Consensus determines block validity. Policy concerns matters such as mempool admission and relay. A node's refusal to relay a transaction does not necessarily invalidate a block containing it.\n\nA soft fork tightens validity relative to earlier rules; a hard fork can permit what older rules rejected. Compatibility and split risk depend on the change and adoption. A proposal does not become active merely through a BIP number or developer announcement.\n\nYour node lets you verify rules for your activity. It does not let you choose everyone else's software. Understanding these powers matters more than identifying one group as Bitcoin's sole owner.\n",
+    "uk": "## Хто визначає правила перевірки\n\nBitcoin не має жодного директора, який би міг вимагати від усіх установити нові правила. Автори пропонують зміни, розробники їх впроваджують, а оператори вибирають програмне забезпечення та перевіряють отримані блоки.\n\nВідрізняйте консенсус від політики вузла. Консенсус визначає дійсність блоку. Політика стосується таких питань, як допуск до mempool і реле. Відмова вузла ретранслювати транзакцію не обов’язково робить блок, що її містить, недійсним.\n\nМ'який форк посилює чинність відносно попередніх правил; хардфорк може дозволити те, що старі правила відхилили. Сумісність і ризик поділу залежать від змін і прийняття. Пропозиція не стає активною лише через номер BIP або оголошення розробника.\n\nВаш вузол дозволяє перевірити правила для вашої діяльності. Це не дозволяє вам вибирати програмне забезпечення інших. Розуміння цих повноважень важливіше, ніж визначення однієї групи як єдиного власника Bitcoin.",
+    "kk": "## Валидация ережелерін кім анықтайды\n\nBitcoin барлығынан жаңа ережелерді орнатуды талап ете алатын жалғыз директор жоқ. Авторлар өзгертулер ұсынады, әзірлеушілер оларды жүзеге асырады, ал операторлар бағдарламалық жасақтаманы таңдап, алынған блоктарды тексереді.\n\nКонсенсусты түйін саясатынан ажыратыңыз. Консенсус блоктың жарамдылығын анықтайды. Саясат мемпулды қабылдау және эстафета сияқты мәселелерге қатысты. Түйіннің транзакцияны жіберуден бас тартуы оны қамтитын блокты міндетті түрде жарамсыз деп санамайды.\n\nЖұмсақ шанышқы бұрынғы ережелерге қатысты жарамдылықты күшейтеді; қатты шанышқы ескі ережелерді қабылдамауға мүмкіндік береді. Үйлесімділік пен бөлу тәуекелі өзгерту мен қабылдауға байланысты. Ұсыныс BIP нөмірі немесе әзірлеушінің хабарландыруы арқылы ғана белсенді болмайды.\n\nТүйін әрекетіңіздің ережелерін тексеруге мүмкіндік береді. Ол басқалардың бағдарламалық жасақтамасын таңдауға мүмкіндік бермейді. Бұл өкілеттіктерді түсіну бір топты Bitcoin жалғыз иесі ретінде анықтаудан маңыздырақ.",
+    "uz": "## Tasdiqlash qoidalarini kim belgilaydi\n\nBitcoin hammadan yangi qoidalar oʻrnatishni talab qiladigan yagona direktor yoʻq. Mualliflar oʻzgarishlarni taklif qiladilar, ishlab chiquvchilar ularni amalga oshiradilar va operatorlar dasturiy taʻminotni tanlaydilar va qabul qilingan bloklarni tasdiqlaydilar.\n\nKonsensusni tugun siyosatidan farqlang. Konsensus blokning haqiqiyligini belgilaydi. Siyosat mempulga qabul qilish va oʻtish kabi masalalarga tegishli. Tugunning tranzaktsiyani oʻtkazishni rad etishi uni oʻz ichiga olgan blokni bekor qilish shart emas.\n\nYumshoq vilka avvalgi qoidalarga nisbatan amal qilish muddatini kuchaytiradi; Qattiq vilka eski qoidalar rad etilgan narsaga ruxsat berishi mumkin. Muvofiqlik va boʻlinish xavfi oʻzgarish va qabul qilishga bogʻliq. Taklif BIP raqami yoki ishlab chiquvchi eʻloni orqali faol boʻlmaydi.\n\nTuguningiz faoliyatingiz qoidalarini tekshirish imkonini beradi. Bu sizga boshqalarning dasturiy taʻminotini tanlash imkonini bermaydi. Ushbu vakolatlarni tushunish bir guruhni Bitcoinning yagona egasi sifatida aniqlashdan koʻra muhimroqdir.",
+    "es": "## ¿Quién determina las reglas de validación?\n\nBitcoin no tiene un director único que pueda exigir a todos que instalen nuevas reglas. Los autores proponen cambios, los desarrolladores los implementan y los operadores eligen el software y validan los bloques recibidos.\n\nDistinguir el consenso de la política de nodos. El consenso determina la validez del bloque. La política se refiere a cuestiones como la admisión y retransmisión de mempool. La negativa de un nodo a transmitir una transacción no invalida necesariamente un bloque que la contiene.\n\nUna bifurcación suave refuerza la validez en relación con reglas anteriores; una bifurcación dura puede permitir lo que las reglas anteriores rechazaban. La compatibilidad y el riesgo dividido dependen del cambio y la adopción. Una propuesta no se activa simplemente mediante un número BIP o un anuncio del desarrollador.\n\nSu nodo le permite verificar las reglas de su actividad. No te permite elegir el software de los demás. Comprender estos poderes es más importante que identificar a un grupo como el único propietario de Bitcoin.",
+    "fr": "## Qui détermine les règles de validation\n\nBitcoin n'a pas de directeur unique qui puisse exiger que tout le monde installe de nouvelles règles. Les auteurs proposent des modifications, les développeurs les mettent en œuvre et les opérateurs choisissent les logiciels et valident les blocs reçus.\n\nDistinguer le consensus de la politique des nœuds. Le consensus détermine la validité du bloc. La politique concerne des questions telles que l’admission et le relais du mempool. Le refus d'un nœud de relayer une transaction n'invalide pas nécessairement un bloc la contenant.\n\nUn soft fork renforce la validité par rapport aux règles antérieures ; un hard fork peut autoriser ce que les anciennes règles rejetaient. La compatibilité et la répartition des risques dépendent du changement et de l’adoption. Une proposition ne devient pas active simplement via un numéro BIP ou une annonce du développeur.\n\nVotre nœud vous permet de vérifier les règles de votre activité. Il ne vous permet pas de choisir le logiciel de quelqu'un d'autre. Comprendre ces pouvoirs est plus important que d'identifier un groupe comme l'unique propriétaire de Bitcoin.",
+    "hy": "## Ով է որոշում վավերացման կանոնները\n\nBitcoin-ը չունի մեկ տնօրեն, որը կարող է բոլորից պահանջել նոր կանոններ տեղադրել: Հեղինակները առաջարկում են փոփոխություններ, մշակողները իրականացնում են դրանք, իսկ օպերատորներն ընտրում են ծրագրակազմը և վավերացնում ստացված բլոկները։\n\nՏարբերակել կոնսենսուսը հանգույցի քաղաքականությունից: Կոնսենսուսը որոշում է բլոկի վավերականությունը: Քաղաքականությունը վերաբերում է այնպիսի հարցերին, ինչպիսիք են մեմփուլի ընդունումը և փոխանցումը: Գործարքը փոխանցելուց հանգույցի հրաժարումը պարտադիր չէ, որ անվավեր ճանաչի այն պարունակող բլոկը։\n\nՓափուկ պատառաքաղը ամրացնում է վավերականությունը նախկին կանոնների համեմատ. կոշտ պատառաքաղը կարող է թույլ տալ այն, ինչ մերժել են ավելի հին կանոնները: Համատեղելիությունը և պառակտման ռիսկը կախված են փոփոխությունից և ընդունումից: Առաջարկն ակտիվ չի դառնում միայն BIP համարի կամ մշակողի հայտարարության միջոցով։\n\nՁեր հանգույցը թույլ է տալիս ստուգել ձեր գործունեության կանոնները: Այն թույլ չի տալիս ձեզ ընտրել բոլորի ծրագրակազմը: Այս լիազորությունների ըմբռնումը ավելի կարևոր է, քան մեկ խմբին որպես Bitcoin-ի միակ սեփականատեր ճանաչելը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Core 30.0 — Release notes",
+        "en": "Bitcoin Core 30.0 — Release notes",
+        "uk": "Bitcoin Core 30.0 — Release notes",
+        "kk": "Bitcoin Core 30.0 — Release notes",
+        "uz": "Bitcoin Core 30.0 — Release notes",
+        "es": "Bitcoin Core 30.0 — Release notes",
+        "fr": "Bitcoin Core 30.0 — Release notes",
+        "hy": "Bitcoin Core 30.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/30.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 3 — Updated BIP Process",
+        "en": "BIP 3 — Updated BIP Process",
+        "uk": "BIP 3 — Updated BIP Process",
+        "kk": "BIP 3 — Updated BIP Process",
+        "uz": "BIP 3 — Updated BIP Process",
+        "es": "BIP 3 — Updated BIP Process",
+        "fr": "BIP 3 — Updated BIP Process",
+        "hy": "BIP 3 — Updated BIP Process"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0003.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

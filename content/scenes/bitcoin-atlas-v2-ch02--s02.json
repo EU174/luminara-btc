@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch02&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch02:s02",
+  "topic_key": "bitcoin-atlas-v2-ch02",
+  "sort": 2,
+  "title": {
+    "ru": "Посредник и право на вывод",
+    "en": "An intermediary and the right to withdraw",
+    "uk": "Посередник і право відмовитися",
+    "kk": "Делдал және шығу құқығы",
+    "uz": "Vositachi va undan chiqish huquqi",
+    "es": "Un intermediario y el derecho a desistir",
+    "fr": "Un intermédiaire et le droit de rétractation",
+    "hy": "Միջնորդ և հետ կանչելու իրավունք"
+  },
+  "body": {
+    "ru": "## Посредник и право на вывод\n\nБаланс на бирже и BTC в кошельке под вашим ключом дают разные возможности. В первом случае перевод должен выполнить оператор. Во втором вы можете подписать допустимую транзакцию сами, если располагаете ключами и другими необходимыми данными.\n\nКрах FTX в ноябре 2022 года — исторический пример риска посредника. В сообщении Министерства юстиции США о приговоре Сэму Бэнкману-Фриду описано присвоение клиентских средств. Этот пример не доказывает, что любая биржа неплатёжеспособна, но показывает, почему цифра на экране не заменяет независимую возможность вывести BTC.\n\nДаже успешный небольшой вывод проверяет лишь одну операцию в конкретный момент. Он не доказывает наличие полного резерва, отсутствие долгов или доступность будущего вывода.\n\nСамостоятельное хранение переносит ответственность на владельца. Прежде чем менять схему, нужно уметь сохранить и восстановить доступ, проверить адрес и комиссию. Риск оператора нельзя считать устранённым, если его место заняла единственная ненадёжная копия ключа.\n",
+    "en": "## An intermediary and the right to withdraw\n\nAn exchange balance and BTC in a wallet controlled by your key confer different capabilities. An exchange transfer needs its operator. With your own wallet, you can sign a valid transaction if you hold the keys and other required data.\n\nFTX's collapse in November 2022 is a historical example of intermediary risk. The US Department of Justice's announcement of Sam Bankman-Fried's sentence describes the misappropriation of customer funds. This does not prove every exchange insolvent, but shows why a displayed number is not independent withdrawal capability.\n\nA successful small withdrawal tests one operation at one moment. It does not establish complete reserves, absence of liabilities or future withdrawal availability.\n\nSelf-custody transfers responsibility to the owner. Before changing arrangements, understand backups, recovery, address verification and fees. Replacing operator risk with one unreliable key backup does not solve the problem.\n",
+    "uk": "## Посередник і право відмовитися\n\nБаланс обміну та BTC у гаманці, керованому вашим ключем, надають різні можливості. Обмінний переказ потребує свого оператора. За допомогою власного гаманця ви можете підписати дійсну транзакцію, якщо у вас є ключі та інші необхідні дані.\n\nКрах FTX у листопаді 2022 є історичним прикладом посередницького ризику. Оголошення Міністерства юстиції США щодо вироку Сему Бенкману-Фріду описує незаконне привласнення коштів клієнтів. Це не доводить неплатоспроможність кожної біржі, але показує, чому відображене число не є незалежною можливістю зняття.\n\nУспішне невелике зняття тестує одну операцію в один момент. Він не встановлює повні резерви, відсутність зобов'язань або доступність вилучення в майбутньому.\n\nСамоохорона перекладає відповідальність на власника. Перш ніж змінювати домовленості, ознайомтеся з резервним копіюванням, відновленням, перевіркою адреси та оплатою. Заміна ризику оператора одним ненадійним резервним ключем не вирішує проблему.",
+    "kk": "## Делдал және шығу құқығы\n\nКілтіңіз басқаратын әмияндағы айырбас балансы және BTC әртүрлі мүмкіндіктер береді. Валюталық аударым үшін оның операторы қажет. Жеке әмияныңызбен кілттерді және басқа қажетті деректерді ұстасаңыз, жарамды транзакцияға қол қоюға болады.\n\n2022 қараша айында FTX құлдырауы делдалдық тәуекелдің тарихи мысалы болып табылады. АҚШ әділет министрлігінің Сэм Банкмен-Фридтің үкімі туралы мәлімдемесі клиенттердің қаражатын заңсыз пайдалануды сипаттайды. Бұл әрбір биржаның дәрменсіздігін дәлелдемейді, бірақ көрсетілген нөмір неліктен тәуелсіз алу мүмкіндігі емес екенін көрсетеді.\n\nСәтті шағын шығару бір сәтте бір операцияны тексереді. Ол толық резервтерді, міндеттемелердің жоқтығын немесе болашақта ақша алу мүмкіндігін белгілемейді.\n\nӨзін-өзі ұстау жауапкершілікті иесіне береді. Рәсімдерді өзгертпес бұрын сақтық көшірмелерді, қалпына келтіруді, мекенжайды тексеруді және алымдарды түсініңіз. Оператор тәуекелін бір сенімсіз кілттің сақтық көшірмесімен ауыстыру мәселені шешпейді.",
+    "uz": "## Vositachi va undan chiqish huquqi\n\nKalitingiz tomonidan boshqariladigan hamyondagi almashinuv balansi va BTC turli imkoniyatlarni beradi. Valyuta oʻtkazmasi uning operatoriga muhtoj. Oʻzingizning hamyoningiz bilan siz kalitlarni va boshqa kerakli maʻlumotlarni ushlab tursangiz, haqiqiy tranzaksiyani imzolashingiz mumkin.\n\nNoyabr oyida FTXning qulashi 2022 vositachilik xavfining tarixiy namunasidir. AQSh Adliya vazirligining Sem Bankmen-Fridning hukmi haqidagi eʻlonida mijozlar mablagʻlarining noqonuniy oʻzlashtirilishi tasvirlangan. Bu har bir birjaning toʻlovga layoqatsizligini isbotlamaydi, lekin koʻrsatilgan raqam nima uchun mustaqil pul olish qobiliyatiga ega emasligini koʻrsatadi.\n\nMuvaffaqiyatli kichik pul olish bir vaqtning oʻzida bitta operatsiyani sinab koʻradi. U toʻliq zaxiralarni, majburiyatlarning yoʻqligini yoki kelajakda pul olish imkoniyatini belgilamaydi.\n\nOʻz-oʻzini saqlash javobgarlikni egasiga oʻtkazadi. Shartnomalarni oʻzgartirishdan oldin, zaxira nusxalari, tiklash, manzilni tekshirish va toʻlovlarni tushuning. Operator xavfini bitta ishonchsiz kalit zaxirasi bilan almashtirish muammoni hal qilmaydi.",
+    "es": "## Un intermediario y el derecho a desistir\n\nUn saldo de cambio y BTC en una billetera controlada por su clave confieren capacidades diferentes. Una transferencia de cambio necesita su operador. Con su propia billetera, puede firmar una transacción válida si posee las claves y otros datos requeridos.\n\nEl colapso de FTX en noviembre 2022 es un ejemplo histórico de riesgo intermediario. El anuncio del Departamento de Justicia de Estados Unidos sobre la sentencia de Sam Bankman-Fried describe la apropiación indebida de fondos de clientes. Esto no demuestra que todas las bolsas sean insolventes, pero muestra por qué un número mostrado no es una capacidad de retiro independiente.\n\nUn pequeño retiro exitoso pone a prueba una operación a la vez. No establece reservas completas, ausencia de pasivos ni disponibilidad de retiro futuro.\n\nLa autocustodia transfiere la responsabilidad al propietario. Antes de cambiar los arreglos, comprenda las copias de seguridad, la recuperación, la verificación de direcciones y las tarifas. Reemplazar el riesgo del operador con una copia de seguridad de clave no confiable no resuelve el problema.",
+    "fr": "## Un intermédiaire et le droit de rétractation\n\nUn solde d'échange et BTC dans un portefeuille contrôlé par votre clé confèrent des capacités différentes. Un transfert d'échange a besoin de son opérateur. Avec votre propre portefeuille, vous pouvez signer une transaction valide si vous détenez les clés et autres données requises.\n\nL'effondrement de FTX en novembre 2022 est un exemple historique de risque intermédiaire. L'annonce de la condamnation de Sam Bankman-Fried par le ministère américain de la Justice décrit le détournement de fonds de clients. Cela ne prouve pas que chaque bourse est insolvable, mais montre pourquoi un numéro affiché ne constitue pas une capacité de retrait indépendante.\n\nUn petit retrait réussi teste une opération à un moment donné. Il n’établit pas de réserves complètes, d’absence de passif ou de disponibilité de retraits futurs.\n\nL'autoconservation transfère la responsabilité au propriétaire. Avant de modifier vos arrangements, comprenez les sauvegardes, la récupération, la vérification de l'adresse et les frais. Remplacer le risque opérateur par une sauvegarde de clé peu fiable ne résout pas le problème.",
+    "hy": "## Միջնորդ և հետ կանչելու իրավունք\n\nՓոխանակման մնացորդը և BTC դրամապանակը, որը վերահսկվում է ձեր բանալիով, տալիս են տարբեր հնարավորություններ: Փոխանակման փոխանցման համար անհրաժեշտ է իր օպերատորը: Ձեր սեփական դրամապանակով դուք կարող եք վավեր գործարք կնքել, եթե պահեք բանալիները և այլ պահանջվող տվյալները։\n\nFTX-ի փլուզումը նոյեմբերին 2022-ը միջանկյալ ռիսկի պատմական օրինակ է: Սեմ Բենքմեն-Ֆրիդի պատժի մասին ԱՄՆ արդարադատության նախարարության հայտարարությունը նկարագրում է հաճախորդների միջոցների յուրացումը: Սա չի ապացուցում, որ յուրաքանչյուր փոխանակում անվճարունակ է, բայց ցույց է տալիս, թե ինչու ցուցադրված թիվը ինքնուրույն դուրսբերման հնարավորություն չէ։\n\nՀաջող փոքր դուրսբերումը փորձարկում է մեկ վիրահատություն մեկ պահին: Այն չի ստեղծում ամբողջական պահուստներ, պարտավորությունների բացակայություն կամ ապագա դուրսբերման առկայություն։\n\nԻնքնապահպանությունը պատասխանատվությունը փոխանցում է սեփականատիրոջը: Նախքան պայմանավորվածությունները փոխելը, հասկացեք կրկնօրինակները, վերականգնումը, հասցեի ստուգումը և վճարները: Օպերատորի ռիսկը մեկ անվստահելի բանալու կրկնօրինակով փոխարինելը չի լուծում խնդիրը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 174 — PSBT",
+        "en": "BIP 174 — PSBT",
+        "uk": "BIP 174 — PSBT",
+        "kk": "BIP 174 — PSBT",
+        "uz": "BIP 174 — PSBT",
+        "es": "BIP 174 — PSBT",
+        "fr": "BIP 174 — PSBT",
+        "hy": "BIP 174 — PSBT"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "US DOJ — Samuel Bankman-Fried sentence, 2024-03-28",
+        "en": "US DOJ — Samuel Bankman-Fried sentence, 2024-03-28",
+        "uk": "US DOJ — Samuel Bankman-Fried sentence, 2024-03-28",
+        "kk": "US DOJ — Samuel Bankman-Fried sentence, 2024-03-28",
+        "uz": "US DOJ — Samuel Bankman-Fried sentence, 2024-03-28",
+        "es": "US DOJ — Samuel Bankman-Fried sentence, 2024-03-28",
+        "fr": "US DOJ — Samuel Bankman-Fried sentence, 2024-03-28",
+        "hy": "US DOJ — Samuel Bankman-Fried sentence, 2024-03-28"
+      },
+      "url": "https://www.justice.gov/usao-sdny/pr/samuel-bankman-fried-sentenced-25-years-prison",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

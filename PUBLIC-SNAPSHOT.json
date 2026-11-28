@@ -2,7 +2,7 @@
   "schema": "luminara_btc_public_snapshot_v1",
   "preparedOn": "2026-11-28",
   "repository": "EU174/luminara-btc",
-  "preparedFromPublicMain": "6e021b33719516c66e239455a05722b8f6c36cc9",
+  "preparedFromPublicMain": "2536138df3f3d12653a04bae1daa66aae52df924",
   "publicationIsSeparate": true,
   "hostedReference": {
     "url": "https://luminarabtc.academy/atlas",
@@ -23,12 +23,39 @@
   },
   "educationalExport": {
     "index": "content/index.json",
-    "sceneCount": 74,
+    "sceneCount": 139,
     "foundationsScenes": 63,
     "bitcoinAtlasChapters": 11,
     "aiScenesOutsideGrant": 53,
-    "basis": "Accepted v9 CMS snapshot of 13 November 2026, unchanged by hosted v2.15",
-    "inventedLocalesOrLevels": false
+    "basis": "63 Foundations scenes from the accepted v2.15 snapshot, 11 Bitcoin Atlas chapters with the reviewed Russian and Armenian edition, and 65 Bitcoin Infrastructure scenes. Both Bitcoin courses were checked against hosted v2.16 and use the v10 release titles.",
+    "inventedLocalesOrLevels": false,
+    "bitcoinInfrastructureScenes": 65,
+    "bitcoinInfrastructureChapters": 13,
+    "bitcoinInfrastructureLocales": [
+      "ru",
+      "en",
+      "uk",
+      "kk",
+      "uz",
+      "es",
+      "fr",
+      "hy"
+    ],
+    "bitcoinAtlasEditorial": {
+      "verifiedOn": "2026-11-28",
+      "chapters": 11,
+      "editedLocales": [
+        "ru",
+        "hy"
+      ],
+      "changedBodyCells": 26,
+      "updatedSharedBibliographyEntries": 3
+    },
+    "bitcoinInfrastructureRights": {
+      "ownerConfirmedOn": "2026-11-28",
+      "scope": "Luminara-owned educational text and translations in the 65 exported scenes",
+      "license": "CC-BY-SA-4.0"
+    }
   },
   "licensing": {
     "software": "AGPL-3.0 (existing LICENSE preserved)",
@@ -45,7 +72,7 @@
   ],
   "historyRewrite": false,
   "notIncluded": [
-    "Bitcoin Infrastructure lesson bodies and hosted CMS data",
+    "Raw hosted CMS records and operational metadata",
     "Full hosted resolver and protected-media integration",
     "Full hosted interface and reviewer administration",
     "Production configuration and credentials",

@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch11:s03",
+  "topic_key": "bitcoin-atlas-v2-ch11",
+  "sort": 3,
+  "title": {
+    "ru": "Правило сервиса и правило Bitcoin",
+    "en": "Service rules and Bitcoin rules",
+    "uk": "Правила обслуговування та правила Bitcoin",
+    "kk": "Қызмет көрсету ережелері және Bitcoin ережелері",
+    "uz": "Xizmat qoidalari va Bitcoin qoidalari",
+    "es": "Reglas de servicio y reglas Bitcoin",
+    "fr": "Règles de service et règles Bitcoin",
+    "hy": "Ծառայության կանոններ և Bitcoin կանոններ"
+  },
+  "body": {
+    "ru": "## Правило сервиса и правило Bitcoin\n\nЗаконодательство и условия посредника могут менять доступность сервиса, требования к документам и порядок вывода. Это важно для пользователя, даже если правила проверки Bitcoin-блоков не изменились.\n\nНе путайте три события: предложение закона, его принятие и вступление нормы в силу. Статья о голосовании не всегда описывает действующее требование. Для практического решения нужны официальный документ, дата и область применения.\n\nСамостоятельное хранение уменьшает зависимость от разрешения кастодиана, но не освобождает человека от применимого законодательства и не гарантирует доступ к интернету или безопасность устройства. Юридическую обязанность и техническую возможность следует оценивать отдельно.\n\nСохраните в плане источник официальных уведомлений выбранного сервиса. Сообщение в личном чате о «новом обязательном переводе для проверки» не становится подлинным от ссылки на закон.\n",
+    "en": "## Service rules and Bitcoin rules\n\nLegislation and an intermediary's terms can change service availability, documentation requirements and withdrawal procedures. That matters even when Bitcoin block-validation rules remain unchanged.\n\nSeparate a legislative proposal, adoption and entry into force. A report about a vote does not necessarily describe a current obligation. Practical decisions need the official document, date and scope.\n\nSelf-custody reduces dependence on a custodian's permission but does not exempt a person from applicable law or guarantee connectivity and device security. Assess legal obligations separately from technical capabilities.\n\nRecord the service's official notification source. A private message demanding a “mandatory verification transfer” does not become authentic by mentioning legislation.\n",
+    "uk": "## Правила обслуговування та правила Bitcoin\n\nЗаконодавство та умови посередника можуть змінювати доступність послуг, вимоги до документації та процедури вилучення. Це має значення, навіть якщо правила перевірки блоків Bitcoin залишаються незмінними.\n\nРозділіть законодавчу пропозицію, прийняття та набрання чинності. Звіт про голосування не обов'язково описує поточні зобов'язання. Для практичних рішень потрібен офіційний документ, дата та обсяг.\n\nСамоохорона зменшує залежність від дозволу опікуна, але не звільняє особу від чинного законодавства та не гарантує підключення та безпеку пристрою. Оцініть юридичні зобов'язання окремо від технічних можливостей.\n\nЗапишіть офіційне джерело сповіщень служби. Приватне повідомлення з вимогою «передачі обов’язкової перевірки» не стає автентичним через згадку про законодавство.",
+    "kk": "## Қызмет көрсету ережелері және Bitcoin ережелері\n\nЗаңнама және делдал шарттары қызметтің қолжетімділігін, құжаттама талаптарын және қайтарып алу процедураларын өзгертуі мүмкін. Бұл тіпті Bitcoin блокты тексеру ережелері өзгеріссіз қалған кезде де маңызды.\n\nЗаңнамалық ұсынысты бөлу, қабылдау және күшіне енгізу. Дауыс беру туралы есеп міндетті түрде ағымдағы міндеттемені сипаттамайды. Практикалық шешімдер ресми құжатты, күні мен көлемін қажет етеді.\n\nӨзін-өзі ұстау кастодианның рұқсатына тәуелділікті азайтады, бірақ адамды қолданыстағы заңнан босатпайды немесе қосылым мен құрылғы қауіпсіздігіне кепілдік бермейді. Заңды міндеттемелерді техникалық мүмкіндіктерден бөлек бағалаңыз.\n\nҚызметтің ресми хабарландыру көзін жазып алыңыз. «Міндетті түрде тексеруді тапсыруды» талап ететін жеке хабарлама заңнаманы еске түсіру арқылы түпнұсқа болып табылмайды.",
+    "uz": "## Xizmat qoidalari va Bitcoin qoidalari\n\nQonunchilik va vositachining shartlari xizmatning mavjudligi, hujjatlar talablari va pul olish tartib-qoidalarini oʻzgartirishi mumkin. Bu hatto Bitcoin blokni tekshirish qoidalari oʻzgarishsiz qolganda ham muhimdir.\n\nQonun loyihasini ajratish, qabul qilish va kuchga kirishi. Ovoz berish toʻgʻrisidagi hisobot joriy majburiyatni tavsiflashi shart emas. Amaliy qarorlar rasmiy hujjat, sana va qamrovni talab qiladi.\n\nOʻz-oʻzini himoya qilish vasiyning ruxsatiga bogʻliqlikni kamaytiradi, lekin shaxsni amaldagi qonunchilikdan ozod qilmaydi yoki ulanish va qurilma xavfsizligini kafolatlamaydi. Yuridik majburiyatlarni texnik imkoniyatlardan alohida baholang.\n\nXizmatning rasmiy xabar manbasini yozib oling. \"Majburiy tekshirishni oʻtkazish\" talab qilingan shaxsiy xabar qonun hujjatlarini eslatib, haqiqiy boʻlmaydi.",
+    "es": "## Reglas de servicio y reglas Bitcoin\n\nLa legislación y los términos de un intermediario pueden cambiar la disponibilidad del servicio, los requisitos de documentación y los procedimientos de retiro. Eso es importante incluso cuando las reglas de validación de bloques Bitcoin permanecen sin cambios.\n\nSeparar propuesta legislativa, adopción y entrada en vigor. Un informe sobre una votación no necesariamente describe una obligación actual. Las decisiones prácticas necesitan el documento oficial, la fecha y el alcance.\n\nLa autocustodia reduce la dependencia del permiso del custodio, pero no exime a una persona de la ley aplicable ni garantiza la conectividad y la seguridad del dispositivo. Evaluar las obligaciones legales por separado de las capacidades técnicas.\n\nRegistre la fuente de notificación oficial del servicio. Un mensaje privado que exige una “transferencia de verificación obligatoria” no se vuelve auténtico al mencionar la legislación.",
+    "fr": "## Règles de service et règles Bitcoin\n\nLa législation et les conditions d'un intermédiaire peuvent modifier la disponibilité du service, les exigences en matière de documentation et les procédures de retrait. Cela compte même lorsque les règles de validation de bloc Bitcoin restent inchangées.\n\nSéparez une proposition législative, son adoption et son entrée en vigueur. Un rapport sur un vote ne décrit pas nécessairement une obligation actuelle. Les décisions pratiques nécessitent le document officiel, la date et la portée.\n\nL'autoconservation réduit la dépendance à l'égard de l'autorisation d'un dépositaire, mais n'exempte pas une personne de la loi applicable ni ne garantit la connectivité et la sécurité des appareils. Évaluez les obligations juridiques séparément des capacités techniques.\n\nEnregistrez la source de notification officielle du service. Un message privé exigeant un « transfert de vérification obligatoire » ne devient pas authentique en mentionnant une législation.",
+    "hy": "## Ծառայության կանոններ և Bitcoin կանոններ\n\nՕրենսդրությունը և միջնորդի պայմանները կարող են փոխել ծառայության հասանելիությունը, փաստաթղթերի պահանջները և դուրսբերման ընթացակարգերը: Դա կարևոր է նույնիսկ այն դեպքում, երբ Bitcoin արգելափակման վավերացման կանոնները մնում են անփոփոխ։\n\nԱռանձնացնել օրենսդրական առաջարկ, ընդունում և ուժի մեջ մտնել: Քվեարկության մասին զեկույցը պարտադիր չէ, որ նկարագրի ընթացիկ պարտավորությունը: Գործնական որոշումների համար անհրաժեշտ է պաշտոնական փաստաթուղթ, ամսաթիվ և շրջանակ։\n\nԻնքնապահպանությունը նվազեցնում է կախվածությունը պահառուի թույլտվությունից, սակայն չի ազատում անձին կիրառելի օրենսդրությունից և չի երաշխավորում կապի և սարքի անվտանգությունը: Գնահատեք իրավական պարտավորությունները տեխնիկական հնարավորություններից առանձին։\n\nԳրանցեք ծառայության պաշտոնական ծանուցման աղբյուրը: «Պարտադիր ստուգման փոխանցում» պահանջող անձնական հաղորդագրությունը վավերական չի դառնում օրենսդրության հիշատակմամբ։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Mining",
+        "en": "Bitcoin Developer Guide — Mining",
+        "uk": "Bitcoin Developer Guide — Mining",
+        "kk": "Bitcoin Developer Guide — Mining",
+        "uz": "Bitcoin Developer Guide — Mining",
+        "es": "Bitcoin Developer Guide — Mining",
+        "fr": "Bitcoin Developer Guide — Mining",
+        "hy": "Bitcoin Developer Guide — Mining"
+      },
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

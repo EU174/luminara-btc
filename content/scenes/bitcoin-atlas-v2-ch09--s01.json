@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=1",
+  "ck": "bitcoin-atlas-v2-ch09:s01",
+  "topic_key": "bitcoin-atlas-v2-ch09",
+  "sort": 1,
+  "title": {
+    "ru": "BitVM: проверять спор, а не всё вычисление",
+    "en": "BitVM: checking a dispute instead of the whole computation",
+    "uk": "BitVM: перевірка суперечки замість повного обчислення",
+    "kk": "BitVM: бүкіл есептеудің орнына дауды тексеру",
+    "uz": "BitVM: butun hisoblash oʻrniga bahsni tekshirish",
+    "es": "BitVM: comprobar una disputa en lugar de todo el cálculo",
+    "fr": "BitVM : vérifier un litige au lieu de l'ensemble du calcul",
+    "hy": "BitVM. ստուգում է վեճը ամբողջ հաշվարկի փոխարեն"
+  },
+  "body": {
+    "ru": "## BitVM: проверять спор, а не всё вычисление\n\nBitcoin Script намеренно ограничен. Идея BitVM — вынести сложное вычисление за пределы основной сети, а в Bitcoin разрешать спор о его результате. Это не превращает каждый узел в универсальную вычислительную машину.\n\nУчастники заранее задают механизм утверждений, оспаривания и выплат. Некорректное утверждение должно иметь проверяемое опровержение и последствия для заявителя. Между исследовательской идеей и работающим продуктом остаются вопросы размера транзакций, стоимости спора, подготовки и наблюдения.\n\nРазные версии BitVM и разные мосты имеют разные условия. Фраза «работает без изменения консенсуса» говорит о совместимости с правилами Bitcoin, но не гарантирует отсутствие доверия ко всем остальным компонентам.\n",
+    "en": "## BitVM: checking a dispute instead of the whole computation\n\nBitcoin Script is deliberately constrained. BitVM's idea is to perform complex computation off chain and use Bitcoin to resolve a dispute about its result. It does not turn every node into a general-purpose computer.\n\nParticipants establish assertions, challenges and payment conditions in advance. An incorrect claim must admit a checkable refutation and consequences for its maker. Moving from research to a product also involves transaction sizes, dispute costs, setup and monitoring.\n\nBitVM versions and bridge implementations have different conditions. “No consensus change required” describes compatibility with Bitcoin's rules; it does not guarantee that every other component is trust-free.\n",
+    "uk": "## BitVM: перевірка суперечки замість повного обчислення\n\nBitcoin Script навмисно обмежено. Ідея BitVM полягає в тому, щоб виконувати складні обчислення поза ланцюгом і використовувати Bitcoin для вирішення суперечок щодо результатів. Це не перетворює кожен вузол на комп'ютер загального призначення.\n\nУчасники заздалегідь встановлюють твердження, виклики та умови оплати. Неправильне твердження повинно допускати перевірене спростування та наслідки для його автора. Перехід від дослідження до продукту також передбачає розміри транзакцій, витрати на розгляд суперечок, налаштування та моніторинг.\n\nВерсії BitVM і реалізації мостів мають різні умови. «Зміна консенсусу не потрібна» описує сумісність із правилами Bitcoin; це не гарантує, що будь-який інший компонент є надійним.",
+    "kk": "## BitVM: бүкіл есептеудің орнына дауды тексеру\n\nBitcoin Script әдейі шектелген. BitVM идеясы тізбектен тыс күрделі есептеулерді орындау және оның нәтижесі туралы дауды шешу үшін Bitcoin пайдалану болып табылады. Ол әрбір түйінді жалпы мақсаттағы компьютерге айналдырмайды.\n\nҚатысушылар бекітулерді, шақыруларды және төлем шарттарын алдын ала белгілейді. Қате талап тексерілетін теріске шығаруды және оны жасаушы үшін салдарларды мойындауға тиіс. Зерттеуден өнімге көшу транзакция өлшемдерін, даулардың шығындарын, орнатуды және бақылауды қамтиды.\n\nBitVM нұсқалары мен көпірді іске асыруда әртүрлі шарттар бар. \"Консенсусты өзгерту қажет емес\" Bitcoin ережелерімен үйлесімділікті сипаттайды; ол кез келген басқа құрамдастардың сенімсіз екендігіне кепілдік бермейді.",
+    "uz": "## BitVM: butun hisoblash oʻrniga bahsni tekshirish\n\nBitcoin Script ataylab cheklangan. BitVM gʻoyasi zanjirdan tashqari murakkab hisoblashni amalga oshirish va uning natijasi boʻyicha nizoni hal qilish uchun Bitcoin dan foydalanishdir. U har bir tugunni umumiy maqsadli kompyuterga aylantirmaydi.\n\nIshtirokchilar daʻvolar, eʻtirozlar va toʻlov shartlarini oldindan belgilaydilar. Notoʻgʻri daʻvo tekshirilishi mumkin boʻlgan rad etishni va uni ishlab chiqaruvchi uchun oqibatlarini tan olishi kerak. Tadqiqotdan mahsulotga oʻtish, shuningdek, tranzaksiya oʻlchamlari, nizolar xarajatlari, sozlash va monitoringni oʻz ichiga oladi.\n\nBitVM versiyalari va koʻprik ilovalari turli shartlarga ega. “Konsensusni oʻzgartirish shart emas” Bitcoin qoidalariga muvofiqlikni tavsiflaydi; boshqa har bir komponent ishonchsiz ekanligiga kafolat bermaydi.",
+    "es": "## BitVM: comprobar una disputa en lugar de todo el cálculo\n\nBitcoin Script está restringido deliberadamente. La idea de BitVM es realizar cálculos complejos fuera de la cadena y utilizar Bitcoin para resolver una disputa sobre su resultado. No convierte cada nodo en una computadora de uso general.\n\nLos participantes establecen con antelación afirmaciones, impugnaciones y condiciones de pago. Una afirmación incorrecta debe admitir una refutación comprobable y consecuencias para quien la formula. Pasar de la investigación a un producto también implica tamaños de transacciones, costos de disputa, configuración y monitoreo.\n\nLas versiones de BitVM y las implementaciones de puentes tienen diferentes condiciones. “No se requiere cambio de consenso” describe la compatibilidad con las reglas de Bitcoin; no garantiza que todos los demás componentes sean libres de confianza.",
+    "fr": "## BitVM : vérifier un litige au lieu de l'ensemble du calcul\n\nBitcoin Script est délibérément contraint. L'idée de BitVM est d'effectuer des calculs complexes hors chaîne et d'utiliser Bitcoin pour résoudre un différend concernant son résultat. Cela ne transforme pas chaque nœud en un ordinateur à usage général.\n\nLes participants établissent à l’avance les affirmations, les défis et les conditions de paiement. Une affirmation incorrecte doit admettre une réfutation vérifiable et des conséquences pour son auteur. Passer de la recherche à un produit implique également la taille des transactions, les coûts des litiges, la configuration et le suivi.\n\nLes versions BitVM et les implémentations de pont ont des conditions différentes. « Aucun changement de consensus requis » décrit la compatibilité avec les règles de Bitcoin ; cela ne garantit pas que tous les autres composants sont sans confiance.",
+    "hy": "## BitVM. ստուգում է վեճը ամբողջ հաշվարկի փոխարեն\n\nBitcoin Script-ը միտումնավոր սահմանափակված է: BitVM-ի գաղափարն է կատարել բարդ հաշվարկներ առանց շղթայի և օգտագործել Bitcoin՝ դրա արդյունքի շուրջ վեճը լուծելու համար: Այն չի վերածում յուրաքանչյուր հանգույց ընդհանուր նշանակության համակարգչի։\n\nՄասնակիցները նախօրոք սահմանում են պնդումներ, մարտահրավերներ և վճարման պայմաններ: Սխալ հայցը պետք է ընդունի ստուգելի հերքում և հետևանքներ դրա հեղինակի համար: Հետազոտությունից ապրանք տեղափոխելը նաև ներառում է գործարքների չափերը, վեճերի ծախսերը, տեղադրումը և մոնիտորինգը։\n\nBitVM տարբերակները և կամուրջների իրականացումը տարբեր պայմաններ ունեն: «Կոնսենսուսի փոփոխություն չի պահանջվում» նկարագրում է համատեղելիությունը Bitcoin-ի կանոնների հետ. դա չի երաշխավորում, որ յուրաքանչյուր այլ բաղադրիչ անվստահելի է։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "BitVM2 — Permissionless verification on Bitcoin",
+        "en": "BitVM2 — Permissionless verification on Bitcoin",
+        "uk": "BitVM2 — Permissionless verification on Bitcoin",
+        "kk": "BitVM2 — Permissionless verification on Bitcoin",
+        "uz": "BitVM2 — Permissionless verification on Bitcoin",
+        "es": "BitVM2 — Permissionless verification on Bitcoin",
+        "fr": "BitVM2 — Permissionless verification on Bitcoin",
+        "hy": "BitVM2 — Permissionless verification on Bitcoin"
+      },
+      "url": "https://bitvm.org/bitvm2",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "en": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "kk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uz": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "es": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "fr": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "hy": "BitVM2 — Bridging Bitcoin to Second Layers"
+      },
+      "url": "https://bitvm.org/bitvm_bridge.pdf",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch13:s02",
+  "topic_key": "bitcoin-atlas-v2-ch13",
+  "sort": 2,
+  "title": {
+    "ru": "Следить за предложением и активацией отдельно",
+    "en": "Track proposals separately from activation",
+    "uk": "Відстежуйте пропозиції окремо від активації",
+    "kk": "Ұсыныстарды белсендіруден бөлек қадағалаңыз",
+    "uz": "Takliflarni faollashtirishdan alohida kuzatib boring",
+    "es": "Realice un seguimiento de las propuestas por separado de la activación",
+    "fr": "Suivre les propositions séparément de l'activation",
+    "hy": "Հետևեք առաջարկներին ակտիվացումից առանձին"
+  },
+  "body": {
+    "ru": "## Следить за предложением и активацией отдельно\n\nУ новой возможности есть несколько состояний: идея, опубликованное предложение, реализация, испытания и принятие соответствующих правил. Наличие номера BIP само по себе не включает функцию в Bitcoin.\n\nДля ковенантов и защиты от квантовых атак проверяйте конкретный документ и его статус, а затем реализацию и фактическое состояние сети. Не переводите средства на незнакомый тип адреса по обещанию будущей активации.\n\nХалвинг привязан к высоте блока, поэтому календарная оценка может меняться. Обновление программы тоже не следует устанавливать только потому, что в чате появилась ссылка: сверяйте официальный канал, подписи и инструкцию для своей системы.\n\nЦель наблюдения — понимать изменения, от которых зависит ваш кошелёк, а не угадывать их влияние на цену.\n",
+    "en": "## Track proposals separately from activation\n\nA new capability passes through distinct states: an idea, published proposal, implementation, tests and adoption of the relevant rules. A BIP number alone does not enable a Bitcoin feature.\n\nFor covenants and quantum-resistance proposals, check the specific document and status, then implementations and actual network conditions. Do not send funds to an unfamiliar address type based on promised activation.\n\nA halving is tied to block height, so its calendar estimate can move. Do not install software merely because a link appeared in a chat: verify official channels, signatures and instructions for your system.\n\nMonitoring should clarify changes your wallet depends on, rather than predict their effect on price.\n",
+    "uk": "## Відстежуйте пропозиції окремо від активації\n\nНова здатність проходить через різні стани: ідея, опублікована пропозиція, реалізація, випробування та прийняття відповідних правил. Один лише номер BIP не вмикає функцію Bitcoin.\n\nДля угод і пропозицій щодо квантового опору перевірте конкретний документ і статус, а потім впровадження та фактичні умови мережі. Не надсилайте кошти на незнайомий тип адреси на основі обіцяної активації.\n\nХалвінг прив'язаний до висоти блоку, тому його календарна оцінка може змінюватися. Не встановлюйте програмне забезпечення лише тому, що в чаті з’явилося посилання: перевірте офіційні канали, підписи та інструкції для вашої системи.\n\nМоніторинг повинен уточнювати зміни, від яких залежить ваш гаманець, а не прогнозувати їхній вплив на ціну.",
+    "kk": "## Ұсыныстарды белсендіруден бөлек қадағалаңыз\n\nЖаңа мүмкіндік әр түрлі күйлерден өтеді: идея, жарияланған ұсыныс, іске асыру, сынақтар және тиісті ережелерді қабылдау. BIP санының өзі Bitcoin мүмкіндігін қоспайды.\n\nКелісімшарттар мен кванттық қарсылық ұсыныстары үшін арнайы құжат пен күйді, содан кейін іске асыруды және нақты желі шарттарын тексеріңіз. Уәде етілген белсендіру негізінде бейтаныс мекенжай түріне ақша жібермеңіз.\n\nЖартылай бөлу блок биіктігіне байланысты, сондықтан оның күнтізбелік бағалауы қозғалуы мүмкін. Сілтеме чатта пайда болғандықтан ғана бағдарламалық құралды орнатпаңыз: жүйеңізге арналған ресми арналарды, қолтаңбаларды және нұсқауларды тексеріңіз.\n\nМониторинг олардың бағаға әсерін болжаудан гөрі, әмияныңызға байланысты өзгерістерді түсіндіруі керек.",
+    "uz": "## Takliflarni faollashtirishdan alohida kuzatib boring\n\nYangi qobiliyat alohida holatlardan oʻtadi: gʻoya, eʻlon qilingan taklif, amalga oshirish, sinovlar va tegishli qoidalarni qabul qilish. BIP raqamining oʻzi Bitcoin funksiyasini yoqmaydi.\n\nShartnomalar va kvant qarshilik takliflari uchun maxsus hujjat va holatni, soʻngra amalga oshirish va haqiqiy tarmoq sharoitlarini tekshiring. Vaʻda qilingan faollashtirish asosida notanish manzil turiga pul yubormang.\n\nYarimlash blok balandligi bilan bogʻlangan, shuning uchun uning kalendar smetasi harakatlanishi mumkin. Suhbatda havola paydo boʻlgani uchun dasturni oʻrnatmang: tizimingiz uchun rasmiy kanallar, imzolar va koʻrsatmalarni tekshiring.\n\nMonitoring sizning hamyoningiz bogʻliq boʻlgan oʻzgarishlarni ularning narxga taʻsirini taxmin qilish oʻrniga aniqlab berishi kerak.",
+    "es": "## Realice un seguimiento de las propuestas por separado de la activación\n\nUna nueva capacidad pasa por distintos estados: idea, propuesta publicada, implementación, pruebas y adopción de las reglas pertinentes. Un número BIP por sí solo no habilita una función Bitcoin.\n\nPara convenios y propuestas de resistencia cuántica, consulte el documento y el estado específicos, luego las implementaciones y las condiciones reales de la red. No envíe fondos a un tipo de dirección desconocido según la activación prometida.\n\nUna reducción a la mitad está ligada a la altura del bloque, por lo que su estimación de calendario puede moverse. No instales software simplemente porque apareció un enlace en un chat: verifica los canales oficiales, firmas e instrucciones de tu sistema.\n\nEl seguimiento debería aclarar los cambios de los que depende su billetera, en lugar de predecir su efecto en el precio.",
+    "fr": "## Suivre les propositions séparément de l'activation\n\nUne nouvelle capacité passe par des états distincts : une idée, une proposition publiée, une mise en œuvre, des tests et l'adoption des règles pertinentes. Un numéro BIP seul n’active pas une fonctionnalité Bitcoin.\n\nPour les engagements et les propositions de résistance quantique, vérifiez le document et le statut spécifiques, puis les implémentations et les conditions réelles du réseau. N'envoyez pas de fonds à un type d'adresse inconnu sur la base de l'activation promise.\n\nUne réduction de moitié est liée à la hauteur du bloc, donc son estimation calendaire peut bouger. N'installez pas de logiciel simplement parce qu'un lien est apparu dans un chat : vérifiez les canaux officiels, les signatures et les instructions de votre système.\n\nLa surveillance doit clarifier les changements dont dépend votre portefeuille, plutôt que de prédire leur effet sur le prix.",
+    "hy": "## Հետևեք առաջարկներին ակտիվացումից առանձին\n\nՆոր կարողությունն անցնում է տարբեր վիճակներով՝ գաղափար, հրապարակված առաջարկ, իրականացում, փորձարկումներ և համապատասխան կանոնների ընդունում: Միայն BIP համարը չի միացնում Bitcoin հատկությունը։\n\nՈւխտերի և քվանտային դիմադրության առաջարկների համար ստուգեք կոնկրետ փաստաթուղթը և կարգավիճակը, այնուհետև իրականացումները և ցանցի փաստացի պայմանները: Մի ուղարկեք միջոցներ անծանոթ հասցեի տեսակի վրա՝ հիմնվելով խոստացված ակտիվացման վրա։\n\nՀալվինգը կապված է բլոկի բարձրության հետ, ուստի դրա օրացուցային գնահատականը կարող է շարժվել: Մի տեղադրեք ծրագրակազմ միայն այն պատճառով, որ չաթում հղում է հայտնվել. ստուգեք ձեր համակարգի պաշտոնական ալիքները, ստորագրությունները և հրահանգները։\n\nՄոնիտորինգը պետք է հստակեցնի այն փոփոխությունները, որոնցից կախված է ձեր դրամապանակը, այլ ոչ թե կանխատեսի դրանց ազդեցությունը գնի վրա։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 360 — Pay-to-Merkle-Root",
+        "en": "BIP 360 — Pay-to-Merkle-Root",
+        "uk": "BIP 360 — Pay-to-Merkle-Root",
+        "kk": "BIP 360 — Pay-to-Merkle-Root",
+        "uz": "BIP 360 — Pay-to-Merkle-Root",
+        "es": "BIP 360 — Pay-to-Merkle-Root",
+        "fr": "BIP 360 — Pay-to-Merkle-Root",
+        "hy": "BIP 360 — Pay-to-Merkle-Root"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

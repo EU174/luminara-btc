@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=1",
+  "ck": "bitcoin-atlas-v2-ch13:s01",
+  "topic_key": "bitcoin-atlas-v2-ch13",
+  "sort": 1,
+  "title": {
+    "ru": "План, который можно обновлять",
+    "en": "A plan you can update",
+    "uk": "План, який можна оновити",
+    "kk": "Жаңарта алатын жоспар",
+    "uz": "Siz yangilashingiz mumkin boʻlgan reja",
+    "es": "Un plan que puedes actualizar",
+    "fr": "Un forfait que vous pouvez mettre à jour",
+    "hy": "Պլան, որը կարող եք թարմացնել"
+  },
+  "body": {
+    "ru": "## План, который можно обновлять\n\nПоследняя глава — о плане действий, а не о прогнозе цены. Его опора — проверенные условия: как вы храните ключи, как восстанавливаете доступ и что знаете о зависимостях своих платежей.\n\nПравила регулируемых сервисов и требования к данным меняются. Для конкретной страны нужно проверять действующий официальный текст, область применения и дату вступления нормы в силу. Заголовок «запрет анонимности» не объясняет, идёт ли речь об учётной записи посредника, программном обеспечении или самостоятельном хранении.\n\nВ личном плане укажите, где вы будете проверять изменения и как они повлияют на выбранный способ доступа. Этот курс не заменяет консультацию по вашей юрисдикции и не обещает правовую защищённость любого платежа.\n",
+    "en": "## A plan you can update\n\nThe final chapter concerns an action plan, not a price forecast. Base it on verified conditions: key custody, recovery and the dependencies of your payments.\n\nRegulated-service rules and data requirements change. For a particular country, check the official text, scope and effective date. A headline about an “anonymity ban” does not establish whether it concerns an intermediary account, software or self-custody.\n\nRecord where you will verify changes and how they affect your chosen access method. This course does not replace jurisdiction-specific advice or promise legal protection for every payment.\n",
+    "uk": "## План, який можна оновити\n\nОстанній розділ стосується плану дій, а не прогнозу цін. Базуйтеся на перевірених умовах: зберігання ключів, відновлення та залежність ваших платежів.\n\nЗмінюються правила регламентованих послуг і вимоги до даних. Для певної країни перевірте офіційний текст, сферу дії та дату набуття чинності. Заголовок про «заборону анонімності» не визначає, чи це стосується посередницького облікового запису, програмного забезпечення чи самоохорони.\n\nЗапишіть, де ви перевірятимете зміни та як вони впливають на обраний вами метод доступу. Цей курс не замінює поради щодо конкретної юрисдикції та не обіцяє правовий захист для кожного платежу.",
+    "kk": "## Жаңарта алатын жоспар\n\nСоңғы тарауда баға болжамы емес, әрекет жоспары қарастырылады. Оны расталған шарттарға негіздеңіз: негізгі сақтау, қалпына келтіру және төлемдеріңізге тәуелділік.\n\nРеттелетін қызмет ережелері мен деректерге қойылатын талаптар өзгереді. Белгілі бір ел үшін ресми мәтінді, қолдану аясын және күшіне ену күнін тексеріңіз. «Анонимділікке тыйым салу» туралы тақырып оның делдал шотына, бағдарламалық жасақтамаға немесе кілттерді өзінде сақтауға қатысты екенін анықтамайды.\n\nӨзгерістерді қай жерде тексеретініңізді және олардың таңдалған кіру әдісіне қалай әсер ететінін жазыңыз. Бұл курс юрисдикцияға қатысты кеңестерді алмастырмайды немесе әрбір төлем үшін құқықтық қорғауды уәде етпейді.",
+    "uz": "## Siz yangilashingiz mumkin boʻlgan reja\n\nYakuniy bob narx prognoziga emas, balki harakatlar rejasiga tegishli. Tasdiqlangan shartlarga asoslang: asosiy saqlash, qayta tiklash va toʻlovlaringizga bogʻliqlik.\n\nTartibga solinadigan xizmat qoidalari va maʻlumotlar talablari oʻzgaradi. Muayyan mamlakat uchun rasmiy matnni, koʻlamini va kuchga kirish sanasini tekshiring. \"Anonimlikni taqiqlash\" haqidagi sarlavha bu vositachi hisob, dasturiy taʻminot yoki oʻz-oʻzini saqlashga tegishli ekanligini aniqlamaydi.\n\nOʻzgarishlarni qayerda tekshirishingiz va ular siz tanlagan kirish usuliga qanday taʻsir qilishini yozib oling. Ushbu kurs yurisdiktsiyaga oid maslahatlarni almashtirmaydi yoki har bir toʻlov uchun huquqiy himoyani vaʻda qilmaydi.",
+    "es": "## Un plan que puedes actualizar\n\nEl último capítulo trata de un plan de acción, no de una previsión de precios. Básate en condiciones verificadas: custodia de claves, recuperación y dependencias de tus pagos.\n\nLas reglas de los servicios regulados y los requisitos de datos cambian. Para un país en particular, consulte el texto oficial, el alcance y la fecha de vigencia. Un titular sobre una “prohibición de anonimato” no establece si se trata de una cuenta intermediaria, software o autocustodia.\n\nRegistre dónde verificará los cambios y cómo afectan el método de acceso elegido. Este curso no reemplaza el asesoramiento específico de cada jurisdicción ni promete protección legal para cada pago.",
+    "fr": "## Un forfait que vous pouvez mettre à jour\n\nLe dernier chapitre concerne un plan d’action et non une prévision de prix. Basez-le sur des conditions vérifiées : garde des clés, récupération et dépendances de vos paiements.\n\nLes règles des services réglementés et les exigences en matière de données changent. Pour un pays particulier, vérifiez le texte officiel, la portée et la date d'entrée en vigueur. Un titre sur une « interdiction de l’anonymat » ne précise pas s’il s’agit d’un compte intermédiaire, d’un logiciel ou d’une auto-conservation.\n\nEnregistrez où vous vérifierez les modifications et comment elles affectent la méthode d'accès que vous avez choisie. Ce cours ne remplace pas les conseils spécifiques à la juridiction et ne promet pas de protection juridique pour chaque paiement.",
+    "hy": "## Պլան, որը կարող եք թարմացնել\n\nՎերջին գլուխը վերաբերում է գործողությունների ծրագրին, այլ ոչ թե գնի կանխատեսմանը: Հիմնեք այն ստուգված պայմանների վրա՝ հիմնական պահառություն, վերականգնում և ձեր վճարումների կախվածությունը։\n\nՓոխվում են կարգավորվող ծառայության կանոնները և տվյալների պահանջները: Որոշակի երկրի համար ստուգեք պաշտոնական տեքստը, շրջանակը և ուժի մեջ մտնելու ամսաթիվը: «Անանունության արգելքի» մասին վերնագիրը չի պարզում, թե արդյոք դա վերաբերում է միջնորդի հաշվին, ծրագրային ապահովմանը, թե ինքնախնամակալությանը։\n\nԳրանցեք, թե որտեղ եք ստուգելու փոփոխությունները և ինչպես են դրանք ազդում ձեր ընտրած մուտքի մեթոդի վրա: Այս դասընթացը չի փոխարինում իրավասությանն առնչվող խորհրդատվություն կամ իրավական պաշտպանություն խոստանում յուրաքանչյուր վճարման համար։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 360 — Pay-to-Merkle-Root",
+        "en": "BIP 360 — Pay-to-Merkle-Root",
+        "uk": "BIP 360 — Pay-to-Merkle-Root",
+        "kk": "BIP 360 — Pay-to-Merkle-Root",
+        "uz": "BIP 360 — Pay-to-Merkle-Root",
+        "es": "BIP 360 — Pay-to-Merkle-Root",
+        "fr": "BIP 360 — Pay-to-Merkle-Root",
+        "hy": "BIP 360 — Pay-to-Merkle-Root"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

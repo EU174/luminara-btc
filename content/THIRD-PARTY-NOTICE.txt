@@ -2,4 +2,8 @@ Third-party quotations, references and remote media keep their own rights.
 The CC BY-SA notice covers Luminara-owned educational contributions only.
 Do not treat a citation or availability online as permission to redistribute
 the referenced work. Keep its attribution and any supplied original notices.
+The Bitcoin Infrastructure lesson files contain bibliographic links to source
+material. These links and titles identify works by their respective authors
+and publishers. Consult the source for the rights that apply to that work.
+
 Software licences are unchanged. No external media files are relicensed here.

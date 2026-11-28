@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch08:s02",
+  "topic_key": "bitcoin-atlas-v2-ch08",
+  "sort": 2,
+  "title": {
+    "ru": "Liquid: ошибка проверки и общий отказ",
+    "en": "Liquid: a validation bug and a shared failure",
+    "uk": "Liquid: помилка перевірки та спільна помилка",
+    "kk": "Сұйықтық: тексеру қатесі және ортақ сәтсіздік",
+    "uz": "Suyuqlik: tekshirish xatosi va umumiy nosozlik",
+    "es": "Liquid: un error de validación y un fallo compartido",
+    "fr": "Liquid : un bug de validation et un échec partagé",
+    "hy": "Հեղուկ. վավերացման վրիպակ և ընդհանուր ձախողում"
+  },
+  "body": {
+    "ru": "## Liquid: ошибка проверки и общий отказ\n\nВ отчёте Blockstream от 23 сентября 2026 года описан инцидент 6 сентября: ошибка кэша проверки rangeproof в Elements позволила принять выпуск примерно 4 000 необеспеченных L-BTC. Последующий вывод прошёл через обычный механизм погашения и затронул резерв BTC.\n\nЭто отличается от простого рассказа о краже ключей. Если участники полагаются на одинаковую ошибочную проверку, высокий порог подписей не обеспечивает независимость решений.\n\nОстановка операций, исправление ошибки и восстановление обеспечения — отдельные события. Первичный отчёт фиксирует состояние на дату публикации; его нельзя использовать как доказательство текущего размера резерва или доступности вывода.\n\nВывод для пользователя: проверяйте не только количество подписантов, но и общий программный код, порядок обновления и условия аварийного выхода. Здесь рассматривается отдельная сеть; описанный выпуск L-BTC не являлся выпуском дополнительных BTC в основной сети Bitcoin.\n",
+    "en": "## Liquid: a validation bug and a shared failure\n\nBlockstream's September 23, 2026 report describes the September 6 incident: an Elements rangeproof verification-cache bug allowed approximately 4,000 unbacked L-BTC to be accepted. Subsequent withdrawals used the normal redemption mechanism and affected the BTC reserve.\n\nThis differs from simply stealing keys. If participants depend on the same faulty validation, a high signature threshold does not make their decisions independent.\n\nSuspension, remediation and reserve restoration are separate events. The primary report describes conditions at publication; it cannot establish today's reserve or withdrawal availability.\n\nExamine shared software, upgrade procedures and emergency exit as well as signer counts. This concerns a separate network: the L-BTC issuance did not create additional BTC on Bitcoin's base chain.\n",
+    "uk": "## Liquid: помилка перевірки та спільна помилка\n\nЗвіт Blockstream за вересень 23, 2026 описує інцидент 6 за вересень: помилка верифікаційного кешу, що захищена від діапазону Elements, дозволила приблизно 4,000 незахищеному L-BTC бути прийнято. Подальші зняття використовували звичайний механізм викупу та вплинули на резерв BTC.\n\nЦе відрізняється від простого крадіжки ключів. Якщо учасники залежать від тієї самої помилкової перевірки, високий поріг підписів не робить їхні рішення незалежними.\n\nПризупинення, рекультивація та відновлення резерву є окремими подіями. Первинний звіт описує умови публікації; він не може встановити сьогоднішній резерв або доступність зняття.\n\nВивчіть спільне програмне забезпечення, процедури оновлення та аварійний вихід, а також кількість підписувачів. Це стосується окремої мережі: випуск L-BTC не створив додаткового BTC в базовому ланцюжку Bitcoin.",
+    "kk": "## Сұйықтық: тексеру қатесі және ортақ сәтсіздік\n\nBlockstream-тің 2026 жылғы 23 қыркүйектегі есебінде 6 қыркүйектегі оқиға сипатталған: Elements жүйесіндегі rangeproof тексеру кэшінің қатесі шамамен 4,000 қамтамасыз етілмеген L-BTC қабылдауға мүмкіндік берді. Кейінгі қаражат шығару қалыпты өтеу тетігін пайдаланып, BTC резервіне әсер етті.\n\nБұл жай ғана кілттерді ұрлаудан ерекшеленеді. Қатысушылар бірдей қате тексеруге тәуелді болса, жоғары қол қою шегі олардың шешімдерін тәуелсіз етпейді.\n\nТоқтату, қалпына келтіру және резервті қалпына келтіру - бұл бөлек оқиғалар. Бастапқы есеп жариялау кезіндегі шарттарды сипаттайды; ол бүгінгі резервті немесе ақшаны алу мүмкіндігін белгілей алмайды.\n\nОртақ бағдарламалық құралды, жаңарту процедураларын және төтенше жағдайдан шығуды, сондай-ақ қол қоюшылардың санын тексеріңіз. Бұл бөлек желіге қатысты: L-BTC шығарылымы Bitcoin негізгі тізбегінде қосымша BTC жасамады.",
+    "uz": "## Suyuqlik: tekshirish xatosi va umumiy nosozlik\n\nBlockstreamʻning 2026-yil 23-sentabrdagi hisobotida 6-sentabrdagi hodisa tasvirlangan: Elements tizimidagi rangeproof tekshirish keshi xatosi taxminan 4,000 ta taʻminot bilan qoplanmagan L-BTCni qabul qilishga imkon bergan. Keyingi mablagʻ yechishlar odatiy qaytarish mexanizmidan foydalangan va BTC zaxirasiga taʻsir qilgan.\n\nBu oddiygina kalitlarni oʻgʻirlashdan farq qiladi. Agar ishtirokchilar bir xil notoʻgʻri tekshirishga bogʻliq boʻlsa, yuqori imzo chegarasi ularning qarorlarini mustaqil qilmaydi.\n\nToʻxtatib turish, tuzatish va zaxirani tiklash alohida hodisalardir. Birlamchi hisobot nashr qilish shartlarini tavsiflaydi; u bugungi zahirani yoki pul olish imkoniyatini belgilay olmaydi.\n\nUmumiy dasturiy taʻminot, yangilash tartib-qoidalari va favqulodda vaziyatdan chiqish, shuningdek, imzolaganlar sonini koʻrib chiqing. Bu alohida tarmoqqa tegishli: L-BTC emissiyasi Bitcoin tayanch zanjirida qoʻshimcha BTC yaratmagan.",
+    "es": "## Liquid: un error de validación y un fallo compartido\n\nEl informe Blockstream de septiembre 23, 2026 describe el incidente de septiembre 6: un error de caché de verificación a prueba de rango de Elements permitió que se aceptaran aproximadamente 4,000 L-BTC sin respaldo. Los retiros posteriores utilizaron el mecanismo de reembolso normal y afectaron la reserva BTC.\n\nEsto difiere de simplemente robar llaves. Si los participantes dependen de la misma validación defectuosa, un umbral de firma alto no hace que sus decisiones sean independientes.\n\nLa suspensión, la remediación y la restauración de reservas son eventos separados. El informe principal describe las condiciones en el momento de la publicación; no puede establecer la disponibilidad de reservas o retiros de hoy.\n\nExamine el software compartido, los procedimientos de actualización y las salidas de emergencia, así como el recuento de firmantes. Esto se refiere a una red separada: la emisión de L-BTC no creó BTC adicionales en la cadena base de Bitcoin.",
+    "fr": "## Liquid : un bug de validation et un échec partagé\n\nLe rapport Blockstream de septembre 23, 2026 décrit l'incident 6 de septembre : un bogue du cache de vérification à l'épreuve de la portée d'Elements a permis à environ 4,000 non sauvegardé L-BTC d'être accepté. Les retraits ultérieurs ont utilisé le mécanisme de rachat normal et ont affecté la réserve BTC.\n\nCela diffère du simple vol de clés. Si les participants dépendent de la même validation erronée, un seuil de signature élevé ne rend pas leurs décisions indépendantes.\n\nLa suspension, la remédiation et la restauration des réserves sont des événements distincts. Le rapport principal décrit les conditions de publication ; il ne peut pas établir la réserve ou la disponibilité de retrait d'aujourd'hui.\n\nExaminez les logiciels partagés, les procédures de mise à niveau et les sorties de secours ainsi que le nombre de signataires. Cela concerne un réseau distinct : l'émission L-BTC n'a pas créé de BTC supplémentaire sur la chaîne de base de Bitcoin.",
+    "hy": "## Հեղուկ. վավերացման վրիպակ և ընդհանուր ձախողում\n\nBlockstream-ի՝ 2026 թվականի սեպտեմբերի 23-ի զեկույցը նկարագրում է սեպտեմբերի 6-ի միջադեպը․ Elements-ի rangeproof ստուգման քեշի սխալը թույլ է տվել ընդունել մոտ 4,000 L-BTC՝ առանց համապատասխան ապահովման։ Հետագա դուրսբերումներն օգտագործել են մարման սովորական մեխանիզմը և ազդել BTC պահուստի վրա։\n\nՍա տարբերվում է պարզապես բանալիներ գողանալուց: Եթե մասնակիցները կախված են նույն սխալ վավերացումից, ստորագրության բարձր շեմը նրանց որոշումներն անկախ չի դարձնում։\n\nԿասեցումը, վերականգնումը և արգելոցի վերականգնումը առանձին իրադարձություններ են։ Առաջնային զեկույցը նկարագրում է հրապարակման պայմանները. այն չի կարող հաստատել այսօրվա պահուստի կամ դուրսբերման հասանելիությունը։\n\nՈւսումնասիրեք ընդհանուր ծրագրակազմը, արդիականացման ընթացակարգերը և վթարային ելքը, ինչպես նաև ստորագրողների թիվը: Սա վերաբերում է առանձին ցանցին. L-BTC թողարկումը չի ստեղծել լրացուցիչ BTC Bitcoin-ի բազային շղթայի վրա։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "en": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "kk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uz": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "es": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "fr": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "hy": "Blockstream — Liquid security incident assessment, 2026-09-23"
+      },
+      "url": "https://blog.blockstream.com/liquid-network-security-incident-assessment",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

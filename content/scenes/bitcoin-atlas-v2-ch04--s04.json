@@ -1,0 +1,89 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch04&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch04:s04",
+  "topic_key": "bitcoin-atlas-v2-ch04",
+  "sort": 4,
+  "title": {
+    "ru": "Энергетическая площадка и ИИ",
+    "en": "Energy infrastructure and AI",
+    "uk": "Енергетична інфраструктура та ШІ",
+    "kk": "Энергетикалық инфрақұрылым және АИ",
+    "uz": "Energetika infratuzilmasi va AI",
+    "es": "Infraestructura energética e IA",
+    "fr": "Infrastructure énergétique et IA",
+    "hy": "Էներգետիկ ենթակառուցվածք և AI"
+  },
+  "body": {
+    "ru": "## Энергетическая площадка и ИИ\n\nМайнинг и вычисления для ИИ могут конкурировать за подключение к электросети, площадки и финансирование. Это не означает, что Bitcoin-ASIC можно превратить в ускоритель для ИИ: специализированное оборудование выполняет разные задачи.\n\nCipher в отчёте за 2025 год сообщил о 15-летней аренде с AWS примерно на 300 MW общей мощности. В сообщении Hut 8 от 4 августа 2026 года указан ожидаемый совокупный объём базовых контрактов около 26,6 млрд долларов. Это величина контрактов на заявленный срок, а не уже полученная выручка или прибыль.\n\nЭти примеры подтверждают смену направления части компаний, но не показывают судьбу всей вычислительной мощности Bitcoin. Подписанный договор, строительство и ввод объекта в работу — отдельные стадии.\n\nДля оценки перехода смотрите на конкретный объект, сроки поставки, расходы и риски исполнения. Нельзя объявлять любую площадку навсегда выбывшей из майнинга по одной новости о будущем контракте.\n",
+    "en": "## Energy infrastructure and AI\n\nMining and AI computing can compete for grid connections, sites and financing. That does not mean a Bitcoin ASIC can become an AI accelerator: the specialised hardware performs different tasks.\n\nCipher's 2025 reporting describes a 15-year AWS lease for approximately 300 MW of gross capacity. Hut 8's August 4, 2026 announcement states approximately $26.6 billion in expected aggregate base-term contract value. That is value over the stated contract terms, not revenue or profit already received.\n\nThese examples establish changes in particular companies, not the fate of all Bitcoin hashing power. Signing a contract, construction and entering operation are different stages.\n\nAssess the specific site, delivery dates, expenses and execution risks. A future contract announcement alone cannot establish that every site has permanently left mining.\n",
+    "uk": "## Енергетична інфраструктура та ШІ\n\nМайнінг і штучний інтелект можуть конкурувати за підключення до мережі, майданчики та фінансування. Це не означає, що ASIC Bitcoin може стати прискорювачем ШІ: спеціалізоване обладнання виконує різні завдання.\n\nУ звіті Cipher за 2025 рік описано 15-річну угоду оренди з AWS приблизно на 300 MW загальної потужності. У повідомленні Hut 8 від 4 серпня 2026 року зазначено очікувану сукупну вартість контрактів за базові строки близько 26.6 млрд доларів. Це вартість за визначені строки контрактів, а не вже отриманий дохід чи прибуток.\n\nЦі приклади встановлюють зміни в конкретних компаніях, а не долю всієї потужності хешування Bitcoin. Підписання договору, будівництво та введення в експлуатацію – це різні етапи.\n\nОцініть конкретне місце, терміни доставки, витрати та ризики виконання. Лише оголошення про майбутній контракт не може підтвердити, що всі майданчики остаточно припинили майнінг.",
+    "kk": "## Энергетикалық инфрақұрылым және АИ\n\nТау-кен ісі және AI есептеулері желілік қосылымдар, алаңдар және қаржыландыру үшін бәсекелесе алады. Бұл Bitcoin ASIC AI үдеткіші бола алады дегенді білдірмейді: арнайы аппараттық құрал әртүрлі тапсырмаларды орындайды.\n\nCipher компаниясының 2025 жылғы есебінде AWS-пен жалпы қуаты шамамен 300 MW болатын 15 жылдық жалдау келісімі сипатталған. Hut 8 компаниясының 2026 жылғы 4 тамыздағы хабарламасында шарттардың бастапқы мерзімдері бойынша күтілетін жиынтық құн шамамен 26.6 миллиард доллар деп көрсетілген. Бұл — шарттардың белгіленген мерзіміндегі құны, алынған түсім немесе пайда емес.\n\nБұл мысалдар барлық Bitcoin хэшинг қуатының тағдырын емес, нақты компаниялардағы өзгерістерді белгілейді. Келісімшартқа қол қою, құрылыс және пайдалануға кірісу әр түрлі кезең.\n\nНақты сайтты, жеткізу күндерін, шығындарды және орындау тәуекелдерін бағалаңыз. Болашақ келісімшарт туралы хабарландыру әрбір учаскенің тау-кен жұмыстарын біржола тастағанын анықтай алмайды.",
+    "uz": "## Energetika infratuzilmasi va AI\n\nKonchilik va AI hisoblash tarmoq ulanishlari, maydonlar va moliyalashtirish uchun raqobatlasha oladi. Bu Bitcoin ASIC AI tezlatkichiga aylanishi mumkin degani emas: ixtisoslashtirilgan apparat turli vazifalarni bajaradi.\n\nCipher kompaniyasining 2025-yilgi hisobotida AWS bilan taxminan 300 MW umumiy quvvat uchun 15 yillik ijara shartnomasi tasvirlangan. Hut 8 kompaniyasining 2026-yil 4-avgustdagi xabarida shartnomalarning dastlabki muddatlari boʻyicha kutilayotgan jami qiymat taxminan 26.6 milliard dollar ekani koʻrsatilgan. Bu belgilangan shartnoma muddatlari uchun qiymat boʻlib, allaqachon olingan tushum yoki foyda emas.\n\nUshbu misollar barcha Bitcoin xeshlash kuchining taqdirini emas, balki alohida kompaniyalardagi oʻzgarishlarni belgilaydi. Shartnomani imzolash, qurilish va foydalanishga kirish turli bosqichlardir.\n\nMuayyan saytni, etkazib berish sanalarini, xarajatlarni va ijro xavflarini baholang. Kelajakdagi shartnoma eʻlonining oʻzi har bir sayt konchilikni butunlay tark etganligini aniqlay olmaydi.",
+    "es": "## Infraestructura energética e IA\n\nLa minería y la computación con inteligencia artificial pueden competir por conexiones a la red, instalaciones y financiamiento. Eso no significa que un ASIC Bitcoin pueda convertirse en un acelerador de IA: el hardware especializado realiza diferentes tareas.\n\nEl informe de Cipher de 2025 describe un arrendamiento de 15 años con AWS para aproximadamente 300 MW de capacidad bruta. El comunicado de Hut 8 del 4 de agosto de 2026 indica aproximadamente 26.6 mil millones de dólares de valor agregado esperado durante los plazos iniciales de los contratos. Es el valor correspondiente a esos plazos, no ingresos ni beneficios ya recibidos.\n\nEstos ejemplos establecen cambios en empresas particulares, no el destino de todo el poder de hash Bitcoin. La firma de un contrato, la construcción y la entrada en operación son etapas diferentes.\n\nEvaluar el sitio específico, fechas de entrega, gastos y riesgos de ejecución. Un futuro anuncio de contrato por sí solo no puede establecer que todos los instalaciones hayan abandonado permanentemente la minería.",
+    "fr": "## Infrastructure énergétique et IA\n\nL’exploitation minière et l’informatique IA peuvent rivaliser pour les connexions au réseau, les sites et le financement. Cela ne signifie pas qu'un ASIC Bitcoin peut devenir un accélérateur d'IA : le matériel spécialisé effectue différentes tâches.\n\nLe rapport 2025 de Cipher décrit un bail de 15 ans avec AWS pour environ 300 MW de capacité brute. Le communiqué de Hut 8 du 4 août 2026 indique une valeur contractuelle totale attendue d’environ 26.6 milliards de dollars sur les durées initiales des contrats. Il s’agit de leur valeur sur ces durées, et non de recettes ou de bénéfices déjà perçus.\n\nCes exemples établissent des changements dans des entreprises particulières, et non le sort de toute la puissance de hachage Bitcoin. La signature d'un contrat, la construction et la mise en exploitation sont des étapes différentes.\n\nÉvaluez le site spécifique, les dates de livraison, les dépenses et les risques d’exécution. Une future annonce de contrat ne peut à elle seule établir que chaque site a définitivement quitté l’exploitation minière.",
+    "hy": "## Էներգետիկ ենթակառուցվածք և AI\n\nՀանքարդյունաբերությունը և AI-ի հաշվարկները կարող են մրցակցել ցանցային միացումների, տեղամասերի և ֆինանսավորման համար: Դա չի նշանակում, որ Bitcoin ASIC-ը կարող է դառնալ AI արագացուցիչ. մասնագիտացված սարքավորումը կատարում է տարբեր առաջադրանքներ։\n\nCipher-ի՝ 2025 թվականի հաշվետվությունը նկարագրում է AWS-ի հետ 15 տարվա վարձակալության պայմանագիր՝ մոտ 300 MW ընդհանուր հզորության համար։ Hut 8-ի՝ 2026 թվականի օգոստոսի 4-ի հաղորդագրությունում պայմանագրերի սկզբնական ժամկետների համար ակնկալվող ընդհանուր արժեքը կազմում է մոտ 26.6 միլիարդ դոլար։ Սա նշված ժամկետների պայմանագրային արժեքն է, ոչ թե արդեն ստացված հասույթը կամ շահույթը։\n\nԱյս օրինակները փոփոխություններ են հաստատում կոնկրետ ընկերություններում, այլ ոչ թե բոլոր Bitcoin հեշավորման հզորության ճակատագիրը: Պայմանագրի կնքումը, շինարարությունը և շահագործումը տարբեր փուլեր են։\n\nԳնահատեք կոնկրետ կայքը, առաքման ժամկետները, ծախսերը և կատարման ռիսկերը: Միայն ապագա պայմանագրի հայտարարությունը չի կարող հաստատել, որ յուրաքանչյուր կայք ընդմիշտ լքել է հանքարդյունաբերությունը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Mining",
+        "en": "Bitcoin Developer Guide — Mining",
+        "uk": "Bitcoin Developer Guide — Mining",
+        "kk": "Bitcoin Developer Guide — Mining",
+        "uz": "Bitcoin Developer Guide — Mining",
+        "es": "Bitcoin Developer Guide — Mining",
+        "fr": "Bitcoin Developer Guide — Mining",
+        "hy": "Bitcoin Developer Guide — Mining"
+      },
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core 31.0 — Release notes",
+        "en": "Bitcoin Core 31.0 — Release notes",
+        "uk": "Bitcoin Core 31.0 — Release notes",
+        "kk": "Bitcoin Core 31.0 — Release notes",
+        "uz": "Bitcoin Core 31.0 — Release notes",
+        "es": "Bitcoin Core 31.0 — Release notes",
+        "fr": "Bitcoin Core 31.0 — Release notes",
+        "hy": "Bitcoin Core 31.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/31.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Cipher Digital — Q4 and full-year 2025 business update",
+        "en": "Cipher Digital — Q4 and full-year 2025 business update",
+        "uk": "Cipher Digital — Q4 and full-year 2025 business update",
+        "kk": "Cipher Digital — Q4 and full-year 2025 business update",
+        "uz": "Cipher Digital — Q4 and full-year 2025 business update",
+        "es": "Cipher Digital — Q4 and full-year 2025 business update",
+        "fr": "Cipher Digital — Q4 and full-year 2025 business update",
+        "hy": "Cipher Digital — Q4 and full-year 2025 business update"
+      },
+      "url": "https://investors.cipherdigital.com/news-releases/news-release-details/cipher-digital-provides-fourth-quarter-and-full-year-2025/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Hut 8 — Second-quarter 2026 results, 2026-08-04",
+        "en": "Hut 8 — Second-quarter 2026 results, 2026-08-04",
+        "uk": "Hut 8 — Second-quarter 2026 results, 2026-08-04",
+        "kk": "Hut 8 — Second-quarter 2026 results, 2026-08-04",
+        "uz": "Hut 8 — Second-quarter 2026 results, 2026-08-04",
+        "es": "Hut 8 — Second-quarter 2026 results, 2026-08-04",
+        "fr": "Hut 8 — Second-quarter 2026 results, 2026-08-04",
+        "hy": "Hut 8 — Second-quarter 2026 results, 2026-08-04"
+      },
+      "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2026-results",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,103 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch06&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch06:s05",
+  "topic_key": "bitcoin-atlas-v2-ch06",
+  "sort": 5,
+  "title": {
+    "ru": "Планировать без обещания даты",
+    "en": "Planning without promising a date",
+    "uk": "Планування, не обіцяючи дати",
+    "kk": "Күнді уәде етпей жоспарлау",
+    "uz": "Sana vaʻda qilmasdan rejalashtirish",
+    "es": "Planificar sin prometer una fecha",
+    "fr": "Planifier sans promettre de date",
+    "hy": "Պլանավորում՝ առանց ժամկետ խոստանալու"
+  },
+  "body": {
+    "ru": "## Планировать без обещания даты\n\nКвантовый риск требует исследования и подготовки, но не даёт точной даты, когда конкретный кошелёк станет уязвимым. Оценки ресурсов меняются вместе с алгоритмами и предположениями о технике.\n\nРазделяйте три вопроса: что допускает нынешняя криптография, какой переход обсуждают разработчики и что реально поддерживает выбранное программное обеспечение. Нельзя начинать миграцию по неофициальной ссылке на «обязательный новый адрес».\n\nПроверяйте, когда тип выхода раскрывает публичный ключ. Отказ от повторного использования адресов полезен, но не является полной постквантовой защитой: например, Taproot-выход публикует выходной ключ сразу.\n\nСохраняйте актуальные резервные данные и следите за проверенными источниками обновлений. Предложение нового алгоритма не освобождает от проверки восстановимости кошелька и подлинности программы.\n\nВопрос для размышления: какие изменения можно подготовить безопасно уже в учебной среде, а какие требуют будущего решения сети?\n\n24 августа 2026 года Минфин США объявил Quantum-Readiness Task Force. Это подтверждённое действие ведомства по подготовке финансового сектора, а не решение об изменении правил Bitcoin и не дата появления квантовой атаки.\n",
+    "en": "## Planning without promising a date\n\nQuantum risk calls for research and preparation, not a promised date when a particular wallet becomes vulnerable. Resource estimates change with algorithms and hardware assumptions.\n\nSeparate current cryptographic properties, proposed migration paths and features actually supported by your software. Do not migrate through an unofficial link demanding a “mandatory new address.”\n\nCheck when an output type exposes a public key. Avoiding address reuse helps but is not complete post-quantum protection: a Taproot output publishes its output key immediately.\n\nMaintain recovery data and verified update sources. A proposed algorithm does not remove the need to check recovery and software authenticity.\n\nWhat can you safely practise now, and what depends on a future network decision?\n\nOn August 24, 2026, the US Treasury announced a Quantum-Readiness Task Force. This is a confirmed financial-sector preparedness initiative, not a Bitcoin rule change or a date for a quantum attack.\n",
+    "uk": "## Планування, не обіцяючи дати\n\nКвантовий ризик вимагає дослідження та підготовки, а не обіцяної дати, коли певний гаманець стане вразливим. Оцінки ресурсів змінюються залежно від алгоритмів і апаратних припущень.\n\nОкремі поточні криптографічні властивості, запропоновані шляхи міграції та функції, які фактично підтримуються вашим програмним забезпеченням. Не переходьте через неофіційне посилання, яке вимагає «обов’язково нової адреси».\n\nПеревірте, коли тип виводу відкриває відкритий ключ. Уникнення повторного використання адреси допомагає, але не є повним постквантовим захистом: вихід Taproot негайно публікує свій вихідний ключ.\n\nЗберігайте дані відновлення та перевірені джерела оновлень. Запропонований алгоритм не усуває необхідності перевіряти відновлення та автентичність програмного забезпечення.\n\nЩо ви можете безпечно практикувати зараз, а що залежить від майбутнього мережевого рішення?\n\n24 серпня 2026 Міністерство фінансів США оголосило про створення робочої групи з квантової готовності. Це підтверджена ініціатива щодо готовності фінансового сектора, а не зміна правил Bitcoin або дата квантової атаки.",
+    "kk": "## Күнді уәде етпей жоспарлау\n\nКванттық тәуекел белгілі бір әмиян осал болған кезде уәде етілген күнді емес, зерттеу мен дайындықты талап етеді. Ресурс бағалаулары алгоритмдер мен аппараттық болжамдармен өзгереді.\n\nАғымдағы криптографиялық сипаттарды, ұсынылған тасымалдау жолдарын және бағдарламалық жасақтамамен нақты қолдау көрсететін мүмкіндіктерді бөліңіз. «Міндетті жаңа мекенжайды» талап ететін бейресми сілтеме арқылы көшірмеңіз.\n\nШығару түрі ашық кілтті ашқан кезде тексеріңіз. Мекенжайды қайта пайдалануды болдырмау көмектеседі, бірақ толық кванттық қорғау емес: Taproot шығысы өзінің шығыс кілтін дереу жариялайды.\n\nҚалпына келтіру деректерін және тексерілген жаңарту көздерін сақтаңыз. Ұсынылған алгоритм қалпына келтіруді және бағдарламалық құралдың түпнұсқалығын тексеру қажеттілігін жоймайды.\n\nСіз қазір нені қауіпсіз түрде қолдана аласыз және болашақ желілік шешімге не байланысты?\n\n24, 2026 тамызында АҚШ қазынашылығы кванттық дайындық жөніндегі жұмыс тобын жариялады. Бұл Bitcoin ережесін өзгерту немесе кванттық шабуылға арналған күн емес, қаржылық сектордың дайындығы туралы расталған бастама.",
+    "uz": "## Sana vaʻda qilmasdan rejalashtirish\n\nKvant xavfi maʻlum bir hamyon zaif boʻlib qolganda vaʻda qilingan sanani emas, balki tadqiqot va tayyorgarlikni talab qiladi. Resurs taxminlari algoritmlar va apparat taxminlari bilan oʻzgaradi.\n\nAlohida joriy kriptografik xususiyatlar, taklif qilingan migratsiya yoʻllari va dasturiy taʻminotingiz tomonidan qoʻllab-quvvatlanadigan xususiyatlar. “Majburiy yangi manzil” talab qiladigan norasmiy havola orqali koʻchib oʻtmang.\n\nChiqish turi ochiq kalitni qachon ochishini tekshiring. Manzilni qayta ishlatishdan saqlanish yordam beradi, lekin kvantdan keyingi toʻliq himoya emas: Taproot chiqishi oʻzining chiqish kalitini darhol nashr etadi.\n\nQayta tiklash maʻlumotlarini va tasdiqlangan yangilanish manbalarini saqlang. Taklif etilayotgan algoritm qayta tiklash va dasturiy taʻminotning haqiqiyligini tekshirish zaruratini olib tashlamaydi.\n\nHozir nimani xavfsiz mashq qilishingiz mumkin va kelajakdagi tarmoq qaroriga nima bogʻliq?\n\n24, 2026 avgustida AQSh Gʻaznachiligi Kvantga tayyorlik boʻyicha ishchi guruhini eʻlon qildi. Bu Bitcoin qoidasini oʻzgartirish yoki kvant hujumi sanasi emas, balki moliya sektori tayyorgarligi boʻyicha tasdiqlangan tashabbusdir.",
+    "es": "## Planificar sin prometer una fecha\n\nEl riesgo cuántico exige investigación y preparación, no una fecha prometida en la que una billetera en particular se vuelve vulnerable. Las estimaciones de recursos cambian con los algoritmos y los supuestos de hardware.\n\nSepare las propiedades criptográficas actuales, las rutas de migración propuestas y las características que realmente admite su software. No migre a través de un enlace no oficial que exija una \"nueva dirección obligatoria\".\n\nCompruebe cuándo un tipo de salida expone una clave pública. Evitar la reutilización de direcciones ayuda, pero no es una protección post-cuántica completa: una salida Taproot publica su clave de salida inmediatamente.\n\nMantenga los datos de recuperación y las fuentes de actualización verificadas. Un algoritmo propuesto no elimina la necesidad de verificar la recuperación y la autenticidad del software.\n\n¿Qué puedes practicar de forma segura ahora y qué depende de una futura decisión de red?\n\nEn agosto 24, 2026, el Tesoro de Estados Unidos anunció un grupo de trabajo de preparación cuántica. Se trata de una iniciativa confirmada de preparación del sector financiero, no de un cambio de norma Bitcoin ni de una fecha para un ataque cuántico.",
+    "fr": "## Planifier sans promettre de date\n\nLe risque quantique nécessite de la recherche et de la préparation, et non une date promise à laquelle un portefeuille particulier deviendra vulnérable. Les estimations des ressources changent en fonction des algorithmes et des hypothèses matérielles.\n\nSéparez les propriétés cryptographiques actuelles, les chemins de migration proposés et les fonctionnalités réellement prises en charge par votre logiciel. Ne migrez pas via un lien non officiel exigeant une « nouvelle adresse obligatoire ».\n\nVérifiez quand un type de sortie expose une clé publique. Éviter la réutilisation des adresses est utile mais ne constitue pas une protection post-quantique complète : une sortie Taproot publie immédiatement sa clé de sortie.\n\nConservez les données de récupération et les sources de mise à jour vérifiées. L'algorithme proposé ne supprime pas la nécessité de vérifier la récupération et l'authenticité du logiciel.\n\nQue pouvez-vous pratiquer en toute sécurité maintenant et qu’est-ce qui dépend d’une future décision concernant le réseau ?\n\nLe 24 2026 août, le Trésor américain a annoncé la création d'un groupe de travail sur la préparation quantique. Il s’agit d’une initiative confirmée de préparation du secteur financier, et non d’un changement de règle Bitcoin ou d’une date pour une attaque quantique.",
+    "hy": "## Պլանավորում՝ առանց ժամկետ խոստանալու\n\nՔվանտային ռիսկը պահանջում է հետազոտություն և նախապատրաստում, այլ ոչ թե խոստացված ամսաթիվ, երբ որոշակի դրամապանակը դառնում է խոցելի: Ռեսուրսների գնահատումները փոխվում են ալգորիթմների և ապարատային ենթադրությունների հետ։\n\nԱռանձնացրեք ընթացիկ ծածկագրային հատկությունները, առաջարկվող միգրացիոն ուղիները և ձեր ծրագրաշարի կողմից իրականում աջակցվող առանձնահատկությունները: Մի տեղափոխեք ոչ պաշտոնական հղումով, որը պահանջում է «պարտադիր նոր հասցե»։\n\nՍտուգեք, երբ ելքային տեսակը բացահայտում է հանրային բանալին: Հասցեների կրկնակի օգտագործումից խուսափելը օգնում է, բայց ամբողջական հետքվանտային պաշտպանություն չէ. Taproot ելքը անմիջապես հրապարակում է իր ելքային բանալին։\n\nՊահպանեք վերականգնման տվյալները և ստուգված թարմացման աղբյուրները: Առաջարկվող ալգորիթմը չի վերացնում վերականգնման և ծրագրաշարի իսկությունը ստուգելու անհրաժեշտությունը։\n\nԻ՞նչ կարող եք ապահով կերպով կիրառել հիմա, և ինչն է կախված ապագա ցանցի որոշումից։\n\nՕգոստոսին 24, 2026, ԱՄՆ գանձապետարանը հայտարարեց Quantum-Readiness Task Force: Սա ֆինանսական հատվածի պատրաստվածության հաստատված նախաձեռնություն է, այլ ոչ թե Bitcoin կանոնի փոփոխություն կամ քվանտային հարձակման ամսաթիվ։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "BIP 360 — Pay-to-Merkle-Root",
+        "en": "BIP 360 — Pay-to-Merkle-Root",
+        "uk": "BIP 360 — Pay-to-Merkle-Root",
+        "kk": "BIP 360 — Pay-to-Merkle-Root",
+        "uz": "BIP 360 — Pay-to-Merkle-Root",
+        "es": "BIP 360 — Pay-to-Merkle-Root",
+        "fr": "BIP 360 — Pay-to-Merkle-Root",
+        "hy": "BIP 360 — Pay-to-Merkle-Root"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Quantum resistance",
+        "en": "Bitcoin Optech — Quantum resistance",
+        "uk": "Bitcoin Optech — Quantum resistance",
+        "kk": "Bitcoin Optech — Quantum resistance",
+        "uz": "Bitcoin Optech — Quantum resistance",
+        "es": "Bitcoin Optech — Quantum resistance",
+        "fr": "Bitcoin Optech — Quantum resistance",
+        "hy": "Bitcoin Optech — Quantum resistance"
+      },
+      "url": "https://bitcoinops.org/en/topics/quantum-resistance/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "en": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "uk": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "kk": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "uz": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "es": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "fr": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "hy": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "en": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "uk": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "kk": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "uz": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "es": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "fr": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+        "hy": "Google Research — Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities"
+      },
+      "url": "https://research.google/pubs/securing-elliptic-curve-cryptocurrencies-against-quantum-vulnerabilities-resource-estimates-and-mitigations-2/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "US Treasury — Quantum-Readiness Task Force, 2026-08-24",
+        "en": "US Treasury — Quantum-Readiness Task Force, 2026-08-24",
+        "uk": "US Treasury — Quantum-Readiness Task Force, 2026-08-24",
+        "kk": "US Treasury — Quantum-Readiness Task Force, 2026-08-24",
+        "uz": "US Treasury — Quantum-Readiness Task Force, 2026-08-24",
+        "es": "US Treasury — Quantum-Readiness Task Force, 2026-08-24",
+        "fr": "US Treasury — Quantum-Readiness Task Force, 2026-08-24",
+        "hy": "US Treasury — Quantum-Readiness Task Force, 2026-08-24"
+      },
+      "url": "https://home.treasury.gov/news/press-releases/sb0615",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

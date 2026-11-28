@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch11:s02",
+  "topic_key": "bitcoin-atlas-v2-ch11",
+  "sort": 2,
+  "title": {
+    "ru": "Биржевой продукт и BTC — разные права",
+    "en": "An exchange-traded product and BTC confer different rights",
+    "uk": "Біржовий продукт і BTC надають різні права",
+    "kk": "Биржада сатылатын өнім және BTC әртүрлі құқықтар береді",
+    "uz": "Birjada sotiladigan mahsulot va BTC turli huquqlarni beradi",
+    "es": "Un producto cotizado en bolsa y BTC confieren derechos diferentes",
+    "fr": "Un produit négocié en bourse et BTC confèrent des droits différents",
+    "hy": "Բորսայում վաճառվող ապրանքը և BTC-ը տարբեր իրավունքներ են տալիս"
+  },
+  "body": {
+    "ru": "## Биржевой продукт и BTC — разные права\n\nЦена биржевого инструмента может зависеть от Bitcoin, но владение этим инструментом не равно владению UTXO. У инвестора возникают права по правилам продукта и посредников; собственного ключа для перевода соответствующих BTC может не быть.\n\nПотоки в такие продукты помогают изучать рынок. Из них нельзя напрямую вывести, насколько надёжно работает узел, насколько приватен платёж или можно ли восстановить кошелёк.\n\nТо же различие касается акций компаний, держащих BTC. Цена акции отражает не только стоимость резерва, но и обязательства, расходы и управление компании. Публичный резерв не превращает акционера в владельца его ключей.\n\nДля курса полезно различать рыночную экспозицию и возможность самостоятельно распорядиться BTC. Это разные задачи с разными зависимостями.\n",
+    "en": "## An exchange-traded product and BTC confer different rights\n\nAn exchange-traded instrument may track Bitcoin's price, but holding it is not holding a UTXO. The investor has rights under product and intermediary rules, and may have no private key enabling transfer of the associated BTC.\n\nFlows into these products help study markets. They do not directly establish node reliability, payment privacy or wallet recoverability.\n\nThe same distinction applies to shares in companies holding BTC. Their price reflects liabilities, expenses and governance as well as reserves. Publicly disclosed reserves do not give shareholders control of their keys.\n\nDistinguish market exposure from the ability to spend BTC independently. They serve different purposes and have different dependencies.\n",
+    "uk": "## Біржовий продукт і BTC надають різні права\n\nБіржовий інструмент може відстежувати ціну Bitcoin, але його утримання не означає утримання UTXO. Інвестор має права згідно з правилами продукту та посередництва та може не мати закритого ключа, який би дозволяв передавати пов’язаний BTC.\n\nПотоки в ці продукти допомагають вивчати ринки. Вони безпосередньо не встановлюють надійність вузла, конфіденційність платежів або можливість відновлення гаманця.\n\nТака ж відмінність стосується акцій компаній, що володіють BTC. Їхня ціна відображає зобов’язання, витрати та управління, а також резерви. Публічно оприлюднені резерви не дають акціонерам контроль над своїми ключами.\n\nВідрізняйте вплив на ринок від здатності витрачати BTC самостійно. Вони служать різним цілям і мають різні залежності.",
+    "kk": "## Биржада сатылатын өнім және BTC әртүрлі құқықтар береді\n\nБиржада сатылатын құрал Bitcoin бағасын бақылай алады, бірақ оны ұстап тұру UTXO бағасын ұстамайды. Инвестордың өнім және делдалдық ережелер бойынша құқықтары бар және байланысты BTC тасымалдауға мүмкіндік беретін жеке кілт болмауы мүмкін.\n\nБұл өнімдерге ағындар нарықтарды зерттеуге көмектеседі. Олар түйіннің сенімділігін, төлем құпиялығын немесе әмиянды қалпына келтіру мүмкіндігін тікелей белгілемейді.\n\nДәл осындай ерекшелік BTC иелігіндегі компаниялардың акцияларына да қатысты. Олардың бағасы міндеттемелерді, шығыстарды және басқаруды, сондай-ақ резервтерді көрсетеді. Жарияланған резервтер акционерлерге олардың кілттерін бақылауға мүмкіндік бермейді.\n\nНарықтық әсерді BTC дербес жұмсау мүмкіндігінен ажыратыңыз. Олар әртүрлі мақсаттарға қызмет етеді және әртүрлі тәуелділіктерге ие.",
+    "uz": "## Birjada sotiladigan mahsulot va BTC turli huquqlarni beradi\n\nBirjada sotiladigan vosita Bitcoin narxini kuzatishi mumkin, lekin uni ushlab turish UTXO ni ushlab turish emas. Investor mahsulot va vositachilik qoidalari boʻyicha huquqlarga ega va tegishli BTC ni uzatish imkonini beruvchi shaxsiy kalitga ega boʻlmasligi mumkin.\n\nUshbu mahsulotlarga oqimlar bozorlarni oʻrganishga yordam beradi. Ular toʻgʻridan-toʻgʻri tugun ishonchliligini, toʻlov maxfiyligini yoki hamyonni tiklash imkoniyatini belgilamaydi.\n\nXuddi shu farq BTC ga ega boʻlgan kompaniyalarning aktsiyalariga ham tegishli. Ularning narxi majburiyatlar, xarajatlar va boshqaruvni, shuningdek, zaxiralarni aks ettiradi. Ommaga oshkor qilingan zaxiralar aktsiyadorlarga oʻz kalitlari ustidan nazoratni taʻminlamaydi.\n\nBozor taʻsirini BTC ni mustaqil ravishda sarflash qobiliyatidan ajratib oling. Ular turli maqsadlarga xizmat qiladi va turli xil bogʻliqliklarga ega.",
+    "es": "## Un producto cotizado en bolsa y BTC confieren derechos diferentes\n\nUn instrumento negociado en bolsa puede seguir el precio de Bitcoin, pero mantenerlo no es tener un UTXO. El inversor tiene derechos según las normas de productos e intermediarios, y es posible que no tenga una clave privada que permita la transferencia del BTC asociado.\n\nLos flujos hacia estos productos ayudan a estudiar los mercados. No establecen directamente la confiabilidad del nodo, la privacidad de los pagos o la recuperabilidad de la billetera.\n\nLa misma distinción se aplica a las acciones de empresas que poseen BTC. Su precio refleja pasivos, gastos y gobernanza, así como reservas. Las reservas divulgadas públicamente no otorgan a los accionistas el control de sus claves.\n\nDistinguir la exposición al mercado de la capacidad de gastar BTC de forma independiente. Tienen diferentes propósitos y tienen diferentes dependencias.",
+    "fr": "## Un produit négocié en bourse et BTC confèrent des droits différents\n\nUn instrument négocié en bourse peut suivre le prix de Bitcoin, mais le détenir ne signifie pas détenir un UTXO. L'investisseur dispose de droits en vertu des règles relatives aux produits et aux intermédiaires, et ne peut disposer d'aucune clé privée permettant le transfert du BTC associé.\n\nLes flux vers ces produits aident à étudier les marchés. Ils n’établissent pas directement la fiabilité des nœuds, la confidentialité des paiements ou la récupérabilité du portefeuille.\n\nLa même distinction s'applique aux actions de sociétés détenant BTC. Leur prix reflète le passif, les dépenses et la gouvernance ainsi que les réserves. Les réserves divulguées publiquement ne donnent pas aux actionnaires le contrôle de leurs clés.\n\nDistinguez l’exposition au marché de la capacité à dépenser BTC de manière indépendante. Ils servent à des fins différentes et ont des dépendances différentes.",
+    "hy": "## Բորսայում վաճառվող ապրանքը և BTC-ը տարբեր իրավունքներ են տալիս\n\nԲորսայում վաճառվող գործիքը կարող է հետևել Bitcoin-ի գնին, բայց այն պահելը UTXO չէ: Ներդրողը իրավունքներ ունի ապրանքների և միջնորդների կանոնների համաձայն, և կարող է չունենալ մասնավոր բանալի, որը թույլ կտա փոխանցել համապատասխան BTC-ը։\n\nԱյս ապրանքների մեջ հոսքերը օգնում են ուսումնասիրել շուկաները: Նրանք ուղղակիորեն չեն հաստատում հանգույցի հուսալիությունը, վճարման գաղտնիությունը կամ դրամապանակի վերականգնումը։\n\nՆույն տարբերությունը վերաբերում է BTC սեփականատեր ընկերությունների բաժնետոմսերին: Դրանց գինը արտացոլում է պարտավորությունները, ծախսերը և կառավարումը, ինչպես նաև պահուստները: Հրապարակային բացահայտված պահուստները բաժնետերերին չեն տալիս իրենց բանալիների վերահսկողությունը։\n\nՏարբերեք շուկայի ազդեցությունը BTC ինքնուրույն ծախսելու կարողությունից: Նրանք ծառայում են տարբեր նպատակների և ունեն տարբեր կախվածություններ։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Mining",
+        "en": "Bitcoin Developer Guide — Mining",
+        "uk": "Bitcoin Developer Guide — Mining",
+        "kk": "Bitcoin Developer Guide — Mining",
+        "uz": "Bitcoin Developer Guide — Mining",
+        "es": "Bitcoin Developer Guide — Mining",
+        "fr": "Bitcoin Developer Guide — Mining",
+        "hy": "Bitcoin Developer Guide — Mining"
+      },
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

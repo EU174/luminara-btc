@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch12:s03",
+  "topic_key": "bitcoin-atlas-v2-ch12",
+  "sort": 3,
+  "title": {
+    "ru": "PSBT: подготовить отдельно от подписи",
+    "en": "PSBT: separate preparation from signing",
+    "uk": "PSBT: окрема підготовка від підписання",
+    "kk": "PSBT: қол қоюдан бөлек дайындық",
+    "uz": "PSBT: imzolashdan alohida tayyorgarlik",
+    "es": "PSBT: preparación separada de la firma",
+    "fr": "PSBT : préparation séparée de la signature",
+    "hy": "PSBT՝ առանձին պատրաստում ստորագրումից"
+  },
+  "body": {
+    "ru": "## PSBT: подготовить отдельно от подписи\n\nPSBT — формат обмена данными для подготовки и подписания Bitcoin-транзакции. Он позволяет разделять роли: одна программа собирает перевод, другой прибор проверяет его и добавляет подпись.\n\nСам формат не делает транзакцию безопасной. Подписывающая сторона должна понимать получателя, сумму, сдачу и комиссию. Файл от неизвестного отправителя нельзя считать безопасным только потому, что он ещё не содержит подписи.\n\nДля сложного кошелька важно сохранить описание скриптов и участников. Резервная фраза одного ключа может быть недостаточна для восстановления multisig. Проверьте, что ваша резервная процедура охватывает конфигурацию, а не только секретные слова.\n\nУчебный результат — способность описать путь неподписанной операции до проверки и окончательной подписи, не раскрывая ключи программе, которая её подготовила.\n",
+    "en": "## PSBT: separate preparation from signing\n\nPSBT is a format for exchanging data while preparing and signing a Bitcoin transaction. It separates roles: one program constructs the payment and another device checks it and adds a signature.\n\nThe format does not itself make a transaction safe. The signer must understand the recipient, amount, change and fee. An unsigned file from an unknown sender is not automatically safe.\n\nA complex wallet also needs its script and participant configuration preserved. One key's seed phrase may be insufficient to restore multisig. Ensure the backup process covers configuration as well as secret words.\n\nThe learning goal is to describe an unsigned payment's path through checking and signing without revealing keys to the program that prepared it.\n",
+    "uk": "## PSBT: окрема підготовка від підписання\n\nPSBT — це формат для обміну даними під час підготовки та підписання транзакції Bitcoin. Він розділяє ролі: одна програма створює платіж, а інший пристрій перевіряє його та додає підпис.\n\nСам формат не робить транзакцію безпечною. Той, хто підписує, має перевірити одержувача, суму, решту та комісію. Непідписаний файл від невідомого відправника не є автоматично безпечним.\n\nДля складного гаманця потрібно зберегти конфігурацію скриптів та учасників. Фрази відновлення одного ключа може бути недостатньо для multisig. Резервна процедура має охоплювати конфігурацію, а не лише секретні слова.\n\nНавчальна мета — описати перевірку й підписання підготовленої операції, не розкриваючи ключів програмі, яка її створила.",
+    "kk": "## PSBT: қол қоюдан бөлек дайындық\n\nPSBT — Bitcoin транзакцияны дайындау және оған қол қою кезінде деректермен алмасу пішімі. Ол рөлдерді бөледі: бір бағдарлама төлемді құрастырады, ал басқа құрылғы оны тексеріп, қолтаңба қосады.\n\nПішімнің өзі транзакцияны қауіпсіз етпейді. Қол қоюшы алушыны, соманы, қайтарымды және комиссияны тексеруі керек. Белгісіз жіберушінің қол қойылмаған файлы автоматты түрде қауіпсіз емес.\n\nКүрделі әмиянның скрипті мен қатысушылар конфигурациясын да сақтау қажет. Multisig қалпына келтіру үшін бір кілттің қалпына келтіру фразасы жеткіліксіз болуы мүмкін. Сақтық көшірме рәсімі құпия сөздермен бірге конфигурацияны да қамтуы тиіс.\n\nОқу мақсаты — операцияны дайындаған бағдарламаға кілттерді ашпай, оны тексеру мен қол қою жолын сипаттау.",
+    "uz": "## PSBT: imzolashdan alohida tayyorgarlik\n\nPSBT — Bitcoin tranzaksiyani tayyorlash va imzolashda maʻlumotlar almashish formati. U rollarni ajratadi: bitta dastur toʻlovni tuzadi va boshqa qurilma uni tekshiradi va imzo qoʻshadi.\n\nFormatning oʻzi tranzaksiyani xavfsiz qilmaydi. Imzolovchi oluvchini, summani, qaytimni va komissiyani tekshirishi kerak. Nomaʻlum yuboruvchining imzosiz fayli avtomatik ravishda xavfsiz emas.\n\nMurakkab hamyonning skripti va ishtirokchilari konfiguratsiyasini ham saqlash kerak. Multisigni tiklash uchun bitta kalitning tiklash iborasi yetarli boʻlmasligi mumkin. Zaxiralash tartibi maxfiy soʻzlar bilan birga konfiguratsiyani ham qamrab olishi lozim.\n\nOʻquv maqsadi — toʻlovni tayyorlagan dasturga kalitlarni oshkor qilmasdan uni tekshirish va imzolash yoʻlini tasvirlash.",
+    "es": "## PSBT: preparación separada de la firma\n\nPSBT es un formato para intercambiar datos mientras se prepara y firma una transacción Bitcoin. Separa roles: un programa construye el pago y otro dispositivo lo verifica y agrega una firma.\n\nEl formato no hace segura una transacción por sí mismo. Quien firma debe verificar el destinatario, el importe, el cambio y la comisión. Un archivo sin firmar de un remitente desconocido no es automáticamente seguro.\n\nUn monedero complejo también necesita conservar la configuración del script y de los participantes. La frase de recuperación de una sola clave puede no bastar para restaurar multisig. La copia de seguridad debe cubrir la configuración además de las palabras secretas.\n\nEl objetivo es describir cómo comprobar y firmar la operación sin revelar las claves al programa que la preparó.",
+    "fr": "## PSBT : préparation séparée de la signature\n\nPSBT est un format d'échange de données lors de la préparation et de la signature d'une transaction Bitcoin. Il sépare les rôles : un programme construit le paiement et un autre appareil le vérifie et ajoute une signature.\n\nLe format ne rend pas, à lui seul, une transaction sûre. Le signataire doit vérifier le destinataire, le montant, la monnaie rendue et les frais. Un fichier non signé provenant d’un inconnu n’est pas automatiquement sûr.\n\nUn portefeuille complexe nécessite aussi de conserver la configuration du script et des participants. La phrase de récupération d’une seule clé peut ne pas suffire à restaurer un portefeuille multisig. La sauvegarde doit couvrir la configuration en plus des mots secrets.\n\nL’objectif est de décrire la vérification et la signature d’une opération sans révéler les clés au programme qui l’a préparée.",
+    "hy": "## PSBT՝ առանձին պատրաստում ստորագրումից\n\nPSBT-ը տվյալների փոխանակման ձևաչափ է՝ Bitcoin գործարքը պատրաստելիս և ստորագրելիս: Այն առանձնացնում է դերերը. մի ծրագիր կառուցում է վճարումը, իսկ մյուս սարքը ստուգում է այն և ավելացնում ստորագրություն։\n\nՁևաչափն ինքնին գործարքը անվտանգ չի դարձնում։ Ստորագրողը պետք է ստուգի ստացողին, գումարը, վերադարձվող մնացորդը և միջնորդավճարը։ Անհայտ ուղարկողի չստորագրված ֆայլն ինքնաբերաբար անվտանգ չէ։\n\nԲարդ դրամապանակի համար պետք է պահպանել նաև սքրիպտի և մասնակիցների կազմաձևը։ Մի բանալու վերականգնման արտահայտությունը կարող է բավարար չլինել multisig-ը վերականգնելու համար։ Պահուստավորումը պետք է ներառի նաև կազմաձևը, ոչ միայն գաղտնի բառերը։\n\nՈւսումնական նպատակն է նկարագրել գործարքի ստուգումն ու ստորագրումը՝ բանալիները չբացահայտելով այն պատրաստած ծրագրին։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 174 — PSBT",
+        "en": "BIP 174 — PSBT",
+        "uk": "BIP 174 — PSBT",
+        "kk": "BIP 174 — PSBT",
+        "uz": "BIP 174 — PSBT",
+        "es": "BIP 174 — PSBT",
+        "fr": "BIP 174 — PSBT",
+        "hy": "BIP 174 — PSBT"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

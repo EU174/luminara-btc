@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch04&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch04:s05",
+  "topic_key": "bitcoin-atlas-v2-ch04",
+  "sort": 5,
+  "title": {
+    "ru": "Хешрейт и бюджет безопасности",
+    "en": "Hashrate and the security budget",
+    "uk": "Хешрейт і бюджет безпеки",
+    "kk": "Хэшрейт және қауіпсіздік бюджеті",
+    "uz": "Hashreyt va xavfsizlik byudjeti",
+    "es": "Hashrate y el presupuesto de seguridad",
+    "fr": "Hashrate et le budget sécurité",
+    "hy": "Hashrate-ը և անվտանգության բյուջեն"
+  },
+  "body": {
+    "ru": "## Хешрейт и бюджет безопасности\n\nОтключение отдельной компании не тождественно остановке Bitcoin. Другие операторы продолжают работу, а сложность пересчитывается по правилам протокола. При этом интервалы между блоками могут заметно отличаться от целевых средних десяти минут.\n\nНаграда майнера складывается из субсидии и комиссий. Субсидия уменьшается по высоте блока, а будущие комиссии зависят от спроса на место в блоке. Утверждение, что рынок комиссий обязательно компенсирует каждое уменьшение субсидии, было бы прогнозом, а не правилом Bitcoin.\n\nПоэтому «бюджет безопасности» — вопрос об экономических стимулах. Его нельзя решить одним графиком хешрейта или ценой BTC на выбранную дату. Важны стоимость атаки, распределение оборудования и реакция участников.\n\nВопрос для размышления: какие свойства задаёт проверяемый код, а какие зависят от будущего поведения рынка? Разделение этих ответов помогает обсуждать майнинг без обещаний гарантированной доходности или неизменных расходов.\n",
+    "en": "## Hashrate and the security budget\n\nOne company's shutdown is not a Bitcoin shutdown. Other operators continue and difficulty adjusts under protocol rules. Individual block intervals can nevertheless differ substantially from the target ten-minute average.\n\nMiner rewards combine subsidy and fees. Subsidy decreases by block height, while future fees depend on demand for block space. Claiming that fees must compensate for every subsidy reduction would be a forecast, not a Bitcoin rule.\n\nThe “security budget” concerns economic incentives. A hashrate chart or a BTC price on one date cannot settle it. Attack cost, equipment distribution and participant responses matter.\n\nWhich properties are set by verifiable code, and which depend on future market behaviour? Separating them supports discussion without promising guaranteed profits or unchanged costs.\n",
+    "uk": "## Хешрейт і бюджет безпеки\n\nЗакриття однієї компанії не є закриттям Bitcoin. Інші оператори продовжують і складність коригується відповідно до правил протоколу. Тим не менш, окремі блокові інтервали можуть суттєво відрізнятися від цільового десятихвилинного середнього.\n\nВинагороди майнерів поєднують субсидії та комісії. Субсидія зменшується залежно від висоти кварталу, тоді як майбутні збори залежать від попиту на площу блоку. Твердження про те, що плата має компенсувати кожне зменшення субсидії, було б прогнозом, а не правилом Bitcoin.\n\n«Бюджет безпеки» стосується економічних стимулів. Діаграма хешрейту або ціна BTC на одну дату не можуть вирішити це. Вартість атаки, розподіл обладнання та відповіді учасників мають значення.\n\nЯкі властивості встановлюються кодом, який можна перевірити, а які залежать від майбутньої поведінки ринку? Їх розділення сприяє обговоренню, не обіцяючи гарантованого прибутку чи незмінних витрат.",
+    "kk": "## Хэшрейт және қауіпсіздік бюджеті\n\nБір компанияның тоқтауы Bitcoin жабылуы емес. Басқа операторлар жалғастырады және қиындық хаттама ережелеріне сәйкес реттеледі. Жеке блок аралықтары, дегенмен, мақсатты он минуттық орташа мәннен айтарлықтай өзгеше болуы мүмкін.\n\nШахтер сыйақылары субсидия мен төлемдерді біріктіреді. Субсидия блок биіктігі бойынша төмендейді, ал болашақ төлемдер блок кеңістігіне сұранысқа байланысты. Әрбір субсидияны азайту үшін алымдар өтелуі керек деп мәлімдеу Bitcoin ережесі емес, болжам болар еді.\n\n«Қауіпсіздік бюджеті» экономикалық ынталандыруға қатысты. Хэшрейт диаграммасы немесе бір күндегі BTC бағасы оны реттей алмайды. Шабуыл құны, жабдықты тарату және қатысушылардың жауаптары маңызды.\n\nҚандай сипаттар тексерілетін кодпен белгіленеді және қайсысы болашақ нарықтағы әрекетке байланысты? Оларды бөлу кепілдендірілген пайда немесе өзгеріссіз шығындарды уәде етпей талқылауды қолдайды.",
+    "uz": "## Hashreyt va xavfsizlik byudjeti\n\nBitta kompaniyaning yopilishi Bitcoin yopilishi emas. Boshqa operatorlar davom etadi va qiyinchiliklar protokol qoidalariga muvofiq sozlanadi. Alohida bloklar oraligʻi, shunga qaramay, maqsadli oʻn daqiqalik oʻrtacha qiymatdan sezilarli darajada farq qilishi mumkin.\n\nMiner mukofotlari subsidiya va toʻlovlarni birlashtiradi. Subsidiya blok balandligi boʻyicha kamayadi, kelajakdagi toʻlovlar esa blok maydoniga boʻlgan talabga bogʻliq. Har bir subsidiyaning kamayishi uchun toʻlovlar kompensatsiya qilinishi kerak, deb daʻvo qilish Bitcoin qoidasi emas, balki prognoz boʻladi.\n\n\"Xavfsizlik byudjeti\" iqtisodiy ragʻbatlantirishga tegishli. Xeshreyt jadvali yoki bir sanadagi BTC narxi buni hal qila olmaydi. Hujum narxi, jihozlarni taqsimlash va ishtirokchilarning javoblari muhim.\n\nQaysi xususiyatlar tekshirilishi mumkin boʻlgan kod bilan oʻrnatiladi va qaysi biri kelajakdagi bozor xatti-harakatlariga bogʻliq? Ularni ajratish kafolatlangan foyda yoki oʻzgarmas xarajatlarni vaʻda qilmasdan muhokama qilishni qoʻllab-quvvatlaydi.",
+    "es": "## Hashrate y el presupuesto de seguridad\n\nEl cierre de una empresa no es el cierre de Bitcoin. Otros operadores continúan y la dificultad se ajusta según las reglas del protocolo. Sin embargo, los intervalos de los bloques individuales pueden diferir sustancialmente del promedio objetivo de diez minutos.\n\nLas recompensas de los mineros combinan subsidios y tarifas. El subsidio disminuye según la altura del bloque, mientras que las tarifas futuras dependen de la demanda de espacio del bloque. Afirmar que las tarifas deben compensar cada reducción de subsidio sería un pronóstico, no una regla Bitcoin.\n\nEl “presupuesto de seguridad” se refiere a incentivos económicos. Un gráfico de hashrate o un precio BTC en una fecha no pueden resolverlo. El costo del ataque, la distribución del equipo y las respuestas de los participantes son importantes.\n\n¿Qué propiedades se establecen mediante un código verificable y cuáles dependen del comportamiento futuro del mercado? Separarlos apoya la discusión sin prometer ganancias garantizadas o costos inalterados.",
+    "fr": "## Hashrate et le budget sécurité\n\nLa fermeture d’une entreprise n’est pas une fermeture Bitcoin. D'autres opérateurs continuent et les difficultés s'ajustent selon les règles du protocole. Les intervalles de bloc individuels peuvent néanmoins différer considérablement de la moyenne cible sur dix minutes.\n\nLes récompenses des mineurs combinent subvention et frais. La subvention diminue selon la hauteur du bloc, tandis que les futurs frais dépendent de la demande d'espace de bloc. Affirmer que les frais doivent compenser chaque réduction de subvention serait une prévision et non une règle Bitcoin.\n\nLe « budget de sécurité » concerne les incitations économiques. Un graphique de hashrate ou un prix BTC à une date donnée ne peut pas le régler. Le coût de l’attaque, la distribution de l’équipement et les réponses des participants sont importants.\n\nQuelles propriétés sont définies par un code vérifiable et lesquelles dépendent du comportement futur du marché ? Les séparer favorise la discussion sans promettre des bénéfices garantis ou des coûts inchangés.",
+    "hy": "## Hashrate-ը և անվտանգության բյուջեն\n\nՄեկ ընկերության անջատումը Bitcoin անջատում չէ: Այլ օպերատորները շարունակում են, և դժվարությունը ճշգրտվում է արձանագրության կանոնների համաձայն: Առանձին բլոկների միջակայքերը, այնուամենայնիվ, կարող են էականորեն տարբերվել թիրախային տաս րոպեանոց միջինից։\n\nՀանքագործների պարգևները համատեղում են սուբսիդիան և վճարները: Սուբսիդիաները նվազում են ըստ բլոկի բարձրության, մինչդեռ ապագա վճարները կախված են բլոկի տարածքի պահանջարկից: Պնդելը, որ վճարները պետք է փոխհատուցեն սուբսիդավորման յուրաքանչյուր կրճատումը, կլինի կանխատեսում, ոչ թե Bitcoin կանոն։\n\n«Անվտանգության բյուջեն» վերաբերում է տնտեսական խթաններին։ Հաշրեյթի գծապատկերը կամ BTC գինը մեկ ամսաթվով չեն կարող կարգավորել այն: Հարձակման արժեքը, սարքավորումների բաշխումը և մասնակիցների արձագանքները կարևոր են։\n\nՈ՞ր հատկություններն են սահմանված ստուգելի կոդով, և որոնք են կախված ապագա շուկայի վարքագծից: Նրանց առանձնացնելն աջակցում է քննարկմանը` չխոստանալով երաշխավորված շահույթ կամ անփոփոխ ծախսեր։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Mining",
+        "en": "Bitcoin Developer Guide — Mining",
+        "uk": "Bitcoin Developer Guide — Mining",
+        "kk": "Bitcoin Developer Guide — Mining",
+        "uz": "Bitcoin Developer Guide — Mining",
+        "es": "Bitcoin Developer Guide — Mining",
+        "fr": "Bitcoin Developer Guide — Mining",
+        "hy": "Bitcoin Developer Guide — Mining"
+      },
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core 31.0 — Release notes",
+        "en": "Bitcoin Core 31.0 — Release notes",
+        "uk": "Bitcoin Core 31.0 — Release notes",
+        "kk": "Bitcoin Core 31.0 — Release notes",
+        "uz": "Bitcoin Core 31.0 — Release notes",
+        "es": "Bitcoin Core 31.0 — Release notes",
+        "fr": "Bitcoin Core 31.0 — Release notes",
+        "hy": "Bitcoin Core 31.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/31.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "en": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "uk": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "kk": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "uz": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "es": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "fr": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "hy": "Bitcoin Core v31.0 — GetBlockSubsidy"
+      },
+      "url": "https://github.com/bitcoin/bitcoin/blob/v31.0/src/validation.cpp",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch09:s03",
+  "topic_key": "bitcoin-atlas-v2-ch09",
+  "sort": 3,
+  "title": {
+    "ru": "Цена оспаривания",
+    "en": "The cost of challenging",
+    "uk": "Вартість виклику",
+    "kk": "Қиындықтың құны",
+    "uz": "Qiyinchilikning narxi",
+    "es": "El costo de desafiar",
+    "fr": "Le coût de la contestation",
+    "hy": "Դժվարությունների արժեքը"
+  },
+  "body": {
+    "ru": "## Цена оспаривания\n\nПраво оспорить ошибку полезно, если им можно воспользоваться вовремя. Наблюдателю могут понадобиться полные данные, работающий узел, программное обеспечение и BTC для комиссий. Перегрузка сети способна сделать аварийный путь дороже обычного.\n\nУточните, когда начинается срок оспаривания и что происходит при задержке подтверждения. Нельзя заменять эти условия средней комиссией в спокойный день или временем успешного демонстрационного перевода.\n\nПроверьте также, кто оплачивает вывод до окончательного расчёта и что случится, если этому участнику не хватит ликвидности. Экономика эксплуатации входит в модель безопасности: рабочая схема должна учитывать отказ и неблагоприятные условия, а не только нормальный обмен сообщениями.\n",
+    "en": "## The cost of challenging\n\nA right to challenge is useful only if it can be exercised in time. A watcher may need complete data, a node, software and BTC for fees. Congestion can make the emergency path more expensive than routine operation.\n\nCheck when the challenge period starts and what happens if confirmation is delayed. An average fee on a quiet day or a successful demonstration cannot replace these conditions.\n\nAlso establish who advances withdrawal payments before final settlement and what happens if that participant lacks liquidity. Operating economics belongs in the security model: the design must handle failures and adverse conditions, not just normal messages.\n",
+    "uk": "## Вартість виклику\n\nПраво на оскарження є корисним лише тоді, коли його можна використати вчасно. Спостерігачу можуть знадобитися повні дані, вузол, програмне забезпечення та BTC за оплату. Перевантаженість може зробити екстрений шлях дорожчим, ніж звичайна операція.\n\nПеревірте, коли починається період перевірки та що станеться, якщо підтвердження затримається. Середній гонорар у спокійний день або успішна демонстрація не можуть замінити ці умови.\n\nТакож визначте, хто авансує платежі для зняття коштів перед остаточним розрахунком і що станеться, якщо цьому учаснику бракує ліквідності. Експлуатаційна економіка належить до моделі безпеки: дизайн повинен справлятися з помилками та несприятливими умовами, а не лише звичайними повідомленнями.",
+    "kk": "## Қиындықтың құны\n\nДау айту құқығы, егер ол уақытында жүзеге асырылса ғана пайдалы болады. Бақылаушы ақы үшін толық деректер, түйін, бағдарламалық құрал және BTC қажет болуы мүмкін. Кептеліс апаттық жолды әдеттегі операцияға қарағанда қымбаттауы мүмкін.\n\nСынақ кезеңі қашан басталатынын және растау кешіктірілсе не болатынын тексеріңіз. Тыныш күндегі орташа төлем немесе сәтті демонстрация бұл шарттарды алмастыра алмайды.\n\nСондай-ақ, түпкілікті есеп айырысу алдында ақшаны алу төлемдерін кім аванс беретінін және бұл қатысушының өтімділігі болмаған жағдайда не болатынын анықтаңыз. Операциялық экономика қауіпсіздік үлгісіне жатады: дизайн қалыпты хабарламаларды ғана емес, сәтсіздіктерді және қолайсыз жағдайларды өңдеуі керек.",
+    "uz": "## Qiyinchilikning narxi\n\nEʻtiroz bildirish huquqi, agar u oʻz vaqtida amalga oshirilsa, foydali boʻladi. Toʻlovlar uchun kuzatuvchiga toʻliq maʻlumotlar, tugun, dasturiy taʻminot va BTC kerak boʻlishi mumkin. Tirbandlik favqulodda vaziyat yoʻlini muntazam operatsiyadan koʻra qimmatroq qilishi mumkin.\n\nSinov muddati qachon boshlanishini va tasdiqlash kechiksa nima boʻlishini tekshiring. Tinch kundagi oʻrtacha toʻlov yoki muvaffaqiyatli namoyish bu shartlarni almashtira olmaydi.\n\nShuningdek, yakuniy hisob-kitob qilishdan oldin yechib olish toʻlovlarini kim avanslashini va agar ishtirokchida likvidlik boʻlmasa nima boʻlishini aniqlang. Operatsion iqtisodiyoti xavfsizlik modeliga tegishli: dizayn oddiy xabarlarni emas, balki nosozliklar va noqulay sharoitlarni ham hal qilishi kerak.",
+    "es": "## El costo de desafiar\n\nEl derecho de impugnación sólo es útil si puede ejercerse a tiempo. Un observador puede necesitar datos completos, un nodo, software y BTC para pagar las tarifas. La congestión puede hacer que la ruta de emergencia sea más costosa que la operación de rutina.\n\nVerifique cuándo comienza el período de desafío y qué sucede si la confirmación se retrasa. Una tarifa promedio en un día tranquilo o una manifestación exitosa no pueden reemplazar estas condiciones.\n\nTambién establecer quién adelanta los pagos de retiro antes de la liquidación final y qué sucede si ese participante carece de liquidez. La economía operativa pertenece al modelo de seguridad: el diseño debe manejar fallas y condiciones adversas, no solo mensajes normales.",
+    "fr": "## Le coût de la contestation\n\nUn droit de contestation n’est utile que s’il peut être exercé à temps. Un observateur peut avoir besoin de données complètes, d'un nœud, d'un logiciel et de BTC pour les frais. Les embouteillages peuvent rendre les voies d'urgence plus coûteuses que les opérations de routine.\n\nVérifiez quand commence la période de contestation et ce qui se passe si la confirmation est retardée. Un tarif moyen lors d'une journée calme ou une démonstration réussie ne peut remplacer ces conditions.\n\nDéterminez également qui avance les paiements de retrait avant le règlement final et ce qui se passe si ce participant manque de liquidités. L’économie d’exploitation fait partie du modèle de sécurité : la conception doit gérer les pannes et les conditions défavorables, et pas seulement les messages normaux.",
+    "hy": "## Դժվարությունների արժեքը\n\nԲացարկելու իրավունքը օգտակար է միայն այն դեպքում, եթե այն կարող է իրացվել ժամանակին: Դիտորդին կարող են անհրաժեշտ լինել ամբողջական տվյալներ, հանգույց, ծրագրակազմ և BTC վճարների համար: Խցանումները կարող են վթարային ճանապարհն ավելի թանկ դարձնել, քան սովորական շահագործումը։\n\nՍտուգեք, թե երբ է սկսվում մարտահրավերի շրջանը և ինչ է տեղի ունենում, եթե հաստատումը հետաձգվի: Հանգիստ օրվա միջին վճարը կամ հաջող ցույցը չեն կարող փոխարինել այս պայմաններին։\n\nՆաև սահմանեք, թե ով է կանխավճարում կանխիկացման վճարումները մինչև վերջնական հաշվարկը, և ինչ է տեղի ունենում, եթե այդ մասնակիցը չունի իրացվելիություն: Գործառնական տնտեսագիտությունը պատկանում է անվտանգության մոդելին. դիզայնը պետք է կարգավորի ձախողումները և անբարենպաստ պայմանները, ոչ թե սովորական հաղորդագրությունները։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "BitVM2 — Permissionless verification on Bitcoin",
+        "en": "BitVM2 — Permissionless verification on Bitcoin",
+        "uk": "BitVM2 — Permissionless verification on Bitcoin",
+        "kk": "BitVM2 — Permissionless verification on Bitcoin",
+        "uz": "BitVM2 — Permissionless verification on Bitcoin",
+        "es": "BitVM2 — Permissionless verification on Bitcoin",
+        "fr": "BitVM2 — Permissionless verification on Bitcoin",
+        "hy": "BitVM2 — Permissionless verification on Bitcoin"
+      },
+      "url": "https://bitvm.org/bitvm2",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "en": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "kk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uz": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "es": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "fr": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "hy": "BitVM2 — Bridging Bitcoin to Second Layers"
+      },
+      "url": "https://bitvm.org/bitvm_bridge.pdf",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

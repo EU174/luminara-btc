@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch09:s05",
+  "topic_key": "bitcoin-atlas-v2-ch09",
+  "sort": 5,
+  "title": {
+    "ru": "Что доказывает мост",
+    "en": "What a bridge proves",
+    "uk": "Що доводить міст",
+    "kk": "Көпір нені дәлелдейді",
+    "uz": "Koʻprik nimani isbotlaydi",
+    "es": "Lo que prueba un puente",
+    "fr": "Ce qu'un pont prouve",
+    "hy": "Ինչ է ապացուցում կամուրջը"
+  },
+  "body": {
+    "ru": "## Что доказывает мост\n\nМост нужно оценивать по конкретному утверждению: предотвращает ли он необеспеченный выпуск, неверную выплату или только неправильное вычисление? Затем отдельно проверяются доступность данных, выход и обновление правил.\n\nБольшой объём средств не заменяет эти доказательства. Малый объём не доказывает ненужность технологии. Для читателя важнее понять границы конструкции, чем выбрать победителя среди проектов.\n\nВернитесь к пяти вопросам главы 7. Пометьте каждый ответ: подтверждён кодом и документацией; зависит от честности участника; обещан в будущей версии; неизвестен. Последние две категории нельзя считать уже реализованной защитой.\n\nВопрос для размышления: что сохранится при исчезновении сайта разработчика — ваши ключи, данные для выхода, работающий инструмент и право отправить транзакцию?\n",
+    "en": "## What a bridge proves\n\nEvaluate a bridge against a specific claim: does it prevent unbacked issuance, an incorrect payout, or only an incorrect computation? Check data availability, exit and upgrade authority separately.\n\nA large deposited value cannot replace evidence. A small value does not prove a technology useless. Understanding a design's limits matters more than choosing a winning project.\n\nReturn to Chapter 7's five questions. Mark each answer as supported by code and documentation, dependent on a participant's honesty, promised for a future version, or unknown. The last two are not protection already delivered.\n\nIf the developer's website disappeared, what would remain: keys, exit data, a working tool and the ability to broadcast a transaction?\n",
+    "uk": "## Що доводить міст\n\nОцініть бридж за конкретною претензією: чи запобігає він непідкріпленій емісії, неправильній виплаті чи лише неправильному обчисленню? Перевірте доступність даних, вийдіть і оновіть повноваження окремо.\n\nВелика депонована вартість не може замінити доказ. Невелике значення не означає марність технології. Розуміння обмежень дизайну важливіше, ніж вибір проекту-переможця.\n\nПоверніться до п’яти запитань розділу 7. Позначте кожну відповідь як таку, що підтримується кодом і документацією, залежить від чесності учасника, обіцяна для майбутньої версії або невідома. Останні два не є вже поставленим захистом.\n\nЯкби зник сайт розробника, що залишилося б: ключі, вихідні дані, робочий інструмент і можливість транслювати транзакцію?",
+    "kk": "## Көпір нені дәлелдейді\n\nБелгілі бір шағымға қарсы көпірді бағалаңыз: ол расталмаған эмиссияны, қате төлемді немесе тек қате есептеуді болдырмайды ма? Деректер қолжетімділігін тексеріңіз, шығу және жаңарту өкілеттігін бөлек тексеріңіз.\n\nДепозитке салынған үлкен құн дәлелдемелерді алмастыра алмайды. Кішкентай құндылық технологияны пайдасыз деп көрсетпейді. Дизайндың шектеулерін түсіну жеңімпаз жобаны таңдаудан маңыздырақ.\n\n7 тарауының бес сұрағына оралыңыз. Қатысушының адалдығына байланысты, болашақ нұсқасы үшін уәде етілген немесе белгісіз болып табылатын әрбір жауапты код пен құжаттамамен расталған деп белгілеңіз. Соңғы екеуі қазірдің өзінде жеткізілген қорғаныс емес.\n\nЕгер әзірлеушінің веб-сайты жоғалып кетсе, не қалады: кілттер, шығу деректері, жұмыс құралы және транзакцияны тарату мүмкіндігі?",
+    "uz": "## Koʻprik nimani isbotlaydi\n\nMuayyan daʻvoga qarshi koʻprikni baholang: u qoʻllab-quvvatlanmagan emissiya, notoʻgʻri toʻlov yoki faqat notoʻgʻri hisoblashni oldini oladimi? Maʻlumotlar mavjudligini tekshiring, chiqish va yangilash vakolatini alohida tekshiring.\n\nDepozitga qoʻyilgan katta qiymat dalil oʻrnini bosa olmaydi. Kichik qiymat texnologiyaning foydasizligini isbotlamaydi. Dizaynning chegaralarini tushunish gʻolib loyihani tanlashdan koʻra muhimroqdir.\n\n7 bobining beshta savoliga qayting. Har bir javobni ishtirokchining halolligiga, kelajakdagi versiya uchun vaʻda qilingan yoki nomaʻlumligiga qarab kod va hujjatlar bilan tasdiqlangan deb belgilang. Oxirgi ikkitasi allaqachon yetkazib berilgan himoya emas.\n\nAgar ishlab chiquvchining veb-sayti yoʻqolib qolsa, nima qoladi: kalitlar, chiqish maʻlumotlari, ishlaydigan vosita va tranzaktsiyani translyatsiya qilish qobiliyati?",
+    "es": "## Lo que prueba un puente\n\nEvalúe un puente frente a un reclamo específico: ¿evita una emisión sin respaldo, un pago incorrecto o solo un cálculo incorrecto? Verifique la disponibilidad de datos, la autoridad de salida y actualización por separado.\n\nUn gran valor depositado no puede reemplazar la evidencia. Un valor pequeño no demuestra que una tecnología sea inútil. Comprender los límites de un diseño es más importante que elegir un proyecto ganador.\n\nRegrese a las cinco preguntas del Capítulo 7. Marque cada respuesta como respaldada por código y documentación, dependiendo de la honestidad del participante, prometida para una versión futura o desconocida. Los dos últimos no son protección ya entregada.\n\nSi el sitio web del desarrollador desapareciera, ¿qué quedaría: claves, datos de salida, una herramienta de trabajo y la capacidad de transmitir una transacción?",
+    "fr": "## Ce qu'un pont prouve\n\nÉvaluez un pont par rapport à une réclamation spécifique : empêche-t-il une émission non garantie, un paiement incorrect ou seulement un calcul incorrect ? Vérifiez la disponibilité des données, les autorisations de sortie et de mise à niveau séparément.\n\nUne valeur déposée importante ne peut pas remplacer une preuve. Une petite valeur ne prouve pas qu’une technologie est inutile. Comprendre les limites d'une conception compte plus que choisir un projet gagnant.\n\nRevenez aux cinq questions du chapitre 7. Marquez chaque réponse comme étayée par le code et la documentation, en fonction de l'honnêteté du participant, promise pour une version future ou inconnue. Les deux derniers ne sont pas des protections déjà livrées.\n\nSi le site Internet du développeur disparaissait, que resterait-il : des clés, des données de sortie, un outil de travail et la possibilité de diffuser une transaction ?",
+    "hy": "## Ինչ է ապացուցում կամուրջը\n\nԳնահատեք կամուրջը կոնկրետ պահանջի համեմատ. դա կանխո՞ւմ է չապահովված թողարկումը, սխալ վճարումը կամ միայն սխալ հաշվարկը: Ստուգեք տվյալների առկայությունը, ելք և արդիականացրեք հեղինակությունը առանձին։\n\nՄեծ ավանդադրված արժեքը չի կարող փոխարինել ապացույցներին: Փոքր արժեքը չի ապացուցում, որ տեխնոլոգիան անօգուտ է: Դիզայնի սահմանները հասկանալն ավելի կարևոր է, քան հաղթող նախագիծ ընտրելը։\n\nՎերադառնալ 7-ի հինգ հարցերին: Նշեք յուրաքանչյուր պատասխանը որպես կոդով և փաստաթղթերով ապահովված, կախված մասնակցի ազնվությունից, ապագա տարբերակի համար խոստացված կամ անհայտ: Վերջին երկուսն արդեն պաշտպանված չեն։\n\nԵթե մշակողի կայքը անհետանա, ի՞նչ կմնար՝ բանալիներ, ելքի տվյալներ, աշխատանքային գործիք և գործարք հեռարձակելու հնարավորություն։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "BitVM2 — Permissionless verification on Bitcoin",
+        "en": "BitVM2 — Permissionless verification on Bitcoin",
+        "uk": "BitVM2 — Permissionless verification on Bitcoin",
+        "kk": "BitVM2 — Permissionless verification on Bitcoin",
+        "uz": "BitVM2 — Permissionless verification on Bitcoin",
+        "es": "BitVM2 — Permissionless verification on Bitcoin",
+        "fr": "BitVM2 — Permissionless verification on Bitcoin",
+        "hy": "BitVM2 — Permissionless verification on Bitcoin"
+      },
+      "url": "https://bitvm.org/bitvm2",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "en": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "kk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uz": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "es": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "fr": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "hy": "BitVM2 — Bridging Bitcoin to Second Layers"
+      },
+      "url": "https://bitvm.org/bitvm_bridge.pdf",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

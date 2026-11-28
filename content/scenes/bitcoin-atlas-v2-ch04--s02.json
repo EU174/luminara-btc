@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch04&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch04:s02",
+  "topic_key": "bitcoin-atlas-v2-ch04",
+  "sort": 2,
+  "title": {
+    "ru": "Пул и составление блока",
+    "en": "A pool and block construction",
+    "uk": "Будівництво басейну та блоку",
+    "kk": "Пул және блок құрастыру",
+    "uz": "Mayning puli va blokni tuzish",
+    "es": "Una piscina y una construcción de bloques.",
+    "fr": "Une construction de piscine et de blocs",
+    "hy": "Լողավազանի և բլոկի կառուցում"
+  },
+  "body": {
+    "ru": "## Пул и составление блока\n\nУчастие в пуле объединяет вычислительную работу и сглаживает выплаты, но не обязательно оставляет каждому майнеру выбор транзакций. Во многих схемах шаблон задания формирует оператор пула. Поэтому распределение оборудования и распределение полномочий нужно оценивать отдельно.\n\nStratum V2 предусматривает механизмы, позволяющие майнеру участвовать в выборе шаблона. В официальном сообщении рабочей группы от 7 мая 2026 года перечислены новые участники: ANTPOOL, Block, DMND, F2Pool, Foundry, MARA Foundation и SpiderPool. Это не «семь одинаковых пулов», а разные организации.\n\nУчастие в рабочей группе не доказывает, что конкретный оператор уже развернул все функции протокола. Нельзя складывать рекламируемые доли хешрейта и считать результат долей блоков с самостоятельным выбором транзакций.\n\nДля практической оценки проверьте версию протокола, поддержку нужной функции и реальную конфигурацию связки майнер–пул. Именно она определяет, кто выбирает транзакции в конкретном задании.\n",
+    "en": "## A pool and block construction\n\nPooling combines hashing work and smooths payouts, but does not necessarily leave transaction selection to each miner. In many arrangements the pool operator constructs the job template. Equipment distribution and decision-making authority must be examined separately.\n\nStratum V2 includes mechanisms for miner participation in template selection. The working group's announcement dated May 7, 2026 lists ANTPOOL, Block, DMND, F2Pool, Foundry, MARA Foundation and SpiderPool as new members. These are different organisations, not seven identical pools.\n\nMembership does not prove that an operator has deployed every protocol feature. Adding advertised hashrate shares does not establish how many blocks use independent transaction selection.\n\nCheck the protocol version, required feature support and the actual miner–pool configuration. That determines who selects transactions for a particular job.\n",
+    "uk": "## Будівництво басейну та блоку\n\nПул поєднує роботу з хешування та згладжує виплати, але не обов’язково залишає вибір транзакцій кожному майнеру. У багатьох домовленостях оператор пулу створює шаблон завдання. Розподіл обладнання та повноваження щодо прийняття рішень слід розглядати окремо.\n\nStratum V2 містить механізми для участі майнера у виборі шаблону. Повідомлення робочої групи від травня 7, 2026 перераховує ANTPOOL, Block, DMND, F2Pool, Foundry, MARA Foundation і SpiderPool як нових членів. Це різні організації, а не сім однакових пулів.\n\nЧленство не доводить, що оператор розгорнув усі функції протоколу. Додавання рекламованих часток хешрейту не визначає, скільки блоків використовує незалежний вибір транзакцій.\n\nПеревірте версію протоколу, необхідну підтримку функцій і фактичну конфігурацію майнер-пулу. Це визначає, хто вибирає транзакції для певної роботи.",
+    "kk": "## Пул және блок құрастыру\n\nПулға қатысу хештеу жұмысын біріктіріп, төлемдердің ауытқуын азайтады, бірақ әр майнерге транзакцияларды таңдау мүмкіндігін міндетті түрде бермейді. Көптеген схемада тапсырма үлгісін пул операторы жасайды. Сондықтан жабдықтың таралуы мен шешім қабылдау өкілеттігін бөлек бағалау керек.\n\nStratum V2 майнердің үлгіні таңдауға қатысу тетіктерін қамтиды. Жұмыс тобының 2026 жылғы 7 мамырдағы ресми хабарламасында ANTPOOL, Block, DMND, F2Pool, Foundry, MARA Foundation және SpiderPool жаңа мүшелер ретінде аталған. Бұлар бірдей жеті пул емес, әртүрлі ұйымдар.\n\nТопқа мүшелік оператордың хаттаманың барлық мүмкіндігін іске қосқанын дәлелдемейді. Жарияланған хешрейт үлестерін қосу арқылы транзакцияларды тәуелсіз таңдайтын блоктардың үлесін анықтауға болмайды.\n\nХаттама нұсқасын, қажетті мүмкіндіктің қолдауын және майнер мен пул арасындағы нақты баптауды тексеріңіз. Нақты тапсырма үшін транзакцияларды кім таңдайтынын осы баптау анықтайды.\n",
+    "uz": "## Mayning puli va blokni tuzish\n\nMayning pulida ishtirok etish xeshlash ishini birlashtiradi va toʻlovlar tebranishini kamaytiradi, ammo tranzaksiyalarni tanlashni har bir maynerning oʻziga qoldirishi shart emas. Koʻp sxemalarda topshiriq shablonini pul operatori tuzadi. Shuning uchun uskunalarning taqsimlanishi va qaror qabul qilish vakolatini alohida baholash kerak.\n\nStratum V2 maynerning shablonni tanlashda ishtirok etish mexanizmlarini oʻz ichiga oladi. Ishchi guruhning 2026-yil 7-maydagi rasmiy xabarida ANTPOOL, Block, DMND, F2Pool, Foundry, MARA Foundation va SpiderPool yangi aʻzolar sifatida koʻrsatilgan. Bular bir xil yettita pul emas, turli tashkilotlardir.\n\nGuruhga aʻzolik operator protokolning barcha funksiyalarini joriy qilganini isbotlamaydi. Eʻlon qilingan xeshreyt ulushlarini qoʻshib, tranzaksiyalar mustaqil tanlanadigan bloklar ulushini aniqlab boʻlmaydi.\n\nProtokol versiyasini, kerakli funksiya qoʻllab-quvvatlanishini va mayner bilan pul oʻrtasidagi amaldagi sozlamalarni tekshiring. Muayyan topshiriqda tranzaksiyalarni kim tanlashini aynan shu sozlamalar belgilaydi.\n",
+    "es": "## Una piscina y una construcción de bloques.\n\nLa agrupación combina el trabajo de hash y suaviza los pagos, pero no necesariamente deja la selección de transacciones en manos de cada minero. En muchos acuerdos, el operador del grupo construye la plantilla de trabajo. La distribución de equipos y la autoridad para tomar decisiones deben examinarse por separado.\n\nStratum V2 incluye mecanismos para la participación de los mineros en la selección de plantillas. El anuncio del grupo de trabajo de mayo 7, 2026 enumera a ANTPOOL, Block, DMND, F2Pool, Foundry, MARA Foundation y SpiderPool como nuevos miembros. Se trata de organizaciones diferentes, no de siete grupos idénticos.\n\nLa membresía no prueba que un operador haya implementado todas las funciones del protocolo. Agregar acciones de hashrate anunciadas no establece cuántos bloques utilizan la selección de transacciones independientes.\n\nVerifique la versión del protocolo, la compatibilidad con las funciones requeridas y la configuración real del grupo minero. Eso determina quién selecciona las transacciones para un trabajo en particular.",
+    "fr": "## Une construction de piscine et de blocs\n\nLe pooling combine le travail de hachage et fluidifie les paiements, mais ne laisse pas nécessairement la sélection des transactions à chaque mineur. Dans de nombreux cas, l'opérateur du pool construit le modèle de tâche. La distribution des équipements et le pouvoir décisionnel doivent être examinés séparément.\n\nStratum V2 inclut des mécanismes pour la participation des mineurs à la sélection des modèles. L'annonce du groupe de travail datée du 7 mai 2026 répertorie ANTPOOL, Block, DMND, F2Pool, Foundry, MARA Foundation et SpiderPool comme nouveaux membres. Il s’agit d’organisations différentes, pas de sept pools identiques.\n\nL'adhésion ne prouve pas qu'un opérateur a déployé toutes les fonctionnalités du protocole. L'ajout de partages de hashrate annoncés n'établit pas combien de blocs utilisent la sélection de transactions indépendante.\n\nVérifiez la version du protocole, la prise en charge des fonctionnalités requises et la configuration réelle du pool de mineurs. Cela détermine qui sélectionne les transactions pour un travail particulier.",
+    "hy": "## Լողավազանի և բլոկի կառուցում\n\nՄիավորումը համատեղում է հեշինգի աշխատանքը և հարթեցնում վճարումները, բայց պարտադիր չէ, որ գործարքի ընտրությունը թողնի յուրաքանչյուր հանքագործի: Շատ պայմանավորվածություններում լողավազանի օպերատորը կառուցում է աշխատանքի ձևանմուշը: Սարքավորումների բաշխումը և որոշումներ կայացնող լիազորությունները պետք է առանձին ուսումնասիրվեն։\n\nStratum V2-ը ներառում է կաղապարների ընտրությանը հանքագործների մասնակցության մեխանիզմներ: Աշխատանքային խմբի 2026 թվականի մայիսի 7-ի հայտարարության մեջ նշվում են ANTPOOL-ը, Block-ը, DMND-ը, F2Pool-ը, Foundry-ը, MARA Foundation-ը և SpiderPool-ը որպես նոր անդամներ: Սրանք տարբեր կազմակերպություններ են, ոչ թե յոթ միանման լողավազաններ։\n\nԱնդամակցությունը չի ապացուցում, որ օպերատորը կիրառել է արձանագրության բոլոր հնարավորությունները: Գովազդվող հեշրեյթի բաժնետոմսերի ավելացումը չի պարզում, թե քանի բլոկ է օգտագործում գործարքների անկախ ընտրություն։\n\nՍտուգեք արձանագրության տարբերակը, պահանջվող հնարավորությունների աջակցությունը և հանքափոր-ավազանի իրական կազմաձևումը: Դա որոշում է, թե ով է ընտրում գործարքները որոշակի աշխատանքի համար։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Mining",
+        "en": "Bitcoin Developer Guide — Mining",
+        "uk": "Bitcoin Developer Guide — Mining",
+        "kk": "Bitcoin Developer Guide — Mining",
+        "uz": "Bitcoin Developer Guide — Mining",
+        "es": "Bitcoin Developer Guide — Mining",
+        "fr": "Bitcoin Developer Guide — Mining",
+        "hy": "Bitcoin Developer Guide — Mining"
+      },
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core 31.0 — Release notes",
+        "en": "Bitcoin Core 31.0 — Release notes",
+        "uk": "Bitcoin Core 31.0 — Release notes",
+        "kk": "Bitcoin Core 31.0 — Release notes",
+        "uz": "Bitcoin Core 31.0 — Release notes",
+        "es": "Bitcoin Core 31.0 — Release notes",
+        "fr": "Bitcoin Core 31.0 — Release notes",
+        "hy": "Bitcoin Core 31.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/31.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Stratum V2 — New working group members, 2026-05-07",
+        "en": "Stratum V2 — New working group members, 2026-05-07",
+        "uk": "Stratum V2 — New working group members, 2026-05-07",
+        "kk": "Stratum V2 — New working group members, 2026-05-07",
+        "uz": "Stratum V2 — New working group members, 2026-05-07",
+        "es": "Stratum V2 — New working group members, 2026-05-07",
+        "fr": "Stratum V2 — New working group members, 2026-05-07",
+        "hy": "Stratum V2 — New working group members, 2026-05-07"
+      },
+      "url": "https://stratumprotocol.org/blog/new-members/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

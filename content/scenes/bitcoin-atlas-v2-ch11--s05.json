@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch11:s05",
+  "topic_key": "bitcoin-atlas-v2-ch11",
+  "sort": 5,
+  "title": {
+    "ru": "Что проверяет пользователь",
+    "en": "What the user can verify",
+    "uk": "Те, що користувач може перевірити",
+    "kk": "Пайдаланушы нені тексере алады",
+    "uz": "Foydalanuvchi nimani tekshirishi mumkin",
+    "es": "Lo que el usuario puede verificar",
+    "fr": "Ce que l'utilisateur peut vérifier",
+    "hy": "Ինչ կարող է ստուգել օգտվողը"
+  },
+  "body": {
+    "ru": "## Что проверяет пользователь\n\nПадение цены не отменяет ключей владельца, но самостоятельное хранение не защищает от всех потерь. Вредоносное ПО, подмена адреса, утрата резервной копии, принуждение и собственная ошибка остаются реальными рисками.\n\nНельзя обещать, что BTC в личном кошельке никогда не будут украдены или изъяты. Можно точнее сказать: обычный перевод из такого кошелька не требует разрешения кастодиального оператора, если владелец располагает необходимыми ключами и выполняет условия расходования.\n\nПроверяемый итог курса — рабочий план хранения, восстановления и платежей. Он должен учитывать не только нормальный день, но и потерю устройства, недоступность сервиса и высокие комиссии.\n\nВопрос для размышления: какая часть вашей безопасности подтверждена выполненной проверкой, а какая пока держится на предположении?\n",
+    "en": "## What the user can verify\n\nA price decline does not invalidate the owner's keys, but self-custody does not prevent every loss. Malware, address substitution, missing backups, coercion and human error remain real risks.\n\nDo not promise that BTC in a personal wallet can never be stolen or seized. A more precise claim is that an ordinary payment needs no custodial operator's permission when its owner holds the required keys and satisfies the spending conditions.\n\nThe course's practical outcome is a working custody, recovery and payment plan. It should cover device loss, service failure and high fees as well as normal operation.\n\nWhich part of your security has been tested, and which still rests on an assumption?\n",
+    "uk": "## Те, що користувач може перевірити\n\nЗниження ціни не робить ключі власника недійсними, але самоохорона не запобігає кожній втраті. Зловмисне програмне забезпечення, підміна адреси, відсутність резервних копій, примус і людські помилки залишаються реальними ризиками.\n\nНе обіцяйте, що BTC в особистому гаманці неможливо вкрасти чи вилучити. Більш точне твердження полягає в тому, що звичайний платіж не потребує дозволу кастодіального оператора, якщо його власник володіє необхідними ключами та задовольняє умови витрат.\n\nПрактичним результатом курсу є робочий план опіки, відновлення та оплати. Він має покривати втрату пристрою, збій обслуговування та високі комісії, а також нормальну роботу.\n\nЯку частину вашої безпеки було перевірено, а яка все ще базується на припущеннях?",
+    "kk": "## Пайдаланушы нені тексере алады\n\nБағаның төмендеуі иесінің кілттерін жарамсыз етпейді, бірақ өзін-өзі сақтау әрбір жоғалтудың алдын алмайды. Зиянды бағдарламалық қамтамасыз ету, мекенжайды ауыстыру, сақтық көшірмелердің жоқтығы, мәжбүрлеу және адам қателігі нақты тәуекелдер болып қала береді.\n\nЖеке әмияндағы BTC ешқашан ұрланбайды немесе тартып алынбайды деп уәде бермеңіз. Неғұрлым нақты талап, оның иесі қажетті кілттерге ие болған және жұмсау шарттарын қанағаттандыратын болса, кәдімгі төлем кастодиандық оператордың рұқсатын қажет етпейді.\n\nКурстың практикалық нәтижесі жұмысты сақтау, қалпына келтіру және төлем жоспары болып табылады. Ол құрылғының жоғалуын, қызмет көрсетудегі ақауларды және жоғары төлемдерді, сондай-ақ қалыпты жұмысты қамтуы керек.\n\nҚауіпсіздіктің қай бөлігі сынақтан өтті және қайсысы әлі де болжамға негізделген?",
+    "uz": "## Foydalanuvchi nimani tekshirishi mumkin\n\nNarxning pasayishi egasining kalitlarini bekor qilmaydi, lekin oʻz-oʻzini saqlash har qanday yoʻqotishning oldini olmaydi. Zararli dasturiy taʻminot, manzilni almashtirish, yoʻqolgan zaxira nusxalari, majburlash va inson xatosi haqiqiy xavf boʻlib qolmoqda.\n\nShaxsiy hamyondagi BTC hech qachon oʻgʻirlanishi yoki tortib olinmasligiga vaʻda bermang. Aniqroq daʻvo shundan iboratki, oddiy toʻlov egasi kerakli kalitlarga ega boʻlsa va sarf qilish shartlarini qondirsa, kastodial operatorning ruxsati kerak emas.\n\nKursning amaliy natijasi ishchi saqlash, tiklash va toʻlov rejasidir. U qurilmaning yoʻqolishi, xizmat koʻrsatishdagi nosozlik va yuqori toʻlovlarni hamda normal ishlashini qoplashi kerak.\n\nXavfsizligingizning qaysi qismi sinovdan oʻtgan va qaysi biri hali ham taxminga asoslanadi?",
+    "es": "## Lo que el usuario puede verificar\n\nUna bajada de precio no invalida las llaves del propietario, pero la autocustodia no previene todas las pérdidas. El malware, la sustitución de direcciones, la falta de copias de seguridad, la coerción y los errores humanos siguen siendo riesgos reales.\n\nNo prometa que el BTC en su billetera personal nunca podrá ser robado o incautado. Una afirmación más precisa es que un pago ordinario no necesita el permiso del operador de custodia cuando su propietario posee las claves requeridas y satisface las condiciones de gasto.\n\nEl resultado práctico del curso es un plan funcional de custodia, recuperación y pago. Debería cubrir la pérdida del dispositivo, fallas del servicio y tarifas elevadas, así como el funcionamiento normal.\n\n¿Qué parte de su seguridad ha sido probada y cuál todavía se basa en una suposición?",
+    "fr": "## Ce que l'utilisateur peut vérifier\n\nUne baisse de prix n'invalide pas les clés du propriétaire, mais la garde personnelle n'empêche pas toute perte. Les logiciels malveillants, la substitution d'adresses, les sauvegardes manquantes, la coercition et l'erreur humaine restent de réels risques.\n\nNe promettez pas que BTC dans votre portefeuille personnel ne pourra jamais être volé ou saisi. Une affirmation plus précise est qu'un paiement ordinaire ne nécessite pas l'autorisation de l'opérateur dépositaire lorsque son propriétaire détient les clés requises et satisfait aux conditions de dépenses.\n\nLe résultat pratique du cours est un plan de garde, de recouvrement et de paiement. Elle devrait couvrir la perte de l'appareil, les pannes de service et les frais élevés ainsi que le fonctionnement normal.\n\nQuelle partie de votre sécurité a été testée et laquelle repose encore sur une hypothèse ?",
+    "hy": "## Ինչ կարող է ստուգել օգտվողը\n\nԳների անկումը անվավեր չի դարձնում սեփականատիրոջ բանալիները, սակայն սեփական խնամակալությունը չի կանխում յուրաքանչյուր կորուստ: Չարամիտ ծրագրերը, հասցեների փոխարինումը, կրկնօրինակների բացակայությունը, հարկադրանքը և մարդկային սխալը մնում են իրական ռիսկեր։\n\nՄի խոստացեք, որ BTC անձնական դրամապանակում երբեք չի կարող գողացվել կամ առգրավվել: Ավելի ճշգրիտ պնդումն այն է, որ սովորական վճարումը կարիք չունի պահառության օպերատորի թույլտվության, երբ դրա սեփականատերը պահում է պահանջվող բանալիները և բավարարում է ծախսման պայմանները։\n\nԴասընթացի գործնական արդյունքը աշխատանքային խնամակալության, վերականգնման և վճարման պլանն է: Այն պետք է ծածկի սարքի կորուստը, սպասարկման ձախողումը և բարձր վճարները, ինչպես նաև նորմալ աշխատանքը։\n\nՁեր անվտանգության ո՞ր մասն է փորձարկվել, և որը դեռևս հիմնված է ենթադրության վրա։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Mining",
+        "en": "Bitcoin Developer Guide — Mining",
+        "uk": "Bitcoin Developer Guide — Mining",
+        "kk": "Bitcoin Developer Guide — Mining",
+        "uz": "Bitcoin Developer Guide — Mining",
+        "es": "Bitcoin Developer Guide — Mining",
+        "fr": "Bitcoin Developer Guide — Mining",
+        "hy": "Bitcoin Developer Guide — Mining"
+      },
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

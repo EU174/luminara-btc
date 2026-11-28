@@ -1,0 +1,103 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch10:s04",
+  "topic_key": "bitcoin-atlas-v2-ch10",
+  "sort": 4,
+  "title": {
+    "ru": "Проверка платёжного запроса",
+    "en": "Checking a payment request",
+    "uk": "Перевірка платіжного запиту",
+    "kk": "Төлем сұрауын тексеру",
+    "uz": "Toʻlov soʻrovi tekshirilmoqda",
+    "es": "Comprobando una solicitud de pago",
+    "fr": "Vérifier une demande de paiement",
+    "hy": "Վճարման հայտի ստուգում"
+  },
+  "body": {
+    "ru": "## Проверка платёжного запроса\n\nПлатёжный запрос экономит ручной ввод, но не заменяет проверку. Приложение должно ясно показать сеть, получателя, сумму и комиссию до подтверждения. QR-код — способ передать данные, а не знак того, что получатель надёжен.\n\nЗапрос Lightning и адрес Bitcoin используют разные механизмы. Проверьте, понимает ли кошелёк формат запроса, не истёк ли срок его действия и не подменена ли сумма. При неопределённом результате платежа сначала выясните состояние предыдущей попытки, прежде чем отправлять повторно.\n\nЕсли сервис предлагает незаметно обменять BTC на другой актив или оплатить через посредника, это уже дополнительная операция со своими условиями. Отдельно проверьте курс, комиссию и модель хранения. Название Bitcoin в интерфейсе не означает, что каждый предлагаемый баланс — это BTC.\n\nУчебная задача: сравните экран запроса и экран подтверждения. Какие поля вы способны проверить независимо от сообщения отправителя?\n",
+    "en": "## Checking a payment request\n\nA payment request saves typing but does not replace verification. Before confirmation, the app should show the network, recipient, amount and fee clearly. A QR code carries data; it does not certify a trustworthy recipient.\n\nA Lightning request and a Bitcoin address use different mechanisms. Check format support, expiry and whether the amount has changed. If a payment's result is uncertain, determine the previous attempt's state before sending again.\n\nAn offer to exchange BTC into another asset or pay through an intermediary adds a separate operation. Check its rate, fees and custody conditions. Bitcoin branding does not mean every displayed balance is BTC.\n\nCompare a request screen with its confirmation screen. Which fields can you verify independently of the sender's message?\n",
+    "uk": "## Перевірка платіжного запиту\n\nЗапит на платіж економить введення, але не замінює підтвердження. Перед підтвердженням програма має чітко відображати мережу, одержувача, суму та комісію. QR-код несе дані; це не засвідчує надійного одержувача.\n\nЗапит Lightning і адреса Bitcoin використовують різні механізми. Перевірте підтримку формату, термін дії та чи змінилася сума. Якщо результат платежу невизначений, визначте стан попередньої спроби перед повторним надсиланням.\n\nПропозиція обміняти BTC на інший актив або оплатити через посередника додає окрему операцію. Перевірте його ставку, комісії та умови зберігання. Бренд Bitcoin не означає, що кожен показаний баланс є BTC.\n\nПорівняйте екран запиту з екраном підтвердження. Які поля можна перевірити незалежно від повідомлення відправника?",
+    "kk": "## Төлем сұрауын тексеру\n\nТөлем сұрауы теруді сақтайды, бірақ растауды алмастырмайды. Растау алдында қолданба желіні, алушыны, соманы және комиссияны анық көрсетуі керек. QR коды деректерді тасымалдайды; ол сенімді алушыны куәландырмайды.\n\nLightning сұрауы және Bitcoin мекенжайы әртүрлі механизмдерді пайдаланады. Пішімді қолдауды, жарамдылық мерзімін және сома өзгергенін тексеріңіз. Төлемнің нәтижесі белгісіз болса, қайта жіберу алдында алдыңғы әрекеттің күйін анықтаңыз.\n\nBTC басқа активке айырбастау немесе делдал арқылы төлеу ұсынысы бөлек операцияны қосады. Оның мөлшерлемесін, алымдарды және сақтау шарттарын тексеріңіз. Bitcoin брендингі әрбір көрсетілген баланс BTC дегенді білдірмейді.\n\nСұрау экранын оның растау экранымен салыстырыңыз. Жіберушінің хабарламасынан тәуелсіз қандай өрістерді тексеруге болады?",
+    "uz": "## Toʻlov soʻrovi tekshirilmoqda\n\nToʻlov soʻrovi yozishni saqlaydi, lekin tasdiqlash oʻrnini bosmaydi. Tasdiqlashdan oldin ilova tarmoq, oluvchi, miqdor va toʻlovni aniq koʻrsatishi kerak. QR kodi maʻlumotlarni olib yuradi; u ishonchli oluvchini tasdiqlamaydi.\n\nLightning soʻrovi va Bitcoin manzili turli mexanizmlardan foydalanadi. Formatni qoʻllab-quvvatlash, amal qilish muddati va miqdor oʻzgarganligini tekshiring. Agar toʻlov natijasi noaniq boʻlsa, qayta yuborishdan oldin avvalgi urinish holatini aniqlang.\n\nBTC ni boshqa aktivga almashtirish yoki vositachi orqali toʻlash taklifi alohida operatsiyani qoʻshadi. Uning stavkasini, toʻlovlarini va saqlash shartlarini tekshiring. Bitcoin brendingi har bir koʻrsatilgan balans BTC ekanligini anglatmaydi.\n\nSoʻrov ekranini tasdiqlash ekrani bilan solishtiring. Yuboruvchining xabaridan mustaqil ravishda qaysi maydonlarni tekshirishingiz mumkin?",
+    "es": "## Comprobando una solicitud de pago\n\nUna solicitud de pago ahorra escribir pero no reemplaza la verificación. Antes de la confirmación, la aplicación debe mostrar claramente la red, el destinatario, el monto y la tarifa. Un código QR transporta datos; no certifica un destinatario confiable.\n\nUna solicitud Lightning y una dirección Bitcoin utilizan mecanismos diferentes. Verifique el soporte de formato, el vencimiento y si el monto ha cambiado. Si el resultado de un pago es incierto, determine el estado del intento anterior antes de volver a enviarlo.\n\nUna oferta para intercambiar BTC por otro activo o pagar a través de un intermediario agrega una operación separada. Consulta su tarifa, tarifas y condiciones de custodia. La marca Bitcoin no significa que cada saldo mostrado sea BTC.\n\nCompare una pantalla de solicitud con su pantalla de confirmación. ¿Qué campos puedes verificar independientemente del mensaje del remitente?",
+    "fr": "## Vérifier une demande de paiement\n\nUne demande de paiement évite la saisie mais ne remplace pas la vérification. Avant la confirmation, l'application doit indiquer clairement le réseau, le destinataire, le montant et les frais. Un code QR contient des données ; il ne certifie pas un destinataire digne de confiance.\n\nUne requête Lightning et une adresse Bitcoin utilisent des mécanismes différents. Vérifiez la prise en charge du format, l'expiration et si le montant a changé. Si le résultat d'un paiement est incertain, déterminez l'état de la tentative précédente avant de procéder à un nouvel envoi.\n\nUne offre d'échange de BTC contre un autre actif ou de paiement via un intermédiaire ajoute une opération distincte. Vérifiez son tarif, ses frais et ses conditions de garde. La marque Bitcoin ne signifie pas que chaque solde affiché est BTC.\n\nComparez un écran de demande avec son écran de confirmation. Quels champs pouvez-vous vérifier indépendamment du message de l'expéditeur ?",
+    "hy": "## Վճարման հայտի ստուգում\n\nՎճարման հարցումը պահպանում է մուտքագրումը, բայց չի փոխարինում հաստատումը: Նախքան հաստատումը, հավելվածը պետք է հստակ ցույց տա ցանցը, ստացողին, գումարը և վճարը: QR կոդը փոխանցում է տվյալներ. այն չի հավաստում վստահելի ստացողին։\n\nLightning հարցումը և Bitcoin հասցեն օգտագործում են տարբեր մեխանիզմներ: Ստուգեք ձևաչափի աջակցությունը, ժամկետի ավարտը և արդյոք գումարը փոխվել է: Եթե վճարման արդյունքն անորոշ է, նախքան նորից ուղարկելը որոշեք նախորդ փորձի վիճակը։\n\nBTC-ը մեկ այլ ակտիվի մեջ փոխանակելու կամ միջնորդի միջոցով վճարելու առաջարկն ավելացնում է առանձին գործողություն: Ստուգեք դրա դրույքաչափը, վճարները և խնամակալության պայմանները: Bitcoin բրենդավորումը չի նշանակում, որ յուրաքանչյուր ցուցադրվող մնացորդը BTC է։\n\nՀամեմատեք հարցման էկրանը դրա հաստատման էկրանի հետ: Ո՞ր դաշտերը կարող եք ստուգել ուղարկողի հաղորդագրությունից անկախ։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Statechains",
+        "en": "Bitcoin Optech — Statechains",
+        "uk": "Bitcoin Optech — Statechains",
+        "kk": "Bitcoin Optech — Statechains",
+        "uz": "Bitcoin Optech — Statechains",
+        "es": "Bitcoin Optech — Statechains",
+        "fr": "Bitcoin Optech — Statechains",
+        "hy": "Bitcoin Optech — Statechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/statechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Cashu — NUT specifications",
+        "en": "Cashu — NUT specifications",
+        "uk": "Cashu — NUT specifications",
+        "kk": "Cashu — NUT specifications",
+        "uz": "Cashu — NUT specifications",
+        "es": "Cashu — NUT specifications",
+        "fr": "Cashu — NUT specifications",
+        "hy": "Cashu — NUT specifications"
+      },
+      "url": "https://cashubtc.github.io/nuts/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Fedimint — Official documentation",
+        "en": "Fedimint — Official documentation",
+        "uk": "Fedimint — Official documentation",
+        "kk": "Fedimint — Official documentation",
+        "uz": "Fedimint — Official documentation",
+        "es": "Fedimint — Official documentation",
+        "fr": "Fedimint — Official documentation",
+        "hy": "Fedimint — Official documentation"
+      },
+      "url": "https://fedimint.org/users/intro",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BOLT 11 — Payment encoding",
+        "en": "BOLT 11 — Payment encoding",
+        "uk": "BOLT 11 — Payment encoding",
+        "kk": "BOLT 11 — Payment encoding",
+        "uz": "BOLT 11 — Payment encoding",
+        "es": "BOLT 11 — Payment encoding",
+        "fr": "BOLT 11 — Payment encoding",
+        "hy": "BOLT 11 — Payment encoding"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/11-payment-encoding.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

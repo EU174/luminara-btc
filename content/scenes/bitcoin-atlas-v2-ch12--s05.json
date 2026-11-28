@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch12:s05",
+  "topic_key": "bitcoin-atlas-v2-ch12",
+  "sort": 5,
+  "title": {
+    "ru": "Проверка без реальных средств",
+    "en": "Testing without real funds",
+    "uk": "Тестування без реальних коштів",
+    "kk": "Нақты қаражатсыз тестілеу",
+    "uz": "Haqiqiy mablagʻlarsiz sinov",
+    "es": "Pruebas sin fondos reales",
+    "fr": "Tests sans fonds réels",
+    "hy": "Թեստավորում առանց իրական միջոցների"
+  },
+  "body": {
+    "ru": "## Проверка без реальных средств\n\nКарту инфраструктуры полезно проверить действием. В учебной сети создайте кошелёк, запишите описание восстановления, получите учебные монеты и выполните небольшой перевод. Затем убедитесь, что понимаете, как увидеть подтверждение и восстановить доступ.\n\nНикогда не используйте для обучения резервную фразу рабочего кошелька. Разделите устройства, профили или хотя бы настройки сети так, чтобы учебный адрес нельзя было спутать с основным. Учебные монеты не нужно покупать у незнакомого «оператора выдачи».\n\nЗапишите результат: что восстановилось, какие данные понадобились, какой сервер использовался и где возникла зависимость от посредника. Такая запись полезнее списка обещаний будущих продуктов.\n\nВопрос для размышления: какое звено вашей карты сегодня единственное и незаменимое — и можете ли вы убрать этот риск без чрезмерного усложнения?\n",
+    "en": "## Testing without real funds\n\nTest the infrastructure map through action. In a learning network, create a wallet, record its recovery procedure, receive practice coins and make a small payment. Verify that you understand confirmation and recovery.\n\nNever reuse a real wallet's recovery phrase for practice. Separate devices, profiles or at least network settings so practice addresses cannot be confused with mainnet. Do not buy practice coins from an unfamiliar “faucet operator.”\n\nRecord what was recovered, which data was needed, which server was used and where an intermediary dependency appeared. This is more useful than a list of future product promises.\n\nWhich component in your map is currently unique and irreplaceable? Can you reduce that risk without excessive complexity?\n",
+    "uk": "## Тестування без реальних коштів\n\nПеревірте карту інфраструктури діями. У навчальній мережі створіть гаманець, запишіть процедуру його відновлення, отримуйте тренувальні монети та зробіть невеликий платіж. Переконайтеся, що ви розумієте підтвердження та відновлення.\n\nНіколи не використовуйте повторну фразу відновлення справжнього гаманця для практики. Окремі пристрої, профілі або принаймні налаштування мережі, щоб практичні адреси не можна було сплутати з основною мережею. Не купуйте тренувальні монети у незнайомого «оператора крана».\n\nЗаписуйте, що було відновлено, які дані були потрібні, який сервер використовувався та де з’явилася залежність від посередника. Це корисніше, ніж список майбутніх обіцянок продукту.\n\nЯкий компонент у вашій карті на даний момент є унікальним і незамінним? Чи можете ви зменшити цей ризик без зайвих ускладнень?",
+    "kk": "## Нақты қаражатсыз тестілеу\n\nӘрекет арқылы инфрақұрылым картасын сынап көріңіз. Оқу желісінде әмиян жасаңыз, оны қалпына келтіру процедурасын жазып алыңыз, тәжірибелік монеталарды алыңыз және шағын төлем жасаңыз. Растау мен қалпына келтіруді түсінгеніңізді тексеріңіз.\n\nТәжірибе үшін ешқашан нақты әмиянды қалпына келтіру фразасын қайта қолданбаңыз. Бөлек құрылғылар, профильдер немесе кем дегенде желі параметрлері, сондықтан тәжірибелік мекенжайларды негізгі желімен шатастыруға болмайды. Бейтаныс «кран операторынан» тәжірибелік монеталарды сатып алмаңыз.\n\nНені қалпына келтіргенін, қандай деректер қажет екенін, қай сервер пайдаланылғанын және делдалдық тәуелділіктің қай жерде пайда болғанын жазыңыз. Бұл болашақ өнім туралы уәделердің тізімінен гөрі пайдалырақ.\n\nСіздің картаңыздағы қай компонент қазіргі уақытта бірегей және алмастырылмайтын болып табылады? Сіз бұл тәуекелді шамадан тыс күрделіліксіз азайта аласыз ба?",
+    "uz": "## Haqiqiy mablagʻlarsiz sinov\n\nHarakat orqali infratuzilma xaritasini sinab koʻring. Oʻquv tarmogʻida hamyon yarating, uni tiklash tartibini yozib oling, amaliyot tangalarini oling va kichik toʻlovni amalga oshiring. Tasdiqlash va tiklashni tushunganingizga ishonch hosil qiling.\n\nAmaliyot uchun hech qachon haqiqiy hamyonni tiklash iborasini ishlatmang. Alohida qurilmalar, profillar yoki hech boʻlmaganda tarmoq sozlamalari, shuning uchun amaliyot manzillarini asosiy tarmoq bilan aralashtirib yubormaslik kerak. Notanish “kran operatori” dan amaliyot tangalarini xarid qilmang.\n\nQayta tiklangan narsa, qaysi maʻlumotlar kerakligi, qaysi server ishlatilganligi va vositachi qaramlik qaerda paydo boʻlganligini yozing. Bu kelajakdagi mahsulot vaʻdalari roʻyxatidan koʻra foydaliroq.\n\nHozirda xaritangizdagi qaysi komponent noyob va almashtirib boʻlmas? Haddan tashqari murakkabliksiz ushbu xavfni kamaytira olasizmi?",
+    "es": "## Pruebas sin fondos reales\n\nProbar el mapa de infraestructura a través de la acción. En una red de aprendizaje, cree una billetera, registre su procedimiento de recuperación, reciba monedas de práctica y realice un pequeño pago. Verifique que comprende la confirmación y la recuperación.\n\nNunca reutilices la frase de recuperación de una billetera real para practicar. Separe los dispositivos, perfiles o al menos configuraciones de red para que las direcciones de práctica no se confundan con la red principal. No compre monedas de práctica a un “operador de grifo” desconocido.\n\nRegistre qué se recuperó, qué datos se necesitaban, qué servidor se utilizó y dónde apareció una dependencia intermediaria. Esto es más útil que una lista de promesas de productos futuros.\n\n¿Qué componente de tu mapa es actualmente único e irreemplazable? ¿Se puede reducir ese riesgo sin una complejidad excesiva?",
+    "fr": "## Tests sans fonds réels\n\nTestez la carte des infrastructures par l’action. Dans un réseau d'apprentissage, créez un portefeuille, enregistrez sa procédure de récupération, recevez des pièces d'entraînement et effectuez un petit paiement. Vérifiez que vous comprenez la confirmation et la récupération.\n\nNe réutilisez jamais la phrase de récupération d'un vrai portefeuille pour vous entraîner. Séparez les appareils, les profils ou au moins les paramètres réseau afin que les adresses d'entraînement ne puissent pas être confondues avec le réseau principal. N’achetez pas de pièces d’entraînement auprès d’un « opérateur de robinet » inconnu.\n\nEnregistrez ce qui a été récupéré, quelles données étaient nécessaires, quel serveur a été utilisé et où une dépendance intermédiaire est apparue. C’est plus utile qu’une liste de futures promesses de produits.\n\nQuel composant de votre carte est actuellement unique et irremplaçable ? Pouvez-vous réduire ce risque sans complexité excessive ?",
+    "hy": "## Թեստավորում առանց իրական միջոցների\n\nՓորձարկեք ենթակառուցվածքի քարտեզը գործողության միջոցով: Ուսումնական ցանցում ստեղծեք դրամապանակ, գրանցեք դրա վերականգնման կարգը, ստացեք գործնական մետաղադրամներ և կատարեք փոքր վճարում: Ստուգեք, որ հասկանում եք հաստատումը և վերականգնումը։\n\nԵրբեք մի օգտագործեք իրական դրամապանակի վերականգնման արտահայտությունը պրակտիկայի համար: Առանձին սարքեր, պրոֆիլներ կամ առնվազն ցանցային կարգավորումներ, որպեսզի գործնական հասցեները չշփոթվեն հիմնական ցանցի հետ: Մի գնեք գործնական մետաղադրամներ անծանոթ «ծորակների օպերատորից»։\n\nԳրանցեք, թե ինչ է վերականգնվել, ինչ տվյալներ են անհրաժեշտ, որ սերվերն է օգտագործվել և որտեղ է հայտնվել միջնորդական կախվածություն: Սա ավելի օգտակար է, քան ապագա արտադրանքի խոստումների ցանկը։\n\nՁեր քարտեզի ո՞ր բաղադրիչն է ներկայումս եզակի և անփոխարինելի: Կարո՞ղ եք նվազեցնել այդ ռիսկը առանց ավելորդ բարդության։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 174 — PSBT",
+        "en": "BIP 174 — PSBT",
+        "uk": "BIP 174 — PSBT",
+        "kk": "BIP 174 — PSBT",
+        "uz": "BIP 174 — PSBT",
+        "es": "BIP 174 — PSBT",
+        "fr": "BIP 174 — PSBT",
+        "hy": "BIP 174 — PSBT"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

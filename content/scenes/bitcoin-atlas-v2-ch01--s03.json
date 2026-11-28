@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch01&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch01:s03",
+  "topic_key": "bitcoin-atlas-v2-ch01",
+  "sort": 3,
+  "title": {
+    "ru": "Часть 3 · Очередь за блоком",
+    "en": "Part 3 · The Queue for a Block",
+    "uk": "Частина 3 · Черга за блоком",
+    "kk": "3-бөлім · Блокқа кезек",
+    "uz": "3-qism · Blok uchun navbat",
+    "es": "Parte 3 · La cola por un bloque",
+    "fr": "Partie 3 · La file d'attente pour un bloc",
+    "hy": "Մաս 3 · Հերթ բլոկի համար"
+  },
+  "body": {
+    "ru": "### Разбор\n\nУ каждого узла свой мемпул неподтверждённых транзакций и своя политика приёма. Единой обязательной очереди для всей сети нет.\n\n### Толкование\n\nПодписанная транзакция не попадает в блокчейн сразу. Сначала она расходится по узлам сети и оседает в мемпуле — у каждого узла он свой, но в целом они похожи. Место в блоке ограничено, поэтому майнеры выбирают из мемпула самые выгодные транзакции, и между пользователями возникает аукцион.\n\nКомиссия за транзакцию равна разности сумм входов и выходов. Ставку обычно выражают в sat/vB — сатоши за виртуальный байт. Поэтому размер платежа в BTC сам по себе не определяет комиссию: небольшой перевод со множеством входов может быть дороже большого с одним входом.\n\nДля повышения шанса подтверждения некоторые кошельки поддерживают RBF и CPFP. RBF создаёт заменяющую транзакцию с изменённой комиссией; CPFP использует расходование доступного выхода неподтверждённой транзакции. Возможность зависит от контроля выходов, кошелька и политики узлов; это не гарантия подтверждения к сроку.\n\nМемпул — это не просто техническая очередь, а рынок, на котором формируется цена главного ресурса биткоина: места в блоке. После халвингов именно этот рынок должен постепенно заменить майнерам уменьшающуюся эмиссию — вопрос, к которому вернётся глава 4 этого тома.",
+    "en": "### Explanation\n\nEach node has its own mempool and acceptance policy. There is no single mandatory queue shared by the entire network.\n\n### Interpretation\n\nA signed transaction does not land in the blockchain immediately. First it spreads across the network's nodes and settles in the mempool — each node has its own, but they are broadly similar. Space in a block is limited, so miners pick the most profitable transactions from the mempool, and an auction emerges among users.\n\nA transaction fee is the difference between input and output totals. The feerate is usually expressed in sat/vB, satoshis per virtual byte. The amount paid in BTC alone does not determine the fee: a small payment with many inputs can cost more than a large payment with one input.\n\nSome wallets support RBF and CPFP to improve confirmation prospects. RBF creates a replacement with an adjusted fee; CPFP spends an available output of an unconfirmed transaction. Availability depends on output control, wallet support and node policy; neither guarantees confirmation by a deadline.\n\nThe mempool is not just a technical queue but a market where the price of bitcoin's main resource — block space — is formed. After the halvings, it is this market that should gradually replace the shrinking issuance for miners — a question Chapter 4 of this volume returns to.",
+    "uk": "### Пояснення\n\nКожен вузол має власний пул і політику прийняття. Немає жодної обов’язкової черги, спільної для всієї мережі.\n\n### Тлумачення\n\nПідписана транзакція не відразу потрапляє в блокчейн. Спочатку він поширюється по вузлах мережі та осідає в mempool — кожен вузол має свій власний, але вони загалом схожі. Місце в блоці обмежено, тому майнери вибирають найприбутковіші транзакції з мемпулу, і серед користувачів починається аукціон.\n\nКомісія за транзакцію – це різниця між вхідними та вихідними підсумками. Ферата зазвичай виражається в sat/vB, сатоші на віртуальний байт. Сама по собі сума, сплачена в BTC, не визначає комісію: невеликий платіж із багатьма введеннями може коштувати більше, ніж великий платіж із одним введенням.\n\nДеякі гаманці підтримують RBF і CPFP для покращення перспектив підтвердження. RBF створює заміну зі скоригованою платою; CPFP витрачає доступний вихід непідтвердженої транзакції. Доступність залежить від контролю виведення, підтримки гаманця та політики вузла; жодна з них не гарантує підтвердження до кінцевого терміну.\n\nМемпул — це не просто технічна черга, а ринок, на якому формується ціна головного ресурсу біткоіна — блокового простору. Після халвінгів саме цей ринок має поступово замінити скорочення емісії для майнерів — питання, до якого повертається глава 4 цього тому.",
+    "kk": "### Түсіндіру\n\nӘрбір түйінде өз мемпул және қабылдау саясаты бар. Бүкіл желі ортақ бір міндетті кезек жоқ.\n\n### Түсіндіру\n\nҚол қойылған транзакция блокчейнге бірден түспейді. Алдымен ол желінің түйіндері бойынша таралады және мемпулға орналасады — әрбір түйіннің өзіндік бар, бірақ олар жалпы түрде ұқсас. Блоктағы орын шектеулі, сондықтан кеншілер мемпулдан ең тиімді транзакцияларды таңдайды және пайдаланушылар арасында аукцион пайда болады.\n\nТранзакция комиссиясы кіріс және шығыс қорытындылары арасындағы айырмашылық болып табылады. Ферат әдетте sat/vB, виртуалды байт үшін сатоши арқылы көрсетіледі. BTC-де төленген сома ғана комиссияны анықтамайды: көптеген кірістері бар шағын төлем бір кіріспен жасалған үлкен төлемнен қымбатырақ болуы мүмкін.\n\nКейбір әмияндар растау перспективаларын жақсарту үшін RBF және CPFP қолдайды. RBF түзетілген төлеммен ауыстыру жасайды; CPFP расталмаған транзакцияның қолжетімді шығысын жұмсайды. Қол жетімділік шығысты басқаруға, әмиянды қолдауға және түйін саясатына байланысты; мерзімде растауға кепілдік бермейді.\n\nМемпул - бұл жай ғана техникалық кезек емес, биткоиннің негізгі ресурсы - блоктық кеңістіктің бағасы қалыптасатын нарық. Жартылай болғаннан кейін дәл осы нарық кеншілер үшін қысқаратын эмиссияны бірте-бірте ауыстыруы керек — сұрақ осы көлемнің 4 тарауын қайтарады.",
+    "uz": "### Tushuntirish\n\nHar bir tugun oʻz mempool va qabul qilish siyosatiga ega. Butun tarmoq tomonidan ulashiladigan yagona majburiy navbat yoʻq.\n\n### Tarjima\n\nImzolangan bitim darhol blokcheynga tushmaydi. Avval u tarmoq tugunlari boʻylab tarqaladi va mempulda joylashadi - har bir tugunning oʻziga xosligi bor, lekin ular umuman oʻxshashdir. Blokdagi joy cheklangan, shuning uchun konchilar mempuldan eng foydali tranzaktsiyalarni tanlaydilar va foydalanuvchilar oʻrtasida auktsion paydo boʻladi.\n\nTranzaksiya toʻlovi kirish va chiqish jami oʻrtasidagi farqdir. Feerat odatda sat/vB, virtual bayt uchun satoshilarda ifodalanadi. BTCda toʻlangan summaning oʻzi toʻlovni belgilamaydi: koʻp maʻlumotlarga ega boʻlgan kichik toʻlov bir kirish bilan katta toʻlovdan qimmatroq boʻlishi mumkin.\n\nBaʻzi hamyonlar tasdiqlash istiqbollarini yaxshilash uchun RBF va CPFP ni qoʻllab-quvvatlaydi. RBF toʻgʻrilangan toʻlov bilan almashtirishni yaratadi; CPFP tasdiqlanmagan tranzaksiyaning mavjud chiqishini sarflaydi. Mavjudligi chiqish nazorati, hamyonni qoʻllab-quvvatlash va tugun siyosatiga bogʻliq; belgilangan muddatda tasdiqlanishini kafolatlamaydi.\n\nMempul shunchaki texnik navbat emas, balki bitkoinning asosiy resursi - blok maydonining narxi shakllanadigan bozordir. Halvingdan soʻng, konchilar uchun qisqarayotgan emissiyani asta-sekin oʻrnini bosishi kerak boʻlgan bu bozor - bu hajmning 4 bobida savol tugʻiladi.",
+    "es": "### Explicación\n\nCada nodo tiene su propia política de aceptación y mempool. No existe una única cola obligatoria compartida por toda la red.\n\n### Interpretación\n\nUna transacción firmada no llega inmediatamente a la cadena de bloques. Primero, se propaga a través de los nodos de la red y se instala en el mempool; cada nodo tiene el suyo, pero en términos generales son similares. El espacio en un bloque es limitado, por lo que los mineros eligen las transacciones más rentables del mempool y surge una subasta entre los usuarios.\n\nUna tarifa de transacción es la diferencia entre los totales de entrada y salida. La tarifa generalmente se expresa en sat/vB, satoshis por byte virtual. El monto pagado en BTC por sí solo no determina la tarifa: un pago pequeño con muchos insumos puede costar más que un pago grande con un solo insumo.\n\nAlgunas billeteras admiten RBF y CPFP para mejorar las perspectivas de confirmación. RBF crea un reemplazo con una tarifa ajustada; CPFP gasta una salida disponible de una transacción no confirmada. La disponibilidad depende del control de salida, el soporte de billetera y la política de nodos; ninguno garantiza la confirmación antes de una fecha límite.\n\nEl mempool no es sólo una cola técnica, sino un mercado donde se forma el precio del principal recurso de bitcoin: el espacio en bloques. Después de las reducciones a la mitad, es este mercado el que debería reemplazar gradualmente la emisión cada vez menor para los mineros, una pregunta a la que vuelve el capítulo 4 de este volumen.",
+    "fr": "### Explication\n\nChaque nœud a son propre pool de mémoire et sa propre politique d'acceptation. Il n’existe pas de file d’attente obligatoire unique partagée par l’ensemble du réseau.\n\n### Interprétation\n\nUne transaction signée n’atteint pas immédiatement la blockchain. Tout d'abord, il se propage à travers les nœuds du réseau et s'installe dans le pool de mémoire : chaque nœud a le sien, mais ils sont globalement similaires. L'espace dans un bloc est limité, donc les mineurs sélectionnent les transactions les plus rentables dans le mempool, et une vente aux enchères émerge entre les utilisateurs.\n\nLes frais de transaction correspondent à la différence entre les totaux d’entrée et de sortie. Le tarif est généralement exprimé en sat/vB, satoshis par octet virtuel. Le montant payé en BTC ne détermine pas à lui seul les frais : un petit paiement avec plusieurs intrants peut coûter plus cher qu'un gros paiement avec un seul intrant.\n\nCertains portefeuilles prennent en charge RBF et CPFP pour améliorer les perspectives de confirmation. RBF crée un remplacement avec des frais ajustés ; CPFP dépense une sortie disponible d'une transaction non confirmée. La disponibilité dépend du contrôle de sortie, de la prise en charge du portefeuille et de la politique des nœuds ; ni l’un ni l’autre ne garantit une confirmation dans les délais.\n\nLe mempool n’est pas seulement une file d’attente technique, mais un marché où se forme le prix de la principale ressource du bitcoin – l’espace de bloc. Après la réduction de moitié, c'est ce marché qui devrait progressivement remplacer les émissions en baisse pour les mineurs – une question sur laquelle revient le chapitre 4 de ce volume.",
+    "hy": "### Բացատրություն\n\nՅուրաքանչյուր հանգույց ունի իր սեփական բազան և ընդունման քաղաքականությունը: Չկա մեկ պարտադիր հերթ, որը կիսում է ամբողջ ցանցը։\n\n### Մեկնաբանություն\n\nՍտորագրված գործարքը անմիջապես չի ընկնում բլոկչեյնում: Սկզբում այն տարածվում է ցանցի հանգույցներով և տեղավորվում մեմփուլում. յուրաքանչյուր հանգույց ունի իր սեփականը, բայց դրանք ընդհանուր առմամբ նման են: Բլոկի տարածքը սահմանափակ է, ուստի հանքագործները ընտրում են ամենաեկամտաբեր գործարքները մեմփուլից, և օգտատերերի միջև աճուրդ է առաջանում։\n\nԳործարքի վճարը մուտքային և ելքային գումարների տարբերությունն է: Ֆերատը սովորաբար արտահայտվում է sat/vB, satoshis-ով մեկ վիրտուալ բայթի համար: BTC-ում վճարված գումարը միայն չի որոշում վճարը. բազմաթիվ մուտքերով փոքր վճարումը կարող է ավելի թանկ արժենալ, քան մեկ մուտքագրմամբ մեծ վճարումը։\n\nՈրոշ դրամապանակներ աջակցում են RBF և CPFP՝ հաստատման հեռանկարները բարելավելու համար: RBF-ը ստեղծում է փոխարինում ճշգրտված վճարով. CPFP-ն ծախսում է չհաստատված գործարքի հասանելի արդյունքը: Հասանելիությունը կախված է ելքային հսկողությունից, դրամապանակի աջակցությունից և հանգույցի քաղաքականությունից. ոչ մեկը չի երաշխավորում հաստատումը մինչև վերջնաժամկետը։\n\nMempool-ը պարզապես տեխնիկական հերթ չէ, այլ շուկա, որտեղ ձևավորվում է բիթքոինի հիմնական ռեսուրսի՝ բլոկի տարածքի գինը: Հալվինգներից հետո հենց այս շուկան պետք է աստիճանաբար փոխարինի հանքագործների համար կրճատվող թողարկումը. հարց, որին վերադառնում է այս հատորի 4 գլուխը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Transactions",
+        "en": "Bitcoin Developer Guide — Transactions",
+        "uk": "Bitcoin Developer Guide — Transactions",
+        "kk": "Bitcoin Developer Guide — Transactions",
+        "uz": "Bitcoin Developer Guide — Transactions",
+        "es": "Bitcoin Developer Guide — Transactions",
+        "fr": "Bitcoin Developer Guide — Transactions",
+        "hy": "Bitcoin Developer Guide — Transactions"
+      },
+      "url": "https://developer.bitcoin.org/devguide/transactions.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 141 — Segregated Witness",
+        "en": "BIP 141 — Segregated Witness",
+        "uk": "BIP 141 — Segregated Witness",
+        "kk": "BIP 141 — Segregated Witness",
+        "uz": "BIP 141 — Segregated Witness",
+        "es": "BIP 141 — Segregated Witness",
+        "fr": "BIP 141 — Segregated Witness",
+        "hy": "BIP 141 — Segregated Witness"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core 31.0 — Release notes",
+        "en": "Bitcoin Core 31.0 — Release notes",
+        "uk": "Bitcoin Core 31.0 — Release notes",
+        "kk": "Bitcoin Core 31.0 — Release notes",
+        "uz": "Bitcoin Core 31.0 — Release notes",
+        "es": "Bitcoin Core 31.0 — Release notes",
+        "fr": "Bitcoin Core 31.0 — Release notes",
+        "hy": "Bitcoin Core 31.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/31.0/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch07:s02",
+  "topic_key": "bitcoin-atlas-v2-ch07",
+  "sort": 2,
+  "title": {
+    "ru": "Пять вопросов к инфраструктуре",
+    "en": "Five questions for infrastructure",
+    "uk": "П'ять питань до інфраструктури",
+    "kk": "Инфрақұрылымға арналған бес сұрақ",
+    "uz": "Infratuzilma uchun beshta savol",
+    "es": "Cinco preguntas para infraestructura",
+    "fr": "Cinq questions pour les infrastructures",
+    "hy": "Հինգ հարց ենթակառուցվածքների համար"
+  },
+  "body": {
+    "ru": "## Пять вопросов к инфраструктуре\n\nПеред использованием платёжной системы задайте пять вопросов.\n\n1. Кто может потратить BTC, которые обеспечивают мой баланс?\n2. Могу ли я выйти без согласия оператора и какие данные для этого нужны?\n3. Кто проверяет состояние системы и где доступны данные для независимой проверки?\n4. Какие сроки, сетевые комиссии и требования к доступности действуют при споре или аварийном выходе?\n5. Что произойдёт при сговоре участников, потере резервной копии или остановке сервиса?\n\nОтветы должны относиться к работающей версии продукта. Обещанный будущий мост не защищает сегодняшнее пополнение. Открытый исходный код помогает изучить систему, но сам по себе не доказывает, что опубликованный сервис запущен с этим кодом и настройками.\n\nЗапишите ответы до перевода средств. Непонятный ответ тоже полезен: он показывает, какую часть риска вы пока не можете оценить.\n",
+    "en": "## Five questions for infrastructure\n\nBefore using a payment system, ask five questions.\n\n1. Who can spend the BTC backing my balance?\n2. Can I exit without the operator's consent, and what data do I need?\n3. Who validates the system's state, and where is the data for independent verification?\n4. What deadlines, on-chain fees and availability requirements apply during a dispute or emergency exit?\n5. What happens if participants collude, a backup is lost or the service shuts down?\n\nAnswers must describe the product running today. A promised future bridge does not protect a deposit made now. Open source helps people examine a design; it does not prove that a hosted service runs the published code and configuration.\n\nWrite the answers down before transferring funds. An unclear answer identifies a risk you cannot yet evaluate.\n",
+    "uk": "## П'ять питань до інфраструктури\n\nПерш ніж використовувати платіжну систему, задайте п'ять питань.\n\n1. Хто може витратити BTC на забезпечення мого балансу?\n2. Чи можу я вийти без згоди оператора і які дані мені потрібні?\n3. Хто перевіряє стан системи і де дані для незалежної перевірки?\n4. Які терміни, комісії в ланцюжку та вимоги щодо доступності застосовуються під час диспуту чи аварійного виходу?\n5. Що станеться, якщо учасники вступлять у змову, втрачено резервну копію або вимкнеться служба?\n\nВідповіді повинні описувати продукт, який працює сьогодні. Обіцяний майбутній міст не захищає депозит, зроблений зараз. Відкритий вихідний код допомагає людям вивчити дизайн; це не доводить, що розміщена служба запускає опублікований код і конфігурацію.\n\nЗапишіть відповіді перед переказом коштів. Нечітка відповідь визначає ризик, який ви ще не можете оцінити.",
+    "kk": "## Инфрақұрылымға арналған бес сұрақ\n\nТөлем жүйесін пайдаланбас бұрын бес сұрақ қойыңыз.\n\n1. Менің балансымды қолдау үшін BTC ақшаны кім жұмсай алады?\n2. Оператордың келісімінсіз шығуға болады және маған қандай деректер қажет?\n3. Жүйе күйін кім тексереді және тәуелсіз тексеруге арналған деректер қайда?\n4. Дау немесе төтенше жағдайдан шығу кезінде қандай мерзімдер, желідегі төлемдер және қолжетімділік талаптары қолданылады?\n5. Қатысушылар сөз байласып, сақтық көшірме жоғалса немесе қызмет жабылса не болады?\n\nЖауаптар бүгін жұмыс істеп тұрған өнімді сипаттауы керек. Уәде етілген болашақ көпір қазір салынған депозитті қорғамайды. Ашық дереккөз адамдарға дизайнды тексеруге көмектеседі; ол орналастырылған қызмет жарияланған кодты және конфигурацияны іске қосатынын дәлелдемейді.\n\nҚаражатты аудармас бұрын жауаптарды жазып алыңыз. Түсініксіз жауап сіз әлі бағалай алмайтын тәуекелді анықтайды.",
+    "uz": "## Infratuzilma uchun beshta savol\n\nToʻlov tizimidan foydalanishdan oldin beshta savol bering.\n\n1. Kim mening balansimni qoʻllab-quvvatlash uchun BTC sarflashi mumkin?\n2. Operatorning roziligisiz chiqish mumkinmi va menga qanday maʻlumotlar kerak?\n3. Tizimning holatini kim tasdiqlaydi va mustaqil tekshirish uchun maʻlumotlar qayerda?\n4. Bahs yoki favqulodda vaziyatdan chiqish vaqtida qanday muddatlar, tarmoqdagi toʻlovlar va mavjudlik talablari qoʻllaniladi?\n5. Ishtirokchilar til biriktirsa, zaxira nusxasi yoʻqolsa yoki xizmat yopilsa nima boʻladi?\n\nJavoblar bugungi kunda ishlayotgan mahsulotni tasvirlashi kerak. Kelajakda vaʻda qilingan koʻprik hozir qilingan omonatni himoya qilmaydi. Ochiq manba odamlarga dizaynni tekshirishga yordam beradi; u joylashtirilgan xizmat nashr etilgan kod va konfiguratsiyani ishga tushirishini isbotlamaydi.\n\nPul oʻtkazishdan oldin javoblarni yozing. Noaniq javob siz hali baholay olmaydigan xavfni aniqlaydi.",
+    "es": "## Cinco preguntas para infraestructura\n\nAntes de utilizar un sistema de pago, haga cinco preguntas.\n\n1. ¿Quién puede gastar el BTC respaldando mi saldo?\n2. ¿Puedo salir sin el consentimiento del operador y qué datos necesito?\n3. ¿Quién valida el estado del sistema y dónde están los datos para una verificación independiente?\n4. ¿Qué plazos, tarifas en cadena y requisitos de disponibilidad se aplican durante una disputa o salida de emergencia?\n5. ¿Qué sucede si los participantes se confabulan, se pierde una copia de seguridad o se cierra el servicio?\n\nLas respuestas deben describir el producto que se ejecuta hoy. Un puente futuro prometido no protege un depósito realizado ahora. El código abierto ayuda a las personas a examinar un diseño; no prueba que un servicio alojado ejecute el código y la configuración publicados.\n\nEscriba las respuestas antes de transferir fondos. Una respuesta poco clara identifica un riesgo que aún no puede evaluar.",
+    "fr": "## Cinq questions pour les infrastructures\n\nAvant d'utiliser un système de paiement, posez cinq questions.\n\n1. Qui peut dépenser les BTC pour sauvegarder mon solde ?\n2. Puis-je sortir sans le consentement de l'opérateur et de quelles données ai-je besoin ?\n3. Qui valide l'état du système et où se trouvent les données pour une vérification indépendante ?\n4. Quels délais, frais en chaîne et exigences de disponibilité s'appliquent lors d'un litige ou d'une sortie de secours ?\n5. Que se passe-t-il si les participants s’entendent, si une sauvegarde est perdue ou si le service s’arrête ?\n\nLes réponses doivent décrire le produit en cours d’exécution aujourd’hui. Un futur pont promis ne protège pas un dépôt effectué maintenant. L'open source aide les gens à examiner une conception ; cela ne prouve pas qu'un service hébergé exécute le code et la configuration publiés.\n\nNotez les réponses avant de transférer des fonds. Une réponse peu claire identifie un risque que vous ne pouvez pas encore évaluer.",
+    "hy": "## Հինգ հարց ենթակառուցվածքների համար\n\nՎճարային համակարգից օգտվելուց առաջ հինգ հարց տվեք։\n\n1. Ո՞վ կարող է ծախսել BTC-ը՝ իմ հաշվեկշիռը պահելու համար։\n2. Կարո՞ղ եմ դուրս գալ առանց օպերատորի համաձայնության, և ի՞նչ տվյալներ են ինձ անհրաժեշտ։\n3. Ո՞վ է վավերացնում համակարգի վիճակը և որտե՞ղ են անկախ ստուգման տվյալները։\n4. Ի՞նչ ժամկետներ, շղթայական վճարներ և առկայության պահանջներ են կիրառվում վեճի կամ վթարային ելքի ժամանակ։\n5. Ի՞նչ տեղի կունենա, եթե մասնակիցները համաձայնության գան, պահեստային պատճենը կորչի կամ ծառայությունն անջատվի։\n\nՊատասխանները պետք է նկարագրեն այսօր գործող արտադրանքը: Խոստացված ապագա կամուրջը չի պաշտպանում այժմ ներդրված ավանդը: Բաց կոդն օգնում է մարդկանց ուսումնասիրել դիզայնը. դա չի ապացուցում, որ հյուրընկալված ծառայությունը գործարկում է հրապարակված կոդը և կազմաձևումը։\n\nՆախքան դրամական միջոցներ փոխանցելը գրեք պատասխանները: Անհասկանալի պատասխանը ցույց է տալիս ռիսկ, որը դեռ չեք կարող գնահատել։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

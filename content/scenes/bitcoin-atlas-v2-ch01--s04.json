@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch01&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch01:s04",
+  "topic_key": "bitcoin-atlas-v2-ch01",
+  "sort": 4,
+  "title": {
+    "ru": "Cluster mempool: как узел выбирает транзакции",
+    "en": "Cluster mempool: how a node selects transactions",
+    "uk": "Мемпул кластера: як вузол вибирає транзакції",
+    "kk": "Кластер мемпулы: түйін транзакцияларды қалай таңдайды",
+    "uz": "Klaster mempool: tugun tranzaktsiyalarni qanday tanlaydi",
+    "es": "Mempool del clúster: cómo un nodo selecciona transacciones",
+    "fr": "Cluster mempool : comment un nœud sélectionne les transactions",
+    "hy": "Cluster mempool. ինչպես է հանգույցն ընտրում գործարքները"
+  },
+  "body": {
+    "ru": "## Cluster mempool: как узел выбирает транзакции\n\nВ Bitcoin Core 31.0 появился cluster mempool: связанные неподтверждённые транзакции рассматриваются вместе. Например, выгодность дочерней транзакции зависит от включения её родителя. Новый подход согласует выбор транзакций для шаблона блока, удаление из переполненного мемпула и проверку замен с повышенной комиссией.\n\nВ release notes указаны ограничения по умолчанию: до 64 транзакций и 101 kB виртуального размера в одном кластере. Это параметры политики конкретной версии, а не новые ограничения допустимости Bitcoin-блока. Другие реализации и настройки узла могут отличаться.\n\nТот же выпуск добавил private broadcast для отправки через Tor или I2P. Эта функция уменьшает раскрытие сетевого источника транзакции; она не скрывает её публичные входы, выходы и суммы и не означает полной анонимности.\n\nДля пользователя вывод состоит в различении уровней: кошелёк создаёт транзакцию, узел решает, как её хранить и передавать, а принятый блок проверяется по правилам консенсуса. Обновление мемпула не меняет эти роли.\n",
+    "en": "## Cluster mempool: how a node selects transactions\n\nBitcoin Core 31.0 introduced cluster mempool: related unconfirmed transactions are considered together. For example, a child's profitability depends on including its parent. The approach aligns block-template selection, eviction from a full mempool and fee-bumping replacement checks.\n\nThe release notes specify default cluster limits of 64 transactions and 101 kB of virtual size. These are version-specific policy parameters, not new Bitcoin block-validity limits. Other implementations and node configurations can differ.\n\nThe release also added private broadcast through Tor or I2P. It reduces disclosure of a transaction's network origin; it does not hide public inputs, outputs or amounts, or provide complete anonymity.\n\nDistinguish the layers: a wallet creates a transaction, a node decides how to store and relay it, and a received block is checked against consensus rules. A mempool update does not change those roles.\n",
+    "uk": "## Мемпул кластера: як вузол вибирає транзакції\n\nBitcoin Core 31.0 представив пул кластерів: пов’язані непідтверджені транзакції розглядаються разом. Наприклад, прибутковість дитини залежить від того, чи є її батько. Цей підхід узгоджує вибір шаблонів блоків, виселення з повного мемпулу та платні перевірки заміни.\n\nПримітки до випуску вказують обмеження кластера за замовчуванням для транзакцій 64 і 101 кБ віртуального розміру. Це параметри політики, що стосуються версії, а не нові обмеження терміну дії блоку Bitcoin. Інші реалізації та конфігурації вузлів можуть відрізнятися.\n\nВипуск також додав приватну трансляцію через Tor або I2P. Це зменшує розкриття мережевого походження транзакції; він не приховує публічні вхідні дані, результати чи суми та не забезпечує повну анонімність.\n\nРозрізняйте рівні: гаманець створює транзакцію, вузол вирішує, як її зберігати та ретранслювати, а отриманий блок перевіряється на відповідність правилам консенсусу. Оновлення mempool не змінює ці ролі.",
+    "kk": "## Кластер мемпулы: түйін транзакцияларды қалай таңдайды\n\nBitcoin Core 31.0 кластерлік мемпулды енгізді: байланысты расталмаған транзакциялар бірге қарастырылады. Мысалы, баланың табыстылығы оның ата-анасын қосуға байланысты. Бұл тәсіл блок үлгісін таңдауды, толық мемпулдан шығаруды және ақылы ауыстыруды тексеруді теңестіреді.\n\nШығарылым ескертпелерінде 64 транзакцияларының әдепкі кластер шектеулері және виртуалды өлшемдегі 101 кБ көрсетіледі. Бұл жаңа Bitcoin блок жарамдылық шектеулері емес, нұсқаға қатысты саясат параметрлері. Басқа іске асырулар мен түйін конфигурациялары әртүрлі болуы мүмкін.\n\nШығарылым сонымен қатар Tor немесе I2P арқылы жеке таратылымды қосты. Ол транзакцияның желінің шығуын ашуды азайтады; ол жалпыға ортақ кірістерді, шығыстарды немесе сомаларды жасырмайды немесе толық анонимдікті қамтамасыз етпейді.\n\nҚабаттарды ажыратыңыз: әмиян транзакцияны жасайды, түйін оны сақтау және беру жолын шешеді және қабылданған блок консенсус ережелерімен тексеріледі. Mempool жаңартуы бұл рөлдерді өзгертпейді.",
+    "uz": "## Klaster mempool: tugun tranzaktsiyalarni qanday tanlaydi\n\nBitcoin Core 31.0 klaster mempulini joriy qildi: tegishli tasdiqlanmagan tranzaktsiyalar birgalikda koʻrib chiqiladi. Masalan, bolaning daromadliligi uning ota-onasini qoʻshishga bogʻliq. Yondashuv blok shablonlarini tanlashni, toʻliq mempuldan chiqarib tashlashni va pulli almashtirishni tekshirishni moslashtiradi.\n\nChiqarish eslatmalarida 64 tranzaksiyalarining standart klaster chegaralari va virtual oʻlchamdagi 101 kB koʻrsatilgan. Bu Bitcoin blokining amal qilish muddati yangi chegaralari emas, balki versiyaga xos siyosat parametrlari. Boshqa ilovalar va tugun konfiguratsiyalari farq qilishi mumkin.\n\nReliz shuningdek, Tor yoki I2P orqali shaxsiy eshittirishni qoʻshdi. Bu tranzaktsiyaning tarmoq kelib chiqishini oshkor qilishni kamaytiradi; u umumiy maʻlumotlar, natijalar yoki miqdorlarni yashirmaydi yoki toʻliq anonimlikni taʻminlamaydi.\n\nQatlamlarni ajrating: hamyon tranzaktsiyani yaratadi, tugun uni qanday saqlash va uzatishni hal qiladi va qabul qilingan blok konsensus qoidalariga muvofiq tekshiriladi. Mempul yangilanishi bu rollarni oʻzgartirmaydi.",
+    "es": "## Mempool del clúster: cómo un nodo selecciona transacciones\n\nBitcoin Core 31.0 introdujo el grupo de memoria del clúster: las transacciones relacionadas no confirmadas se consideran juntas. Por ejemplo, la rentabilidad de un niño depende de incluir a sus padres. El enfoque alinea la selección de plantillas de bloque, el desalojo de un mempool completo y los controles de reemplazo con tarifas adicionales.\n\nLas notas de la versión especifican los límites de clúster predeterminados de las transacciones 64 y los kB de tamaño virtual de 101. Estos son parámetros de política específicos de la versión, no nuevos límites de validez de bloque Bitcoin. Otras implementaciones y configuraciones de nodos pueden diferir.\n\nEl lanzamiento también agregó transmisión privada a través de Tor o I2P. Reduce la divulgación del origen de la red de una transacción; no oculta las entradas, salidas o cantidades del público, ni proporciona un anonimato total.\n\nDistinga las capas: una billetera crea una transacción, un nodo decide cómo almacenarla y transmitirla, y un bloque recibido se compara con reglas de consenso. Una actualización de mempool no cambia esos roles.",
+    "fr": "## Cluster mempool : comment un nœud sélectionne les transactions\n\nBitcoin Core 31.0 a introduit le pool de mémoire du cluster : les transactions non confirmées associées sont considérées ensemble. Par exemple, la rentabilité d'un enfant dépend de l'inclusion de son parent. L'approche aligne la sélection de modèles de bloc, l'expulsion d'un pool de mémoire complet et les contrôles de remplacement avec majoration des frais.\n\nLes notes de version spécifient les limites de cluster par défaut de 64 transactions et 101 Ko de taille virtuelle. Il s'agit de paramètres de stratégie spécifiques à la version, et non de nouvelles limites de validité de bloc Bitcoin. D'autres implémentations et configurations de nœuds peuvent différer.\n\nLa version a également ajouté une diffusion privée via Tor ou I2P. Cela réduit la divulgation de l’origine du réseau d’une transaction ; il ne cache pas les entrées, les sorties ou les montants publics, et n’assure pas non plus un anonymat complet.\n\nDistinguez les couches : un portefeuille crée une transaction, un nœud décide comment la stocker et la relayer, et un bloc reçu est vérifié par rapport aux règles de consensus. Une mise à jour du pool de mémoire ne modifie pas ces rôles.",
+    "hy": "## Cluster mempool. ինչպես է հանգույցն ընտրում գործարքները\n\nBitcoin Core 31.0-ը ներկայացրեց կլաստերային խումբ. հարակից չհաստատված գործարքները դիտարկվում են միասին: Օրինակ, երեխայի շահութաբերությունը կախված է նրանից, որ ընդգրկվի նրա ծնողը: Մոտեցումը հավասարեցնում է բլոկի ձևանմուշների ընտրությունը, վտարումը ամբողջական պահեստից և վճարովի փոխարինման ստուգումները։\n\nԹողարկման նշումները սահմանում են 64 գործարքների լռելյայն կլաստերի սահմանաչափերը և վիրտուալ չափի 101 կԲ: Սրանք քաղաքականության հատուկ պարամետրեր են, այլ ոչ թե նոր Bitcoin բլոկի վավերականության սահմանաչափեր: Այլ իրականացումները և հանգույցների կազմաձևերը կարող են տարբեր լինել։\n\nԹողարկումը նաև ավելացրել է մասնավոր հեռարձակում Tor կամ I2P-ի միջոցով: Այն նվազեցնում է գործարքի ցանցի ծագման բացահայտումը. այն չի թաքցնում հանրային մուտքերը, ելքերը կամ գումարները և չի ապահովում ամբողջական անանունություն։\n\nՏարբերեք շերտերը. դրամապանակը ստեղծում է գործարք, հանգույցը որոշում է, թե ինչպես պահել և փոխանցել այն, և ստացված բլոկը ստուգվում է համաձայնության կանոնների համաձայն: Mempool-ի թարմացումը չի փոխում այդ դերերը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Transactions",
+        "en": "Bitcoin Developer Guide — Transactions",
+        "uk": "Bitcoin Developer Guide — Transactions",
+        "kk": "Bitcoin Developer Guide — Transactions",
+        "uz": "Bitcoin Developer Guide — Transactions",
+        "es": "Bitcoin Developer Guide — Transactions",
+        "fr": "Bitcoin Developer Guide — Transactions",
+        "hy": "Bitcoin Developer Guide — Transactions"
+      },
+      "url": "https://developer.bitcoin.org/devguide/transactions.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 141 — Segregated Witness",
+        "en": "BIP 141 — Segregated Witness",
+        "uk": "BIP 141 — Segregated Witness",
+        "kk": "BIP 141 — Segregated Witness",
+        "uz": "BIP 141 — Segregated Witness",
+        "es": "BIP 141 — Segregated Witness",
+        "fr": "BIP 141 — Segregated Witness",
+        "hy": "BIP 141 — Segregated Witness"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core 31.0 — Release notes",
+        "en": "Bitcoin Core 31.0 — Release notes",
+        "uk": "Bitcoin Core 31.0 — Release notes",
+        "kk": "Bitcoin Core 31.0 — Release notes",
+        "uz": "Bitcoin Core 31.0 — Release notes",
+        "es": "Bitcoin Core 31.0 — Release notes",
+        "fr": "Bitcoin Core 31.0 — Release notes",
+        "hy": "Bitcoin Core 31.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/31.0/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

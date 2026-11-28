@@ -1,0 +1,89 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch05:s03",
+  "topic_key": "bitcoin-atlas-v2-ch05",
+  "sort": 3,
+  "title": {
+    "ru": "BIP-110: предложение и согласование",
+    "en": "BIP-110: a proposal and agreement",
+    "uk": "BIP-110: пропозиція та угода",
+    "kk": "BIP-110: ұсыныс және келісім",
+    "uz": "BIP-110: taklif va kelishuv",
+    "es": "BIP-110: una propuesta y acuerdo",
+    "fr": "BIP-110 : une proposition et un accord",
+    "hy": "BIP-110՝ առաջարկ և համաձայնագիր"
+  },
+  "body": {
+    "ru": "## BIP-110: предложение и согласование\n\nBIP-110 предложил временные дополнительные ограничения на данные в транзакциях на уровне консенсуса. Это отличается от локальной политики мемпула: узлы, принявшие такие правила, проверяют и сами блоки иначе.\n\nВ официальном файле BIP по состоянию на проверку 28 ноября 2026 года указан статус Closed. Журнал изменений от 9 августа 2026 года связывает его с разделением цепи и остановившимся майнингом соответствующей ветви.\n\nЭтого достаточно, чтобы показать риск несовместимых правил. Но из статуса документа нельзя вычислить точную долю поддержки, количество сторонников или единственную экономическую причину результата.\n\nНомер BIP не является голосом сети и не превращает предложение в действующий стандарт. Для анализа нужны его спецификация, механизм внедрения и фактическое поведение участвующих узлов.\n\nИсторический пример полезен именно этим различением: опубликовать правило, включить его в программу и добиться его принятия участниками — разные действия.\n",
+    "en": "## BIP-110: a proposal and agreement\n\nBIP-110 proposed temporary additional consensus restrictions on transaction data. This differs from local mempool policy: nodes adopting the restrictions also validate blocks differently.\n\nAs checked on November 28, 2026, the official BIP file has status Closed. Its August 9, 2026 changelog associates closure with a chain split and stalled mining on that branch.\n\nThis illustrates incompatible-rule risk. Document status cannot establish exact support percentages, participant counts or a single economic cause for the outcome.\n\nA BIP number is not a network vote or automatic adoption. Analysis needs the specification, deployment mechanism and observed node behaviour.\n\nPublishing a rule, implementing it and securing participant adoption are different actions.\n",
+    "uk": "## BIP-110: пропозиція та угода\n\nBIP-110 запропонував тимчасові додаткові консенсусні обмеження щодо даних транзакцій. Це відрізняється від політики локального mempool: вузли, які застосовують обмеження, також перевіряють блоки по-різному.\n\nЗгідно з перевіркою 28 листопада 2026, офіційний файл BIP має статус Closed. Журнал змін у серпні 9, 2026 пов’язує закриття з розривом ланцюжка та зупинкою майнінгу на цій гілці.\n\nЦе ілюструє ризик несумісних правил. Статус документа не може встановити точні відсотки підтримки, кількість учасників або одну економічну причину результату.\n\nЧисло BIP не є голосуванням у мережі чи автоматичним прийняттям. Аналіз потребує специфікації, механізму розгортання та спостережуваної поведінки вузла.\n\nПублікація правила, його впровадження та забезпечення прийняття учасниками — це різні дії.",
+    "kk": "## BIP-110: ұсыныс және келісім\n\nBIP-110 транзакция деректеріне уақытша қосымша консенсус шектеулерін ұсынды. Бұл жергілікті мемпул саясатынан ерекшеленеді: шектеулерді қабылдайтын түйіндер блоктарды басқаша тексереді.\n\n28, 2026 қарашасында тексерілгендей, ресми BIP файлының Closed күйі бар. Оның тамыз айындағы 9, 2026 өзгерістер журналы жабылуды тізбектің бөлінуімен және осы филиалдағы тау-кен өндірудің тоқтап қалуымен байланыстырады.\n\nБұл сәйкес келмейтін ереже тәуекелін көрсетеді. Құжат күйі нақты қолдау пайыздарын, қатысушылар санын немесе нәтиженің бір экономикалық себебін белгілей алмайды.\n\nBIP нөмірі желілік дауыс беру немесе автоматты түрде қабылдау емес. Талдау спецификацияны, орналастыру механизмін және бақыланатын түйін әрекетін қажет етеді.\n\nЕрежені жариялау, оны жүзеге асыру және қатысушының бала асырап алуын қамтамасыз ету - әртүрлі әрекеттер.",
+    "uz": "## BIP-110: taklif va kelishuv\n\nBIP-110 tranzaksiya maʻlumotlariga vaqtinchalik qoʻshimcha konsensus cheklovlarini taklif qildi. Bu mahalliy mempul siyosatidan farq qiladi: cheklovlarni qabul qiladigan tugunlar bloklarni boshqacha tasdiqlaydi.\n\n28, 2026 noyabrda tekshirilgandek, rasmiy BIP fayl Closed holatiga ega. Uning 9, 2026 avgust oyidagi oʻzgarishlar jurnali yopilishni oʻsha filialda qazib olish zanjirining boʻlinishi va toʻxtab qolishi bilan bogʻlaydi.\n\nBu mos kelmaydigan qoidalar xavfini koʻrsatadi. Hujjat holati aniq qoʻllab-quvvatlash foizlarini, ishtirokchilar sonini yoki natija uchun yagona iqtisodiy sababni aniqlay olmaydi.\n\nBIP raqami tarmoqdagi ovoz berish yoki avtomatik qabul qilish emas. Tahlil uchun spetsifikatsiya, joylashtirish mexanizmi va kuzatilgan tugun harakati kerak.\n\nQoidani eʻlon qilish, uni amalga oshirish va ishtirokchining qabul qilinishini taʻminlash turli xil harakatlardir.",
+    "es": "## BIP-110: una propuesta y acuerdo\n\nBIP-110 propuso restricciones de consenso adicionales temporales sobre los datos de transacciones. Esto difiere de la política de mempool local: los nodos que adoptan las restricciones también validan los bloques de manera diferente.\n\nComo se comprobó en noviembre 28, 2026, el archivo oficial BIP tiene el estado Closed. Su registro de cambios 9, 2026 de agosto asocia el cierre con una cadena dividida y una minería estancada en esa rama.\n\nEsto ilustra el riesgo de reglas incompatibles. El estado del documento no puede establecer porcentajes de apoyo exactos, recuentos de participantes o una única causa económica para el resultado.\n\nUn número BIP no es un voto de red ni una adopción automática. El análisis necesita la especificación, el mecanismo de implementación y el comportamiento observado del nodo.\n\nPublicar una regla, implementarla y asegurar la adopción de los participantes son acciones diferentes.",
+    "fr": "## BIP-110 : une proposition et un accord\n\nBIP-110 a proposé des restrictions consensuelles supplémentaires temporaires sur les données de transaction. Cela diffère de la politique locale du pool de mémoire : les nœuds adoptant les restrictions valident également les blocs différemment.\n\nComme vérifié le 28 novembre 2026, le fichier officiel BIP a le statut Closed. Son journal des modifications du 9 d'août 2026 associe la fermeture à une scission de chaîne et à un blocage de l'exploitation minière sur cette branche.\n\nCela illustre le risque de règles incompatibles. Le statut du document ne peut pas établir des pourcentages de soutien exacts, le nombre de participants ou une seule cause économique pour le résultat.\n\nUn numéro BIP n’est pas un vote de réseau ou une adoption automatique. L'analyse nécessite la spécification, le mécanisme de déploiement et le comportement observé des nœuds.\n\nPublier une règle, la mettre en œuvre et garantir son adoption par les participants sont des actions différentes.",
+    "hy": "## BIP-110՝ առաջարկ և համաձայնագիր\n\nBIP-110 առաջարկել է գործարքների տվյալների վերաբերյալ ժամանակավոր հավելյալ կոնսենսուսային սահմանափակումներ: Սա տարբերվում է տեղական mempool-ի քաղաքականությունից. սահմանափակումները ընդունող հանգույցները նույնպես տարբեր կերպ են վավերացնում բլոկները։\n\nԻնչպես ստուգվել է նոյեմբերի 28, 2026, պաշտոնական BIP ֆայլն ունի Closed կարգավիճակ: Օգոստոսյան 9, 2026 փոփոխության լոգը կապված է այդ ճյուղի շղթայի պառակտման և դադարեցված հանքարդյունաբերության հետ։\n\nՍա ցույց է տալիս անհամատեղելի կանոնների ռիսկը: Փաստաթղթի կարգավիճակը չի կարող սահմանել աջակցության ճշգրիտ տոկոսներ, մասնակիցների թիվը կամ արդյունքի համար մեկ տնտեսական պատճառ։\n\nBIP համարը ցանցային քվեարկություն կամ ավտոմատ ընդունում չէ: Վերլուծության համար անհրաժեշտ է հստակեցում, տեղակայման մեխանիզմ և դիտարկվող հանգույցի վարքագիծ։\n\nԿանոնների հրապարակումը, դրա կիրառումը և մասնակցի ընդունումն ապահովելը տարբեր գործողություններ են։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Core 30.0 — Release notes",
+        "en": "Bitcoin Core 30.0 — Release notes",
+        "uk": "Bitcoin Core 30.0 — Release notes",
+        "kk": "Bitcoin Core 30.0 — Release notes",
+        "uz": "Bitcoin Core 30.0 — Release notes",
+        "es": "Bitcoin Core 30.0 — Release notes",
+        "fr": "Bitcoin Core 30.0 — Release notes",
+        "hy": "Bitcoin Core 30.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/30.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 110 — Reduced Data Temporary Softfork",
+        "en": "BIP 110 — Reduced Data Temporary Softfork",
+        "uk": "BIP 110 — Reduced Data Temporary Softfork",
+        "kk": "BIP 110 — Reduced Data Temporary Softfork",
+        "uz": "BIP 110 — Reduced Data Temporary Softfork",
+        "es": "BIP 110 — Reduced Data Temporary Softfork",
+        "fr": "BIP 110 — Reduced Data Temporary Softfork",
+        "hy": "BIP 110 — Reduced Data Temporary Softfork"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,103 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=1",
+  "ck": "bitcoin-atlas-v2-ch10:s01",
+  "topic_key": "bitcoin-atlas-v2-ch10",
+  "sort": 1,
+  "title": {
+    "ru": "Ark: общий выход и сроки",
+    "en": "Ark: a shared output and deadlines",
+    "uk": "Ark: спільний результат і терміни",
+    "kk": "Ark: ортақ шығыс және орындалу мерзімдері",
+    "uz": "Ark: umumiy chiqish va muddatlar",
+    "es": "Ark: una salida compartida y plazos",
+    "fr": "Ark : un résultat et des délais partagés",
+    "hy": "Ark՝ ընդհանուր արդյունք և վերջնաժամկետներ"
+  },
+  "body": {
+    "ru": "## Ark: общий выход и сроки\n\nArk исследует способ разделять стоимость использования основной сети между несколькими владельцами. Вместо отдельного UTXO для каждой операции используются общий выход и подготовленные пути расходования. Виртуальный UTXO описывает право пользователя внутри такой конструкции.\n\nЭто право требует обслуживания. Нужно хранить данные выхода, учитывать срок действия состояния и понимать, когда требуется обновление. Пропущенный срок или потерянный набор транзакций нельзя исправить одним обещанием «самостоятельного хранения».\n\nКонкретный кошелёк может использовать кооперативные операции, дополнительные проверки и собственные ограничения. Перед пополнением выясните, как выглядит односторонний выход именно в этой реализации и сколько он может стоить. Удобный платёжный интерфейс должен объяснять эти условия, а не прятать их.\n",
+    "en": "## Ark: a shared output and deadlines\n\nArk explores sharing base-chain costs among several owners. Instead of a separate UTXO for every operation, it uses a shared output and prepared spending paths. A virtual UTXO describes a user's rights within that construction.\n\nThose rights require maintenance. Keep exit data, understand the state's expiry and know when renewal is required. Missing a deadline or losing transaction data cannot be repaired by the label “self-custody.”\n\nA wallet may use cooperative operations, extra checks and implementation-specific limits. Before funding it, establish how unilateral exit works in that version and what it may cost. A convenient interface should explain these conditions.\n",
+    "uk": "## Ark: спільний результат і терміни\n\nArk досліджує розподіл витрат базового ланцюга між кількома власниками. Замість окремого UTXO для кожної операції він використовує спільний вихід і підготовлені шляхи витрат. Віртуальний UTXO описує права користувача в цій конструкції.\n\nЦі права потребують підтримки. Зберігайте дані виходу, розумійте термін дії стану та знайте, коли потрібне оновлення. Пропущення кінцевого терміну або втрату даних транзакції не можна виправити міткою «самоохорона».\n\nГаманець може використовувати кооперативні операції, додаткові перевірки та обмеження, пов’язані з реалізацією. Перш ніж фінансувати його, визначте, як працює односторонній вихід у цій версії та скільки це може коштувати. Зручний інтерфейс повинен пояснювати ці умови.",
+    "kk": "## Ark: ортақ шығыс және орындалу мерзімдері\n\nArk бірнеше иелер арасында негізгі тізбек шығындарын бөлісуді зерттейді. Әрбір операция үшін бөлек UTXO орнына ол ортақ шығыс пен дайындалған шығыс жолдарын пайдаланады. Виртуалды UTXO сол құрылыстағы пайдаланушы құқықтарын сипаттайды.\n\nБұл құқықтар қолдауды талап етеді. Шығу деректерін сақтаңыз, мемлекеттің мерзімінің аяқталуын түсініңіз және қашан жаңарту қажет екенін біліңіз. Мерзімді өткізіп алу немесе транзакция деректерін жоғалтуды «кілттерді өзінде сақтау» белгісімен жөндеу мүмкін емес.\n\nӘмиян бірлескен операцияларды, қосымша тексерулерді және іске асыруға қатысты шектеулерді пайдалана алады. Оны қаржыландыру алдында біржақты шығудың сол нұсқада қалай жұмыс істейтінін және оның құны қанша болатынын анықтаңыз. Ыңғайлы интерфейс бұл шарттарды түсіндіруі керек.",
+    "uz": "## Ark: umumiy chiqish va muddatlar\n\nArk bir nechta egalar oʻrtasida asosiy zanjir xarajatlarini taqsimlashni oʻrganadi. Har bir operatsiya uchun alohida UTXO oʻrniga u umumiy chiqish va tayyorlangan sarf-xarajat yoʻllaridan foydalanadi. Virtual UTXO foydalanuvchining ushbu konstruktsiyadagi huquqlarini tavsiflaydi.\n\nBu huquqlar texnik xizmat koʻrsatishni talab qiladi. Chiqish maʻlumotlarini saqlang, shtatning amal qilish muddatini tushuning va qachon yangilash kerakligini biling. Belgilangan muddatni oʻtkazib yuborish yoki tranzaksiya maʻlumotlarini yoʻqotishni \"oʻz-oʻzini saqlash\" yorligʻi bilan tuzatib boʻlmaydi.\n\nHamyon hamkorlik operatsiyalari, qoʻshimcha tekshiruvlar va amalga oshirish uchun maxsus cheklovlardan foydalanishi mumkin. Uni moliyalashtirishdan oldin, bir tomonlama chiqish ushbu versiyada qanday ishlashini va uning narxini aniqlang. Qulay interfeys ushbu shartlarni tushuntirishi kerak.",
+    "es": "## Ark: una salida compartida y plazos\n\nArk explora compartir los costos de la cadena base entre varios propietarios. En lugar de un UTXO separado para cada operación, utiliza una salida compartida y rutas de gasto preparadas. Un UTXO virtual describe los derechos de un usuario dentro de esa construcción.\n\nEsos derechos requieren mantenimiento. Mantenga los datos de salida, comprenda el vencimiento del estado y sepa cuándo es necesaria la renovación. El incumplimiento de una fecha límite o la pérdida de datos de transacciones no se pueden reparar con la etiqueta \"autocustodia\".\n\nUna billetera puede utilizar operaciones cooperativas, controles adicionales y límites específicos de implementación. Antes de financiarla, establecer cómo funciona la salida unilateral en esa versión y cuánto puede costar. Una interfaz conveniente debería explicar estas condiciones.",
+    "fr": "## Ark : un résultat et des délais partagés\n\nArk explore le partage des coûts de la chaîne de base entre plusieurs propriétaires. Au lieu d'un UTXO distinct pour chaque opération, il utilise un résultat partagé et des chemins de dépenses préparés. Un UTXO virtuel décrit les droits d'un utilisateur au sein de cette construction.\n\nCes droits nécessitent un maintien. Conservez les données de sortie, comprenez l'expiration de l'État et sachez quand le renouvellement est nécessaire. Le non-respect d’un délai ou la perte de données de transaction ne peut pas être réparé par le label « autoconservation ».\n\nUn portefeuille peut utiliser des opérations coopératives, des contrôles supplémentaires et des limites spécifiques à la mise en œuvre. Avant de le financer, déterminez comment fonctionne la sortie unilatérale dans cette version et combien cela peut coûter. Une interface pratique devrait expliquer ces conditions.",
+    "hy": "## Ark՝ ընդհանուր արդյունք և վերջնաժամկետներ\n\nArk-ն ուսումնասիրում է մի քանի սեփականատերերի միջև բազային շղթայի ծախսերի բաշխումը: Յուրաքանչյուր գործողության համար առանձին UTXO-ի փոխարեն, այն օգտագործում է ընդհանուր արդյունք և պատրաստած ծախսերի ուղիներ: Վիրտուալ UTXO-ը նկարագրում է օգտագործողի իրավունքները այդ կառուցվածքում։\n\nԱյդ իրավունքները պահանջում են պահպանում: Պահպանեք ելքի տվյալները, հասկացեք նահանգի ժամկետի ավարտը և իմացեք, թե երբ է պահանջվում նորացում: Վերջնաժամկետ բաց թողնելը կամ գործարքի տվյալները կորցնելը չի կարող վերականգնվել «ինքնապահպանություն» պիտակով։\n\nԴրամապանակը կարող է օգտագործել կոոպերատիվ գործողություններ, լրացուցիչ ստուգումներ և իրականացման համար հատուկ սահմանափակումներ: Նախքան այն ֆինանսավորելը, պարզեք, թե ինչպես է գործում միակողմանի ելքը այդ տարբերակում և ինչ արժե այն: Հարմար ինտերֆեյսը պետք է բացատրի այս պայմանները։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Statechains",
+        "en": "Bitcoin Optech — Statechains",
+        "uk": "Bitcoin Optech — Statechains",
+        "kk": "Bitcoin Optech — Statechains",
+        "uz": "Bitcoin Optech — Statechains",
+        "es": "Bitcoin Optech — Statechains",
+        "fr": "Bitcoin Optech — Statechains",
+        "hy": "Bitcoin Optech — Statechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/statechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Cashu — NUT specifications",
+        "en": "Cashu — NUT specifications",
+        "uk": "Cashu — NUT specifications",
+        "kk": "Cashu — NUT specifications",
+        "uz": "Cashu — NUT specifications",
+        "es": "Cashu — NUT specifications",
+        "fr": "Cashu — NUT specifications",
+        "hy": "Cashu — NUT specifications"
+      },
+      "url": "https://cashubtc.github.io/nuts/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Fedimint — Official documentation",
+        "en": "Fedimint — Official documentation",
+        "uk": "Fedimint — Official documentation",
+        "kk": "Fedimint — Official documentation",
+        "uz": "Fedimint — Official documentation",
+        "es": "Fedimint — Official documentation",
+        "fr": "Fedimint — Official documentation",
+        "hy": "Fedimint — Official documentation"
+      },
+      "url": "https://fedimint.org/users/intro",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BOLT 11 — Payment encoding",
+        "en": "BOLT 11 — Payment encoding",
+        "uk": "BOLT 11 — Payment encoding",
+        "kk": "BOLT 11 — Payment encoding",
+        "uz": "BOLT 11 — Payment encoding",
+        "es": "BOLT 11 — Payment encoding",
+        "fr": "BOLT 11 — Payment encoding",
+        "hy": "BOLT 11 — Payment encoding"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/11-payment-encoding.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

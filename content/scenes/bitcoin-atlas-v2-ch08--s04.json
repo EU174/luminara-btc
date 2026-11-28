@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch08:s04",
+  "topic_key": "bitcoin-atlas-v2-ch08",
+  "sort": 4,
+  "title": {
+    "ru": "Кто подписывает возврат",
+    "en": "Who signs the return",
+    "uk": "Хто підписує декларацію",
+    "kk": "Қайтаруға кім қол қояды",
+    "uz": "Deklaratsiyani kim imzolaydi",
+    "es": "¿Quién firma la declaración?",
+    "fr": "Qui signe le retour",
+    "hy": "Ով է ստորագրում վերադարձը"
+  },
+  "body": {
+    "ru": "## Кто подписывает возврат\n\nКоличество подписантов — только начало оценки федерации. Важны независимость их инфраструктуры, распределение ключей, правила обновления и возможность нескольких участников совершить одну и ту же ошибку.\n\nЕсли все подписанты проверяют состояние одной реализацией, ошибка в ней может стать общим отказом. Аппаратная защита ключа не исправляет ошибочное решение о том, какую операцию следует подписать.\n\nОтдельно рассматривайте производство блоков и контроль резерва BTC. Дополнительная вычислительная работа в другой цепочке не создаёт автоматически право пользователя самостоятельно забрать BTC из её резерва.\n\nСпросите не только «сколько ключей нужно», но и «кто может изменить это правило и как я узнаю об изменении». Без этих ответов число участников даёт неполную картину.\n",
+    "en": "## Who signs the return\n\nSigner count is only the start of evaluating a federation. Infrastructure independence, key distribution, upgrade rules and correlated mistakes matter.\n\nIf every signer checks state using the same implementation, a bug can become a shared failure. Hardware key protection does not correct a mistaken decision about which transaction should be signed.\n\nExamine block production and control of the BTC reserve separately. Extra proof of work on another chain does not automatically give a user the right to withdraw BTC from its reserve independently.\n\nAsk not only how many keys are required, but who can change that rule and how users learn of changes. Signer count alone is incomplete.\n",
+    "uk": "## Хто підписує декларацію\n\nПідрахунок підписантів – це лише початок оцінки федерації. Незалежність інфраструктури, розподіл ключів, правила оновлення та відповідні помилки мають значення.\n\nЯкщо кожен підписувач перевіряє стан за допомогою однієї реалізації, помилка може стати загальною помилкою. Захист апаратного ключа не виправляє помилкове рішення про те, яку транзакцію слід підписати.\n\nРозгляньте окремо виробництво блоку та контроль резерву BTC. Додатковий доказ роботи в іншому ланцюжку не дає користувачеві автоматично права самостійно вилучити BTC зі свого резерву.\n\nЗапитайте не лише про те, скільки ключів потрібно, а й про те, хто може змінити це правило та як користувачі дізнаються про зміни. Лише підрахунок підписантів є неповним.",
+    "kk": "## Қайтаруға кім қол қояды\n\nҚол қоюшылар саны федерацияны бағалаудың басы ғана. Инфрақұрылымның тәуелсіздігі, негізгі тарату, жаңарту ережелері және өзара байланысты қателер маңызды.\n\nӘрбір қол қоюшы күйді бірдей іске асыру арқылы тексерсе, қате ортақ сәтсіздікке айналуы мүмкін. Аппараттық кілтті қорғау қандай транзакцияға қол қою керектігі туралы қате шешімді түзетпейді.\n\nBTC резервінің блок өндірісін және бақылауын бөлек қарастырыңыз. Басқа тізбектегі жұмыстың қосымша дәлелі пайдаланушыға автоматты түрде BTC резервінен өз бетінше шығу құқығын бермейді.\n\nҚанша кілт қажет екенін ғана емес, сол ережені кім өзгерте алатынын және пайдаланушылардың өзгерістерді қалай білетінін сұраңыз. Тек қол қоюшылардың саны толық емес.",
+    "uz": "## Deklaratsiyani kim imzolaydi\n\nImzolovchilar soni federatsiyani baholashning boshlanishi. Infratuzilmaning mustaqilligi, kalitlarni taqsimlash, yangilash qoidalari va bogʻliq xatolar muhim ahamiyatga ega.\n\nAgar har bir imzolovchi bir xil dastur yordamida holatni tekshirsa, xato umumiy xatoga aylanishi mumkin. Uskuna kaliti himoyasi qaysi tranzaksiyani imzolash kerakligi haqidagi xato qarorni tuzatmaydi.\n\nBTC zahirasini blok ishlab chiqarish va nazorat qilishni alohida koʻrib chiqing. Boshqa zanjirdagi ishning qoʻshimcha isboti foydalanuvchiga avtomatik ravishda BTC ni oʻz zahirasidan mustaqil ravishda olib qoʻyish huquqini bermaydi.\n\nFaqat qancha kalit talab qilinishini emas, balki bu qoidani kim oʻzgartirishi mumkinligini va foydalanuvchilarning oʻzgarishlarni qanday bilishini soʻrang. Imzolovchilar soni toʻliq emas.",
+    "es": "## ¿Quién firma la declaración?\n\nEl recuento de firmantes es sólo el comienzo de la evaluación de una federación. La independencia de la infraestructura, la distribución de claves, las reglas de actualización y los errores correlacionados son importantes.\n\nSi cada firmante verifica el estado utilizando la misma implementación, un error puede convertirse en una falla compartida. La protección de claves de hardware no corrige una decisión equivocada sobre qué transacción debe firmarse.\n\nExaminar la producción de bloques y el control de la reserva BTC por separado. La prueba adicional de trabajo en otra cadena no otorga automáticamente al usuario el derecho de retirar BTC de su reserva de forma independiente.\n\nPregunte no sólo cuántas claves se requieren, sino también quién puede cambiar esa regla y cómo se enteran los usuarios de los cambios. El recuento de firmantes por sí solo está incompleto.",
+    "fr": "## Qui signe le retour\n\nLe nombre de signataires n’est que le début de l’évaluation d’une fédération. L'indépendance de l'infrastructure, la distribution des clés, les règles de mise à niveau et les erreurs corrélées sont importantes.\n\nSi chaque signataire vérifie l'état en utilisant la même implémentation, un bug peut devenir un échec partagé. La protection par clé matérielle ne corrige pas une décision erronée quant à la transaction à signer.\n\nExaminer séparément la production de blocs et le contrôle de la réserve BTC. Une preuve supplémentaire de travail sur une autre chaîne ne donne pas automatiquement à un utilisateur le droit de retirer BTC de sa réserve de manière indépendante.\n\nDemandez non seulement combien de clés sont requises, mais aussi qui peut modifier cette règle et comment les utilisateurs sont informés des modifications. Le décompte des signataires à lui seul est incomplet.",
+    "hy": "## Ով է ստորագրում վերադարձը\n\nՍտորագրողների թիվը ֆեդերացիայի գնահատման միայն սկիզբն է: Ենթակառուցվածքի անկախությունը, բանալիների բաշխումը, արդիականացման կանոնները և փոխկապակցված սխալները կարևոր են։\n\nԵթե յուրաքանչյուր ստորագրող ստուգում է վիճակը՝ օգտագործելով նույն իրականացումը, սխալը կարող է դառնալ ընդհանուր ձախողում: Սարքավորումների բանալիների պաշտպանությունը չի ուղղում սխալ որոշումը, թե որ գործարքը պետք է ստորագրվի։\n\nԱռանձին ուսումնասիրեք BTC բլոկի արտադրությունը և վերահսկումը: Մեկ այլ շղթայի վրա աշխատանքի լրացուցիչ ապացույցը ավտոմատ կերպով օգտվողին իրավունք չի տալիս ինքնուրույն հանել BTC-ն իր պահուստից։\n\nՀարցրեք ոչ միայն, թե քանի բանալի է պահանջվում, այլև ով կարող է փոխել այդ կանոնը և ինչպես են օգտվողները սովորում փոփոխությունների մասին: Միայն ստորագրողների թիվը թերի է։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "en": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "kk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uz": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "es": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "fr": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "hy": "Blockstream — Liquid security incident assessment, 2026-09-23"
+      },
+      "url": "https://blog.blockstream.com/liquid-network-security-incident-assessment",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

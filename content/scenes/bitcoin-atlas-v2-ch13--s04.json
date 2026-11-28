@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch13:s04",
+  "topic_key": "bitcoin-atlas-v2-ch13",
+  "sort": 4,
+  "title": {
+    "ru": "Короткий список наблюдений",
+    "en": "A short monitoring list",
+    "uk": "Короткий список моніторингу",
+    "kk": "Қысқаша мониторинг тізімі",
+    "uz": "Qisqacha monitoring roʻyxati",
+    "es": "Una breve lista de seguimiento",
+    "fr": "Une courte liste de surveillance",
+    "hy": "Մոնիտորինգի կարճ ցուցակ"
+  },
+  "body": {
+    "ru": "## Короткий список наблюдений\n\nДля личной безопасности достаточно небольшого списка наблюдений. Следите за обновлениями безопасности своего кошелька и подписывающего устройства, актуальностью резервной процедуры и состоянием используемого узла или сервиса.\n\nЕсли используете канал или другой протокол со сроками, проверяйте именно эти сроки. Если полагаетесь на подписантов или эмитента, отслеживайте изменения полномочий и условий выхода. Показатель объёма средств не заменяет эту информацию.\n\nДля каждого пункта укажите первичный источник и действие при изменении. «Вышла новая версия» не равно «немедленно установить файл из первого сообщения». Проверка подлинности обновления входит в само действие.\n\nТакой список можно пересматривать по мере изменения инструментов. Он служит безопасности и пониманию собственных зависимостей, а не автоматической торговле.\n",
+    "en": "## A short monitoring list\n\nPersonal security needs a short monitoring list. Track security updates for your wallet and signer, the validity of your recovery procedure and the state of the node or service you use.\n\nIf a channel or another protocol has deadlines, track those deadlines. If you rely on signers or an issuer, watch changes to authority and exit conditions. Deposited-value figures cannot replace this information.\n\nFor each item, record a primary source and the action a change would trigger. “A new version exists” does not mean installing a file from the first message you receive. Authenticity checks belong in the action itself.\n\nRevise the list as your tools change. Its purpose is security and understanding dependencies, not automated trading.\n",
+    "uk": "## Короткий список моніторингу\n\nОсобиста безпека потребує короткого моніторингового списку. Відстежуйте оновлення безпеки для вашого гаманця та підписувача, дійсність вашої процедури відновлення та стан вузла чи служби, якими ви користуєтеся.\n\nЯкщо канал або інший протокол має крайні терміни, відстежуйте ці терміни. Якщо ви покладаєтеся на підписувачів або емітента, стежте за змінами повноважень і умов виходу. Цифри депозитної вартості не можуть замінити цю інформацію.\n\nДля кожного елемента запишіть основне джерело та дію, яку ініціює зміна. «Існує нова версія» не означає встановлення файлу з першого отриманого повідомлення. Перевірки автентичності належать до самої дії.\n\nПереглядайте список у міру зміни інструментів. Його метою є безпека та розуміння залежностей, а не автоматизована торгівля.",
+    "kk": "## Қысқаша мониторинг тізімі\n\nЖеке қауіпсіздік қысқаша бақылау тізімін қажет етеді. Әмияныңыз бен қол қоюшы үшін қауіпсіздік жаңартуларын, қалпына келтіру процедурасының жарамдылығын және сіз пайдаланатын түйіннің немесе қызметтің күйін қадағалаңыз.\n\nАрнада немесе басқа хаттамада соңғы мерзімдер болса, сол мерзімдерді қадағалаңыз. Қол қоюшыларға немесе эмитентке сенсеңіз, өкілеттік пен шығу шарттарындағы өзгерістерді бақылаңыз. Депозиттік құн көрсеткіштері бұл ақпаратты алмастыра алмайды.\n\nӘрбір элемент үшін негізгі көзді және өзгерту іске қосатын әрекетті жазыңыз. «Жаңа нұсқа бар» деген бірінші хабардан файлды орнатуды білдірмейді. Түпнұсқалықты тексеру әрекеттің өзіне жатады.\n\nҚұралдарыңыз өзгерген кезде тізімді қайта қарап шығыңыз. Оның мақсаты - автоматтандырылған сауда емес, қауіпсіздік және тәуелділіктерді түсіну.",
+    "uz": "## Qisqacha monitoring roʻyxati\n\nShaxsiy xavfsizlik qisqa monitoring roʻyxatini talab qiladi. Hamyoningiz va imzolovchingiz uchun xavfsizlik yangilanishlarini, tiklash protsedurangizning amal qilish muddatini va siz foydalanadigan tugun yoki xizmat holatini kuzatib boring.\n\nAgar kanal yoki boshqa protokolda muddatlar boʻlsa, ushbu muddatlarni kuzatib boring. Agar siz imzo qoʻyganlar yoki emitentga ishonsangiz, vakolat va chiqish shartlaridagi oʻzgarishlarni kuzating. Depozit qiymatlari bu maʻlumotni almashtira olmaydi.\n\nHar bir element uchun birlamchi manbani va oʻzgartirish ishga tushiradigan amalni yozing. \"Yangi versiya mavjud\" degani siz olgan birinchi xabardagi faylni oʻrnatishni anglatmaydi. Haqiqiylikni tekshirish harakatning oʻziga tegishli.\n\nAsboblaringiz oʻzgarganda roʻyxatni qayta koʻrib chiqing. Uning maqsadi - avtomatlashtirilgan savdo emas, balki xavfsizlik va qaramlikni tushunish.",
+    "es": "## Una breve lista de seguimiento\n\nLa seguridad personal necesita una breve lista de seguimiento. Realice un seguimiento de las actualizaciones de seguridad para su billetera y firmante, la validez de su procedimiento de recuperación y el estado del nodo o servicio que utiliza.\n\nSi un canal u otro protocolo tiene plazos, realice un seguimiento de esos plazos. Si depende de firmantes o de un emisor, observe los cambios en la autoridad y las condiciones de salida. Las cifras de valor depositado no pueden reemplazar esta información.\n\nPara cada elemento, registre una fuente principal y la acción que desencadenaría un cambio. \"Existe una nueva versión\" no significa instalar un archivo desde el primer mensaje que recibe. Las comprobaciones de autenticidad pertenecen a la acción misma.\n\nRevise la lista a medida que cambien sus herramientas. Su propósito es la seguridad y la comprensión de las dependencias, no el comercio automatizado.",
+    "fr": "## Une courte liste de surveillance\n\nLa sécurité personnelle nécessite une courte liste de surveillance. Suivez les mises à jour de sécurité de votre portefeuille et de votre signataire, la validité de votre procédure de récupération et l'état du nœud ou du service que vous utilisez.\n\nSi un canal ou un autre protocole a des délais, suivez ces délais. Si vous comptez sur des signataires ou un émetteur, surveillez les changements d'autorité et les conditions de sortie. Les chiffres de la valeur déposée ne peuvent pas remplacer ces informations.\n\nPour chaque élément, enregistrez une source principale et l'action qu'un changement déclencherait. « Une nouvelle version existe » ne signifie pas installer un fichier dès le premier message que vous recevez. Les contrôles d'authenticité font partie de l'action elle-même.\n\nRévisez la liste à mesure que vos outils changent. Son objectif est la sécurité et la compréhension des dépendances, et non le trading automatisé.",
+    "hy": "## Մոնիտորինգի կարճ ցուցակ\n\nԱնձնական անվտանգության համար անհրաժեշտ է մոնիտորինգի կարճ ցուցակ: Հետևեք ձեր դրամապանակի և ստորագրողի անվտանգության թարմացումներին, վերականգնման ընթացակարգի վավերականությանը և ձեր օգտագործած հանգույցի կամ ծառայության վիճակին։\n\nԵթե ալիքը կամ մեկ այլ արձանագրություն ունի վերջնաժամկետներ, հետևեք այդ ժամկետներին: Եթե վստահում եք ստորագրողներին կամ թողարկողին, դիտեք իշխանության փոփոխությունները և ելքի պայմանները: Ավանդված արժեքի թվերը չեն կարող փոխարինել այս տեղեկատվությունը։\n\nՅուրաքանչյուր տարրի համար գրանցեք հիմնական աղբյուրը և այն գործողությունը, որը կսկսի փոփոխությունը: «Գոյություն ունի նոր տարբերակ» չի նշանակում տեղադրել ֆայլ առաջին ստացած հաղորդագրությունից: Իսկականության ստուգումները պատկանում են բուն գործողությանը։\n\nՎերանայեք ցանկը, քանի որ ձեր գործիքները փոխվում են: Դրա նպատակն է անվտանգությունն ու կախվածությունը հասկանալը, ոչ թե ավտոմատացված առևտուրը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 360 — Pay-to-Merkle-Root",
+        "en": "BIP 360 — Pay-to-Merkle-Root",
+        "uk": "BIP 360 — Pay-to-Merkle-Root",
+        "kk": "BIP 360 — Pay-to-Merkle-Root",
+        "uz": "BIP 360 — Pay-to-Merkle-Root",
+        "es": "BIP 360 — Pay-to-Merkle-Root",
+        "fr": "BIP 360 — Pay-to-Merkle-Root",
+        "hy": "BIP 360 — Pay-to-Merkle-Root"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

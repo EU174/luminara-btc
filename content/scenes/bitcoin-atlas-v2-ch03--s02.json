@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch03&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch03:s02",
+  "topic_key": "bitcoin-atlas-v2-ch03",
+  "sort": 2,
+  "title": {
+    "ru": "CoinJoin и пределы эвристик",
+    "en": "CoinJoin and the limits of heuristics",
+    "uk": "CoinJoin і межі евристики",
+    "kk": "CoinJoin және эвристиканың шектері",
+    "uz": "CoinJoin va evristikaning chegaralari",
+    "es": "CoinJoin y los límites de la heurística",
+    "fr": "CoinJoin and the limits of heuristics",
+    "hy": "CoinJoin և էվրիստիկայի սահմանները"
+  },
+  "body": {
+    "ru": "## CoinJoin и пределы эвристик\n\nВ совместной транзакции входы могут принадлежать нескольким людям. Поэтому правило «все входы принадлежат одному владельцу» является эвристикой, а не доказательством. CoinJoin использует эту особенность, чтобы усложнять сопоставление платежей.\n\nНе все конструкции требуют одинаковых выходов, и участие не делает анализ невозможным. Последующее объединение монет, сведения получателя, сетевые данные и информация посредника могут раскрыть связи. Результат зависит от протокола и действий пользователя.\n\nУ инструмента есть и правовой контекст. В сообщении Министерства юстиции США от 19 ноября 2025 года указаны приговоры основателям Samourai: пять и четыре года лишения свободы. Это конкретное дело, описанное ведомством; из него нельзя вывести единый правовой статус всего программного обеспечения для приватности во всех странах.\n\nНе подменяйте проверку механизма обещанием «полной анонимности» и не считайте один сервис представителем всех кошельков. Для решения о применимости инструмента нужны его актуальная документация, модель доверия и действующие правила соответствующей юрисдикции.\n",
+    "en": "## CoinJoin and the limits of heuristics\n\nInputs in a collaborative transaction can belong to several people. “All inputs have one owner” is therefore a heuristic, not proof. CoinJoin uses this property to complicate payment attribution.\n\nNot every design requires equal outputs, and participation does not make analysis impossible. Later coin consolidation, recipient knowledge, network data and intermediary information can reveal links. Outcomes depend on the protocol and user behaviour.\n\nThere is also a legal context. A US Department of Justice announcement dated November 19, 2025 reports five- and four-year prison sentences for Samourai's founders. It describes a specific case; it does not establish one legal status for all privacy software in every country.\n\nDo not replace mechanism verification with a promise of complete anonymity or treat one service as representing every wallet. Assess the tool's current documentation, trust model and applicable jurisdictional rules.\n",
+    "uk": "## CoinJoin і межі евристики\n\nВхідні дані у спільній транзакції можуть належати кільком людям. Тому «всі вхідні дані мають одного власника» — це евристика, а не доказ. CoinJoin використовує цю властивість для ускладнення атрибуції платежів.\n\nНе кожен дизайн вимагає однакових результатів, і участь не робить аналіз неможливим. Пізніша консолідація монет, знання одержувачів, мережеві дані та інформація про посередників можуть виявити зв’язки. Результати залежать від протоколу та поведінки користувача.\n\nЄ також правовий контекст. У повідомленні Міністерства юстиції США від листопада 19, 2025 повідомляється про п’ятирічні та чотирирічні тюремні терміни для засновників Samourai. Описує конкретний випадок; він не встановлює один правовий статус для всього програмного забезпечення конфіденційності в кожній країні.\n\nНе замінюйте перевірку механізму обіцянкою повної анонімності та не розглядайте один сервіс як такий, що представляє кожен гаманець. Оцініть поточну документацію інструменту, модель довіри та застосовні правила юрисдикції.",
+    "kk": "## CoinJoin және эвристиканың шектері\n\nБірлескен транзакциядағы мәліметтер бірнеше адамға тиесілі болуы мүмкін. «Барлық енгізулердің бір иесі бар» демек, дәлел емес, эвристикалық. CoinJoin бұл сипатты төлем атрибутын қиындату үшін пайдаланады.\n\nӘрбір дизайн бірдей нәтижелерді талап етпейді және қатысу талдауды мүмкін етпейді. Кейінірек монеталарды біріктіру, алушы туралы білім, желі деректері және делдалдық ақпарат сілтемелерді аша алады. Нәтижелер протоколға және пайдаланушының әрекетіне байланысты.\n\nҚұқықтық контекст де бар. АҚШ Әділет министрлігінің қарашадағы хабарламасы 19, 2025 Самурайдың негізін қалаушылар бес және төрт жылға бас бостандығынан айырылды деп хабарлайды. Ол нақты жағдайды сипаттайды; ол әрбір елдегі барлық құпиялылық бағдарламалық құралы үшін бір құқықтық мәртебені белгілемейді.\n\nТексеру механизмін толық анонимдік уәдемен алмастырмаңыз немесе бір қызметті әрбір әмиянның өкілі ретінде қарастырмаңыз. Құралдың ағымдағы құжаттамасын, сенім үлгісін және қолданылатын юрисдикция ережелерін бағалаңыз.",
+    "uz": "## CoinJoin va evristikaning chegaralari\n\nHamkorlikdagi bitimdagi maʻlumotlar bir necha kishiga tegishli boʻlishi mumkin. \"Barcha maʻlumotlarning bitta egasi bor\" shuning uchun isbot emas, evristik. CoinJoin bu xususiyatdan toʻlov atributini murakkablashtirish uchun foydalanadi.\n\nHar bir dizayn teng natijalarni talab qilmaydi va ishtirok etish tahlilni imkonsiz qilmaydi. Keyinchalik tanga konsolidatsiyasi, oluvchi bilimi, tarmoq maʻlumotlari va vositachi maʻlumotlari havolalarni ochib berishi mumkin. Natijalar protokol va foydalanuvchi xatti-harakatiga bogʻliq.\n\nHuquqiy kontekst ham mavjud. AQSh Adliya vazirligining noyabr oyidagi eʻloni 19, 2025 Samourai asoschilariga besh va toʻrt yillik qamoq jazosi berilishi haqida xabar beradi. U muayyan holatni tavsiflaydi; u har bir mamlakatda barcha maxfiylik dasturlari uchun bitta huquqiy maqom belgilamaydi.\n\nMexanizmni tekshirishni toʻliq anonimlik vaʻdasi bilan almashtirmang yoki bitta xizmatni har bir hamyon vakili sifatida koʻrib chiqmang. Asbobning joriy hujjatlarini, ishonchli modelini va tegishli yurisdiksiya qoidalarini baholang.",
+    "es": "## CoinJoin y los límites de la heurística\n\nLas entradas en una transacción colaborativa pueden pertenecer a varias personas. “Todos los insumos tienen un dueño” es, por tanto, una heurística, no una prueba. CoinJoin utiliza esta propiedad para complicar la atribución de pagos.\n\nNo todos los diseños requieren resultados iguales y la participación no imposibilita el análisis. Posteriormente, la consolidación de monedas, el conocimiento del destinatario, los datos de la red y la información del intermediario pueden revelar vínculos. Los resultados dependen del protocolo y del comportamiento del usuario.\n\nTambién hay un contexto legal. Un anuncio del Departamento de Justicia de EE.UU. de noviembre 19, 2025 informa de penas de prisión de cinco y cuatro años para los fundadores de Samourai. Describe un caso específico; no establece un estatus legal para todo el software de privacidad en cada país.\n\nNo reemplace el mecanismo de verificación con una promesa de completo anonimato ni trate un servicio como si representara cada billetera. Evaluar la documentación actual de la herramienta, el modelo de fideicomiso y las normas jurisdiccionales aplicables.",
+    "fr": "## CoinJoin and the limits of heuristics\n\nLes entrées dans une transaction collaborative peuvent appartenir à plusieurs personnes. « Toutes les entrées ont un seul propriétaire » est donc une heuristique et non une preuve. CoinJoin utilise cette propriété pour compliquer l'attribution des paiements.\n\nToutes les conceptions n’exigent pas des résultats égaux et la participation ne rend pas l’analyse impossible. La consolidation ultérieure des pièces, les connaissances des destinataires, les données du réseau et les informations intermédiaires peuvent révéler des liens. Les résultats dépendent du protocole et du comportement de l'utilisateur.\n\nThere is also a legal context. Une annonce du ministère américain de la Justice datée du 19 novembre 2025 fait état de peines de cinq et quatre ans de prison pour les fondateurs de Samourai. It describes a specific case; il n'établit pas un statut juridique unique pour tous les logiciels de confidentialité dans chaque pays.\n\nNe remplacez pas la vérification du mécanisme par une promesse d’anonymat complet et ne considérez pas un service comme représentant chaque portefeuille. Évaluez la documentation actuelle de l’outil, le modèle de confiance et les règles juridictionnelles applicables.",
+    "hy": "## CoinJoin և էվրիստիկայի սահմանները\n\nՀամատեղ գործարքում մուտքերը կարող են պատկանել մի քանի մարդկանց: «Բոլոր մուտքերն ունեն մեկ սեփականատեր», հետևաբար, էվրիստիկ է, ոչ թե ապացույց: CoinJoin-ն օգտագործում է այս հատկությունը վճարումների վերագրումը բարդացնելու համար։\n\nԱմեն դիզայն չէ, որ պահանջում է հավասար արդյունքներ, և մասնակցությունն անհնարին չի դարձնում վերլուծությունը: Ավելի ուշ մետաղադրամների համախմբումը, ստացողի գիտելիքները, ցանցի տվյալները և միջնորդ տեղեկատվությունը կարող են բացահայտել հղումները: Արդյունքները կախված են արձանագրությունից և օգտագործողի վարքագծից։\n\nԿա նաև իրավական ենթատեքստ. ԱՄՆ արդարադատության նախարարության նոյեմբերի 19 հայտարարության մեջ 2025-ը հայտնում է Սամուրայի հիմնադիրների համար հինգ և չորս տարվա ազատազրկման դատապարտվածներ: Այն նկարագրում է կոնկրետ դեպք. այն չի սահմանում մեկ իրավական կարգավիճակ յուրաքանչյուր երկրում գաղտնիության պահպանման բոլոր ծրագրերի համար։\n\nՄի փոխարինեք մեխանիզմի ստուգումը լիակատար անանունության խոստումով կամ մի վերաբերվեք մեկ ծառայությանը որպես յուրաքանչյուր դրամապանակի: Գնահատեք գործիքի ընթացիկ փաստաթղթերը, վստահության մոդելը և կիրառելի իրավասության կանոնները։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Protect your privacy",
+        "en": "Bitcoin.org — Protect your privacy",
+        "uk": "Bitcoin.org — Protect your privacy",
+        "kk": "Bitcoin.org — Protect your privacy",
+        "uz": "Bitcoin.org — Protect your privacy",
+        "es": "Bitcoin.org — Protect your privacy",
+        "fr": "Bitcoin.org — Protect your privacy",
+        "hy": "Bitcoin.org — Protect your privacy"
+      },
+      "url": "https://bitcoin.org/en/protect-your-privacy",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 78 — Payjoin",
+        "en": "BIP 78 — Payjoin",
+        "uk": "BIP 78 — Payjoin",
+        "kk": "BIP 78 — Payjoin",
+        "uz": "BIP 78 — Payjoin",
+        "es": "BIP 78 — Payjoin",
+        "fr": "BIP 78 — Payjoin",
+        "hy": "BIP 78 — Payjoin"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0078.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "US DOJ — Samourai founders sentences, 2025-11-19",
+        "en": "US DOJ — Samourai founders sentences, 2025-11-19",
+        "uk": "US DOJ — Samourai founders sentences, 2025-11-19",
+        "kk": "US DOJ — Samourai founders sentences, 2025-11-19",
+        "uz": "US DOJ — Samourai founders sentences, 2025-11-19",
+        "es": "US DOJ — Samourai founders sentences, 2025-11-19",
+        "fr": "US DOJ — Samourai founders sentences, 2025-11-19",
+        "hy": "US DOJ — Samourai founders sentences, 2025-11-19"
+      },
+      "url": "https://www.justice.gov/usao-sdny/pr/founders-samourai-wallet-cryptocurrency-mixing-service-sentenced-five-and-four-years",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

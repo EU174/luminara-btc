@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch02&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch02:s05",
+  "topic_key": "bitcoin-atlas-v2-ch02",
+  "sort": 5,
+  "title": {
+    "ru": "Цена самостоятельного хранения",
+    "en": "The responsibilities of self-custody",
+    "uk": "Обов'язки самоохорони",
+    "kk": "Өзін-өзі ұстаудың міндеттері",
+    "uz": "Oʻz-oʻzini himoya qilish majburiyatlari",
+    "es": "Las responsabilidades de la autocustodia",
+    "fr": "Les responsabilités de l'autoconservation",
+    "hy": "Ինքնապահպանության պարտականությունները"
+  },
+  "body": {
+    "ru": "## Цена самостоятельного хранения\n\nСамостоятельное хранение убирает необходимость получать разрешение кастодиана для обычного перевода. Оно не устраняет риск потери устройства, ошибочной подписи, вредоносной программы, принуждения или утраты резервных данных.\n\nНельзя надёжно определить по одной лишь неподвижности выхода, потерян ли его ключ навсегда. Поэтому оценки «миллионов навсегда потерянных BTC» не следует подавать как точный реестр потерь. Для личного плана важнее проверить собственное восстановление.\n\nРаспределение ключей, дополнительных проверок и резервных копий может уменьшать отдельные точки отказа. Но сложность создаёт новые ошибки: multisig требует конфигурации, а таймлок — понимания условий и сроков. Ни один из этих инструментов не является гарантией против физического принуждения.\n\nНе публикуйте суммы и местонахождение резервных копий. Проверьте, кто сможет помочь при потере доступа и какие сведения ему действительно нужны. План не должен зависеть от единственного устройства или единственного человека.\n\nВопрос для размышления: какой риск вы уменьшаете выбранной схемой и какой новый риск добавляете? Ответ полезнее общей оценки того, сколько людей уже выбрали самостоятельное хранение.\n",
+    "en": "## The responsibilities of self-custody\n\nSelf-custody removes the need for a custodian's permission for an ordinary transfer. It does not remove device loss, mistaken signatures, malware, coercion or missing recovery data.\n\nAn inactive output alone cannot reliably establish that its key is lost forever. Estimates of “millions of permanently lost BTC” should not be presented as an exact register of losses. Testing your own recovery is more useful for personal planning.\n\nDistributing keys, checks and backups can reduce particular single points of failure. Complexity introduces other errors: multisig needs configuration, and timelocks require understanding conditions and deadlines. Neither guarantees protection against physical coercion.\n\nDo not publish balances or backup locations. Establish who can help after access loss and what information they actually need. Avoid dependence on one device or one person.\n\nWhich risk does your arrangement reduce, and which does it add? That answer is more useful than a general estimate of self-custody adoption.\n",
+    "uk": "## Обов'язки самоохорони\n\nСамоохорона усуває необхідність отримання дозволу зберігача на звичайну передачу. Це не усуває втрату пристрою, помилкові підписи, зловмисне програмне забезпечення, примус або відсутні дані відновлення.\n\nСам по собі неактивний вихід не може достовірно встановити, що його ключ втрачено назавжди. Оцінки «мільйонів безповоротно втрачених BTC» не слід подавати як точний реєстр втрат. Тестування власного відновлення корисніше для особистого планування.\n\nРозповсюдження ключів, перевірок і резервних копій може зменшити окремі точки відмови. Складність призводить до інших помилок: multisig потребує конфігурації, а блокування часу вимагає розуміння умов і термінів. Жоден не гарантує захисту від фізичного примусу.\n\nНе публікуйте баланси чи резервні місця. Визначте, хто може допомогти після втрати доступу та яка інформація їм насправді потрібна. Уникайте залежності від одного пристрою або однієї людини.\n\nЯкий ризик ваша домовленість зменшує, а який додає? Ця відповідь є більш корисною, ніж загальна оцінка усиновлення самостійної опіки.",
+    "kk": "## Өзін-өзі ұстаудың міндеттері\n\nӨзін-өзі ұстау кәдімгі аудару үшін кастодианның рұқсатын алу қажеттілігін жояды. Ол құрылғының жоғалуын, қате қолтаңбаларды, зиянды бағдарламаларды, мәжбүрлеуді немесе қалпына келтіру деректерінің жоқтығын жоймайды.\n\nБелсенді емес шығыстың өзі оның кілті мәңгілікке жоғалатынын сенімді түрде анықтай алмайды. «Миллиондаған біржола жоғалған BTC» бағалаулары шығындардың нақты тізілімі ретінде ұсынылмауы керек. Өз қалпына келтіруіңізді тексеру жеке жоспарлау үшін пайдалырақ.\n\nКілттерді, тексерулерді және сақтық көшірмелерді тарату белгілі бір сәтсіздік нүктелерін азайтуы мүмкін. Күрделілік басқа қателерді енгізеді: multisig конфигурациясын қажет етеді, ал уақыт құлыптары шарттар мен мерзімдерді түсінуді талап етеді. Ешқайсысы да физикалық мәжбүрлеуден қорғануға кепілдік бермейді.\n\nБаланстарды немесе резервтік орындарды жарияламаңыз. Қол жеткізуді жоғалтқаннан кейін кім көмектесе алатынын және оларға қандай ақпарат қажет екенін анықтаңыз. Бір құрылғыға немесе бір адамға тәуелділіктен аулақ болыңыз.\n\nСіздің келісіміңіз қандай тәуекелді азайтады және қайсысын қосады? Бұл жауап өзін-өзі асырап алуды жалпы бағалаудан гөрі пайдалырақ.",
+    "uz": "## Oʻz-oʻzini himoya qilish majburiyatlari\n\nOʻz-oʻzidan vasiylik oddiy oʻtkazish uchun vasiyning ruxsatiga boʻlgan ehtiyojni yoʻq qiladi. U qurilma yoʻqolishi, notoʻgʻri imzolar, zararli dasturlar, majburlash yoki etishmayotgan tiklash maʻlumotlarini olib tashlamaydi.\n\nFaol boʻlmagan mahsulotning oʻzi uning kaliti abadiy yoʻqolganligini ishonchli tarzda aniqlay olmaydi. \"Millionlab doimiy yoʻqolgan BTC\" hisob-kitoblari yoʻqotishlarning aniq reestri sifatida koʻrsatilmasligi kerak. Oʻzingizning tiklanishingizni sinab koʻrish shaxsiy rejalashtirish uchun foydaliroqdir.\n\nKalitlarni, tekshirishlarni va zahira nusxalarini tarqatish muayyan bitta nosozlik nuqtalarini kamaytirishi mumkin. Murakkablik boshqa xatolarni keltirib chiqaradi: multisig konfiguratsiyani talab qiladi va vaqt blokirovkalari shartlar va muddatlarni tushunishni talab qiladi. Ikkalasi ham jismoniy majburlashdan himoyalanishni kafolatlamaydi.\n\nBalanslar yoki zaxira joylarni nashr qilmang. Kirish yoʻqolganidan keyin kim yordam berishi mumkinligini va ularga qanday maʻlumotlar kerakligini aniqlang. Bitta qurilmaga yoki bir kishiga qaramlikdan saqlaning.\n\nSizning kelishuvingiz qaysi xavfni kamaytiradi va qaysi biri qoʻshadi? Bu javob oʻz-oʻzini asrab olishning umumiy bahosidan koʻra foydaliroqdir.",
+    "es": "## Las responsabilidades de la autocustodia\n\nLa autocustodia elimina la necesidad del permiso del custodio para una transferencia ordinaria. No elimina la pérdida de dispositivos, firmas erróneas, malware, coerción ni datos de recuperación faltantes.\n\nUna salida inactiva por sí sola no puede establecer de manera confiable que su clave se perdió para siempre. Las estimaciones de “millones de BTC perdidos permanentemente” no deben presentarse como un registro exacto de pérdidas. Probar su propia recuperación es más útil para la planificación personal.\n\nLa distribución de claves, comprobaciones y copias de seguridad puede reducir determinados puntos de fallo. La complejidad introduce otros errores: la multifirma necesita configuración y los bloqueos de tiempo requieren comprender las condiciones y los plazos. Ninguno de los dos garantiza protección contra la coerción física.\n\nNo publique saldos ni ubicaciones de respaldo. Establezca quién puede ayudar después de la pérdida de acceso y qué información realmente necesitan. Evite la dependencia de un dispositivo o de una sola persona.\n\n¿Qué riesgo reduce su acuerdo y cuál añade? Esa respuesta es más útil que una estimación general de la adopción bajo custodia propia.",
+    "fr": "## Les responsabilités de l'autoconservation\n\nL'autoconservation supprime la nécessité d'obtenir l'autorisation d'un dépositaire pour un transfert ordinaire. Il ne supprime pas la perte de périphérique, les signatures erronées, les logiciels malveillants, la coercition ou les données de récupération manquantes.\n\nUne sortie inactive ne peut à elle seule établir de manière fiable que sa clé est perdue à jamais. Les estimations des « millions de BTC définitivement perdues » ne doivent pas être présentées comme un registre exact des pertes. Tester votre propre récupération est plus utile pour la planification personnelle.\n\nLa distribution de clés, de contrôles et de sauvegardes peut réduire certains points de défaillance uniques. La complexité introduit d'autres erreurs : le multisig nécessite une configuration et les timelocks nécessitent une compréhension des conditions et des délais. Ni l’un ni l’autre ne garantit la protection contre la contrainte physique.\n\nNe publiez pas de soldes ou d’emplacements de sauvegarde. Déterminez qui peut aider après une perte d’accès et de quelles informations ils ont réellement besoin. Évitez de dépendre d’un seul appareil ou d’une seule personne.\n\nQuel risque votre arrangement réduit-il et qu’est-ce qu’il ajoute ? Cette réponse est plus utile qu’une estimation générale de l’adoption en autoconservation.",
+    "hy": "## Ինքնապահպանության պարտականությունները\n\nԻնքնապահպանությունը վերացնում է սովորական փոխանցման համար պահառուի թույլտվության անհրաժեշտությունը: Այն չի հեռացնում սարքի կորուստը, սխալ ստորագրությունները, չարամիտ ծրագրերը, հարկադրանքը կամ բացակայող վերականգնման տվյալները։\n\nՄիայն ոչ ակտիվ արդյունքը չի կարող հուսալիորեն հաստատել, որ իր բանալին ընդմիշտ կորել է: «Միլիոնավոր ընդմիշտ կորցրած BTC»-ի գնահատականները չպետք է ներկայացվեն որպես կորուստների ճշգրիտ գրանցամատյան: Ձեր սեփական վերականգնման փորձարկումն ավելի օգտակար է անձնական պլանավորման համար։\n\nԲանալիների, ստուգումների և կրկնօրինակների բաշխումը կարող է նվազեցնել խափանումների առանձին կետերը: Բարդությունը ներկայացնում է այլ սխալներ. multisig-ը պահանջում է կոնֆիգուրացիա, իսկ ժամանակային կողպեքները պահանջում են հասկանալ պայմանները և ժամկետները: Երկուսն էլ չեն երաշխավորում պաշտպանությունը ֆիզիկական հարկադրանքից։\n\nՄի հրապարակեք մնացորդները կամ պահեստային վայրերը: Սահմանեք, թե ով կարող է օգնել մուտքի կորստից հետո և ինչ տեղեկատվություն է նրանց իրականում անհրաժեշտ: Խուսափեք կախվածությունից մեկ սարքից կամ մեկ անձից։\n\nՈ՞ր ռիսկն է նվազեցնում ձեր պայմանավորվածությունը և ի՞նչն է ավելացնում: Այդ պատասխանն ավելի օգտակար է, քան սեփական խնամակալությամբ որդեգրման ընդհանուր գնահատականը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 174 — PSBT",
+        "en": "BIP 174 — PSBT",
+        "uk": "BIP 174 — PSBT",
+        "kk": "BIP 174 — PSBT",
+        "uz": "BIP 174 — PSBT",
+        "es": "BIP 174 — PSBT",
+        "fr": "BIP 174 — PSBT",
+        "hy": "BIP 174 — PSBT"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

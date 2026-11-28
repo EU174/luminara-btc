@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch03&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch03:s05",
+  "topic_key": "bitcoin-atlas-v2-ch03",
+  "sort": 5,
+  "title": {
+    "ru": "Приватность и область действия закона",
+    "en": "Privacy and the scope of legislation",
+    "uk": "Конфіденційність і сфера дії законодавства",
+    "kk": "Құпиялылық және заңнаманың қолданылу аясы",
+    "uz": "Maxfiylik va qonunchilik doirasi",
+    "es": "Privacidad y alcance de la legislación",
+    "fr": "Confidentialité et portée de la législation",
+    "hy": "Գաղտնիություն և օրենսդրության շրջանակ"
+  },
+  "body": {
+    "ru": "## Приватность и область действия закона\n\nТехническая возможность приватного платежа и правовые требования к сервису — разные вопросы. Оценивать их нужно по действующему официальному тексту, а не по заголовку новости.\n\nРегламент ЕС 2024/1624 в общем случае начинает применяться 10 июля 2027 года; статья 90 содержит также исключения с другой датой. Статья 79 касается анонимных счетов и ряда услуг обязанных организаций, включая поставщиков услуг криптоактивов. Это нельзя пересказать как общий запрет самостоятельно хранить Bitcoin или использовать любой кошелёк.\n\nКурс не делает из этой нормы вывод, что конкретный перевод законен или незаконен для каждого читателя. Значение имеют участники, услуга, место и применимые дополнительные правила.\n\nСохраняйте ссылку на официальный текст и дату проверки. Не отправляйте резервную фразу или «проверочный перевод» человеку, который ссылается на новый закон в личном сообщении.\n\nВопрос для размышления: какие данные действительно нужны выбранной услуге и как вы проверяете, что запрос пришёл от неё?\n",
+    "en": "## Privacy and the scope of legislation\n\nTechnical payment privacy and legal requirements for a service are separate questions. Assess them using the current official text, not a news headline.\n\nEU Regulation 2024/1624 generally applies from July 10, 2027; Article 90 also specifies exceptions with another date. Article 79 concerns anonymous accounts and certain services of obliged entities, including crypto-asset service providers. This cannot be restated as a general ban on self-custody of Bitcoin or on every wallet.\n\nThe course does not infer whether a particular transfer is lawful for every reader. Participants, service, location and additional applicable rules matter.\n\nKeep the official text's link and the verification date. Never give a recovery phrase or a “verification payment” to someone citing a new law in a private message.\n\nWhat data does your chosen service actually need, and how do you verify the request's origin?\n",
+    "uk": "## Конфіденційність і сфера дії законодавства\n\nТехнічна конфіденційність платежів і юридичні вимоги до послуги – окремі питання. Оцініть їх, використовуючи поточний офіційний текст, а не заголовок новини.\n\nРегламент ЄС 2024/1624 зазвичай застосовується з 10 липня 2027 року; Стаття 90 також визначає винятки з іншою датою. Стаття 79 стосується анонімних облікових записів і певних послуг зобов’язаних осіб, включаючи постачальників послуг криптовалютних активів. Це не можна повторити як загальну заборону на самостійне зберігання Bitcoin або кожного гаманця.\n\nКурс не робить висновків про те, чи є певна передача законною для кожного читача. Учасники, обслуговування, місцезнаходження та додаткові чинні правила мають значення.\n\nЗберігайте посилання на офіційний текст і дату перевірки. Ніколи не давайте фразу для відновлення або «платіж підтвердження» тому, хто посилається на новий закон у приватному повідомленні.\n\nЯкі дані насправді потрібні обраній вами службі та як перевірити походження запиту?",
+    "kk": "## Құпиялылық және заңнаманың қолданылу аясы\n\nТехникалық төлем құпиялылығы және қызметке қойылатын заң талаптары бөлек сұрақтар. Оларды жаңалық тақырыбы емес, ағымдағы ресми мәтін арқылы бағалаңыз.\n\nЕО-ның 2024/1624 регламенті жалпы ереже бойынша 2027 жылғы 10 шілдеден бастап қолданылады; 90-бапта басқа күнге қатысты ерекшеліктер де бар. 79-бап міндетті ұйымдардың, соның ішінде криптоактив қызметтерін жеткізушілерінің анонимді шоттары мен кейбір қызметтеріне қатысты. Мұны Bitcoin кілттерін жеке сақтауға немесе барлық әмияндарға ортақ тыйым деп түсіндіруге болмайды.\n\nКурс әрбір оқырман үшін белгілі бір аударым заңды ма деп есептемейді. Қатысушылар, қызмет, орналасқан жер және қосымша қолданылатын ережелер маңызды.\n\nРесми мәтіннің сілтемесін және растау күнін сақтаңыз. Жеке хабарламада жаңа заңға сілтеме жасаған адамға ешқашан қалпына келтіру фразасын немесе «тексеру төлемін» бермеңіз.\n\nТаңдалған қызметке нақты қандай деректер қажет және сұраудың шығуын қалай тексересіз?",
+    "uz": "## Maxfiylik va qonunchilik doirasi\n\nTexnik toʻlovning maxfiyligi va xizmat uchun qonuniy talablar alohida savollardir. Ularni yangiliklar sarlavhasidan emas, balki amaldagi rasmiy matndan foydalanib baholang.\n\nYevropa Ittifoqining 2024/1624 reglamenti, qoida tariqasida, 2027-yil 10-iyuldan qoʻllanadi; 90-moddada boshqa sana bilan bogʻliq istisnolar ham bor. 79-modda majburiyat yuklangan tashkilotlarning, jumladan kriptoaktiv xizmatlari provayderlarining anonim hisoblari va ayrim xizmatlariga tegishli. Buni Bitcoin kalitlarini mustaqil saqlashga yoki barcha hamyonlarga umumiy taqiq deb talqin qilish mumkin emas.\n\nKurs maʻlum bir oʻtkazish har bir oʻquvchi uchun qonuniy yoki yoʻqligini aniqlamaydi. Ishtirokchilar, xizmat, joylashuv va qoʻshimcha amaldagi qoidalar muhimdir.\n\nRasmiy matn havolasini va tasdiqlash sanasini saqlang. Hech qachon shaxsiy xabarda yangi qonunga iqtibos keltirgan kishiga qutqaruv iborasini yoki \"tasdiqlash toʻlovini\" bermang.\n\nSiz tanlagan xizmatga aslida qanday maʻlumotlar kerak va soʻrovning kelib chiqishini qanday tekshirasiz?",
+    "es": "## Privacidad y alcance de la legislación\n\nLa privacidad técnica de los pagos y los requisitos legales para un servicio son cuestiones separadas. Evalúelos utilizando el texto oficial actual, no un titular de prensa.\n\nEl reglamento de la UE 2024/1624 se aplica generalmente a partir del 10 de julio de 2027; El artículo 90 también especifica excepciones con otra fecha. El artículo 79 se refiere a cuentas anónimas y determinados servicios de entidades obligadas, incluidos los proveedores de servicios de criptoactivos. Esto no puede reformularse como una prohibición general de la autocustodia de Bitcoin o de cada billetera.\n\nEl curso no infiere si una transferencia particular es legal para cada lector. Los participantes, el servicio, la ubicación y las reglas adicionales aplicables son importantes.\n\nConserva el enlace del texto oficial y la fecha de verificación. Nunca le des una frase de recuperación o un “pago de verificación” a alguien que cite una nueva ley en un mensaje privado.\n\n¿Qué datos necesita realmente el servicio elegido y cómo se verifica el origen de la solicitud?",
+    "fr": "## Confidentialité et portée de la législation\n\nLa confidentialité technique des paiements et les exigences légales pour un service sont des questions distinctes. Évaluez-les à l’aide du texte officiel actuel, et non d’un titre d’actualité.\n\nLe règlement européen 2024/1624 s'applique généralement à partir du 10 juillet 2027 ; L'article 90 précise également des exceptions avec une autre date. L’article 79 concerne les comptes anonymes et certains services des entités assujetties, dont les prestataires de services sur crypto-actifs. Cela ne peut pas être reformulé comme une interdiction générale de l’autoconservation de Bitcoin ou de chaque portefeuille.\n\nLe cours ne déduit pas si un transfert particulier est licite pour chaque lecteur. Les participants, le service, l’emplacement et les règles supplémentaires applicables sont importants.\n\nConservez le lien du texte officiel et la date de vérification. Ne donnez jamais de phrase de récupération ou de « paiement de vérification » à quelqu’un citant une nouvelle loi dans un message privé.\n\nDe quelles données le service que vous avez choisi a-t-il réellement besoin et comment vérifier l'origine de la demande ?",
+    "hy": "## Գաղտնիություն և օրենսդրության շրջանակ\n\nՎճարման տեխնիկական գաղտնիությունը և ծառայության իրավական պահանջները առանձին հարցեր են: Գնահատեք դրանք՝ օգտագործելով ընթացիկ պաշտոնական տեքստը, այլ ոչ թե նորությունների վերնագիր։\n\nԵՄ 2024/1624 կանոնակարգը, ընդհանուր կանոնի համաձայն, կիրառվում է 2027 թվականի հուլիսի 10-ից․ 90 հոդվածը նախատեսում է նաև այլ ամսաթվով բացառություններ։ 79 հոդվածը վերաբերում է պարտավորություններ ունեցող կազմակերպությունների, այդ թվում՝ կրիպտոակտիվների ծառայություններ մատուցողների անանուն հաշիվներին և որոշ ծառայություններին։ Սա չի նշանակում Bitcoin-ի բանալիների ինքնուրույն պահպանման կամ բոլոր դրամապանակների ընդհանուր արգելք։\n\nԴասընթացը չի եզրակացնում, թե արդյոք որոշակի փոխանցումը օրինական է յուրաքանչյուր ընթերցողի համար: Մասնակիցները, ծառայությունը, գտնվելու վայրը և լրացուցիչ կիրառելի կանոնները կարևոր են։\n\nՊահպանեք պաշտոնական տեքստի հղումը և հաստատման ամսաթիվը: Երբեք մի տվեք վերականգնման արտահայտություն կամ «ստուգման վճարում» որևէ մեկին, ով անձնական հաղորդագրության մեջ մեջբերում է նոր օրենքը։\n\nԻ՞նչ տվյալներ են իրականում անհրաժեշտ ձեր ընտրած ծառայությանը, և ինչպե՞ս եք ստուգում հարցման ծագումը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Protect your privacy",
+        "en": "Bitcoin.org — Protect your privacy",
+        "uk": "Bitcoin.org — Protect your privacy",
+        "kk": "Bitcoin.org — Protect your privacy",
+        "uz": "Bitcoin.org — Protect your privacy",
+        "es": "Bitcoin.org — Protect your privacy",
+        "fr": "Bitcoin.org — Protect your privacy",
+        "hy": "Bitcoin.org — Protect your privacy"
+      },
+      "url": "https://bitcoin.org/en/protect-your-privacy",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 78 — Payjoin",
+        "en": "BIP 78 — Payjoin",
+        "uk": "BIP 78 — Payjoin",
+        "kk": "BIP 78 — Payjoin",
+        "uz": "BIP 78 — Payjoin",
+        "es": "BIP 78 — Payjoin",
+        "fr": "BIP 78 — Payjoin",
+        "hy": "BIP 78 — Payjoin"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0078.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "EU Regulation 2024/1624 — Articles 79 and 90",
+        "en": "EU Regulation 2024/1624 — Articles 79 and 90",
+        "uk": "EU Regulation 2024/1624 — Articles 79 and 90",
+        "kk": "EU Regulation 2024/1624 — Articles 79 and 90",
+        "uz": "EU Regulation 2024/1624 — Articles 79 and 90",
+        "es": "EU Regulation 2024/1624 — Articles 79 and 90",
+        "fr": "EU Regulation 2024/1624 — Articles 79 and 90",
+        "hy": "EU Regulation 2024/1624 — Articles 79 and 90"
+      },
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1624",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

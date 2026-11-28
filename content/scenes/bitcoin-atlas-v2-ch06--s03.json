@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch06&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch06:s03",
+  "topic_key": "bitcoin-atlas-v2-ch06",
+  "sort": 3,
+  "title": {
+    "ru": "BIP-360 и границы защиты ключа",
+    "en": "BIP-360 and the limits of key protection",
+    "uk": "BIP-360 та обмеження захисту ключів",
+    "kk": "BIP-360 және кілтті қорғаудың шектері",
+    "uz": "BIP-360 va kalitlarni himoya qilish chegaralari",
+    "es": "BIP-360 y los límites de la protección de claves",
+    "fr": "BIP-360 et les limites de la protection des clés",
+    "hy": "BIP-360 և բանալիների պաշտպանության սահմանները"
+  },
+  "body": {
+    "ru": "## BIP-360 и границы защиты ключа\n\nBIP-360 предлагает Pay-to-Merkle-Root, или P2MR. Это проект нового типа выхода, связанного со структурой Taproot, но без пути расходования по непосредственно опубликованному выходному ключу.\n\nВ проверенном документе указан статус Draft. Его нахождение в репозитории не означает, что кошелёк уже может безопасно принимать такие переводы в основной сети.\n\nПредложение направлено против длительного раскрытия публичного ключа. Полную защиту от быстрой атаки в момент расходования оно само по себе не обещает: для этого требуется отдельное рассмотрение постквантовых подписей и условий скрипта.\n\nНельзя автоматически назвать любой адрес со скрытым ключом постквантовым. Важны конкретный путь расходования и сведения, которые раскрываются при платеже. Следите за самой спецификацией, её изменениями и фактической поддержкой, а не только за номером BIP.\n",
+    "en": "## BIP-360 and the limits of key protection\n\nBIP-360 proposes Pay-to-Merkle-Root, or P2MR. It is a proposed output type related to Taproot's structure but without a spending path through a directly published output key.\n\nThe checked document has status Draft. Inclusion in the repository does not mean wallets can already safely receive such payments on mainnet.\n\nThe proposal addresses long public-key exposure. It does not by itself promise complete protection from fast attacks during spending; post-quantum signatures and script conditions require separate consideration.\n\nAn address hiding a key is not automatically post-quantum secure. The spending path and information revealed during payment matter. Follow the specification, revisions and actual support, not merely the BIP number.\n",
+    "uk": "## BIP-360 та обмеження захисту ключів\n\nBIP-360 пропонує Pay-to-Merkle-Root або P2MR. Це запропонований тип виводу, пов’язаний зі структурою Taproot, але без шляху витрачання через безпосередньо опублікований вихідний ключ.\n\nПеревірений документ має статус Draft. Включення в репозиторій не означає, що гаманці вже можуть безпечно отримувати такі платежі в основній мережі.\n\nПропозиція стосується тривалого використання відкритого ключа. Сам по собі він не обіцяє повного захисту від швидких атак під час витрачання; постквантові підписи та умови сценарію вимагають окремого розгляду.\n\nАдреса, що приховує ключ, не є автоматично постквантовою безпекою. Шлях витрат і інформація, розкрита під час платежу, мають значення. Слідкуйте за специфікацією, версіями та фактичною підтримкою, а не лише за номером BIP.",
+    "kk": "## BIP-360 және кілтті қорғаудың шектері\n\nBIP-360 Pay-to-Merkle-Root немесе P2MR ұсынады. Бұл Taproot құрылымына қатысты ұсынылған шығыс түрі, бірақ тікелей жарияланған шығыс кілті арқылы шығыс жолы жоқ.\n\nТексерілген құжаттың күйі Draft. Репозиторийге қосу әмияндар мұндай төлемдерді негізгі желіде қауіпсіз қабылдай алады дегенді білдірмейді.\n\nҰсыныс ашық кілттердің ұзақ экспозициясын қарастырады. Ол өздігінен шығын кезінде жылдам шабуылдардан толық қорғауды уәде етпейді; посткванттық қолтаңбалар мен сценарий шарттары бөлек қарастыруды қажет етеді.\n\nКілтті жасыратын мекенжай автоматты түрде кванттық қауіпсіздіктен кейін болмайды. Төлем кезінде анықталған шығын жолы мен ақпарат маңызды. BIP нөмірін ғана емес, техникалық сипаттаманы, түзетулерді және нақты қолдауды орындаңыз.",
+    "uz": "## BIP-360 va kalitlarni himoya qilish chegaralari\n\nBIP-360 Pay-to-Merkle-Root yoki P2MR taklif qiladi. Bu Taproot tuzilishi bilan bogʻliq boʻlgan, lekin toʻgʻridan-toʻgʻri chop etilgan chiqish kaliti orqali sarflash yoʻli boʻlmagan taklif qilingan chiqish turi.\n\nTekshirilgan hujjat Draft holatiga ega. Repozitariyga qoʻshilish hamyonlar bunday toʻlovlarni mainnet tarmogʻida xavfsiz qabul qilishini anglatmaydi.\n\nTaklif ochiq kalitlarga uzoq vaqt taʻsir qilish masalalariga qaratilgan. Bu oʻz-oʻzidan sarflash paytida tezkor hujumlardan toʻliq himoyani vaʻda qilmaydi; post-kvant imzolari va skript shartlari alohida koʻrib chiqishni talab qiladi.\n\nKalitni yashirgan manzil kvantdan keyin avtomatik tarzda himoyalanmaydi. Toʻlov paytida aniqlangan xarajatlar yoʻli va maʻlumotlari muhimdir. BIP raqamiga emas, balki spetsifikatsiyaga, tahrirlarga va haqiqiy yordamga amal qiling.",
+    "es": "## BIP-360 y los límites de la protección de claves\n\nBIP-360 propone Pay-to-Merkle-Root, o P2MR. Es un tipo de salida propuesta relacionada con la estructura de Taproot pero sin una ruta de gasto a través de una clave de salida publicada directamente.\n\nEl documento verificado tiene el estado Draft. La inclusión en el repositorio no significa que las billeteras ya puedan recibir dichos pagos de manera segura en la red principal.\n\nLa propuesta aborda la exposición prolongada de la clave pública. Por sí solo no promete una protección completa contra ataques rápidos durante el gasto; las firmas poscuánticas y las condiciones de secuencia de comandos requieren una consideración por separado.\n\nUna dirección que oculta una clave no es automáticamente segura poscuántica. La ruta de gasto y la información revelada durante el pago son importantes. Siga las especificaciones, las revisiones y el soporte real, no solo el número BIP.",
+    "fr": "## BIP-360 et les limites de la protection des clés\n\nBIP-360 propose Pay-to-Merkle-Root, ou P2MR. Il s'agit d'un type de sortie proposé lié à la structure de Taproot mais sans chemin de dépense via une clé de sortie directement publiée.\n\nLe document vérifié a le statut Draft. L'inclusion dans le référentiel ne signifie pas que les portefeuilles peuvent déjà recevoir de tels paiements en toute sécurité sur le réseau principal.\n\nLa proposition porte sur une longue exposition à la clé publique. Il ne promet pas en soi une protection complète contre les attaques rapides lors des dépenses ; les signatures post-quantiques et les conditions de script nécessitent une considération distincte.\n\nUne adresse cachant une clé n’est pas automatiquement sécurisée post-quantique. Le parcours de dépenses et les informations révélées lors du paiement sont importants. Suivez les spécifications, les révisions et le support réel, pas seulement le numéro BIP.",
+    "hy": "## BIP-360 և բանալիների պաշտպանության սահմանները\n\nBIP-360-ն առաջարկում է Pay-to-Merkle-Root, կամ P2MR: Դա առաջարկվող ելքային տեսակ է՝ կապված Taproot-ի կառուցվածքի հետ, բայց առանց ծախսման ուղի՝ ուղղակիորեն հրապարակված ելքային բանալիով։\n\nՍտուգված փաստաթուղթն ունի Draft կարգավիճակ: Պահոցում ներառելը չի նշանակում, որ դրամապանակներն արդեն կարող են ապահով կերպով ստանալ նման վճարումներ mainnet-ում։\n\nԱռաջարկը վերաբերում է հանրային բանալիների երկարատև բացահայտմանը: Այն ինքնին չի խոստանում ամբողջական պաշտպանություն ծախսերի ժամանակ արագ հարձակումներից. հետքվանտային ստորագրությունները և սցենարի պայմանները պահանջում են առանձին քննարկում։\n\nԲանալին թաքցնող հասցեն ինքնաբերաբար հետքվանտային անվտանգ չէ: Վճարման ընթացքում բացահայտված ծախսերի ուղին և տեղեկատվությունը: Հետևեք ճշգրտմանը, վերանայումներին և իրական աջակցությանը, ոչ միայն BIP համարին։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "BIP 360 — Pay-to-Merkle-Root",
+        "en": "BIP 360 — Pay-to-Merkle-Root",
+        "uk": "BIP 360 — Pay-to-Merkle-Root",
+        "kk": "BIP 360 — Pay-to-Merkle-Root",
+        "uz": "BIP 360 — Pay-to-Merkle-Root",
+        "es": "BIP 360 — Pay-to-Merkle-Root",
+        "fr": "BIP 360 — Pay-to-Merkle-Root",
+        "hy": "BIP 360 — Pay-to-Merkle-Root"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Quantum resistance",
+        "en": "Bitcoin Optech — Quantum resistance",
+        "uk": "Bitcoin Optech — Quantum resistance",
+        "kk": "Bitcoin Optech — Quantum resistance",
+        "uz": "Bitcoin Optech — Quantum resistance",
+        "es": "Bitcoin Optech — Quantum resistance",
+        "fr": "Bitcoin Optech — Quantum resistance",
+        "hy": "Bitcoin Optech — Quantum resistance"
+      },
+      "url": "https://bitcoinops.org/en/topics/quantum-resistance/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

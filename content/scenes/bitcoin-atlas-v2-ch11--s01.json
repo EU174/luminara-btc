@@ -1,0 +1,89 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=1",
+  "ck": "bitcoin-atlas-v2-ch11:s01",
+  "topic_key": "bitcoin-atlas-v2-ch11",
+  "sort": 1,
+  "title": {
+    "ru": "Рыночное событие и работа протокола",
+    "en": "A market event and protocol operation",
+    "uk": "Ринкова подія та протокольна операція",
+    "kk": "Нарық оқиғасы және хаттамалық операция",
+    "uz": "Bozor hodisasi va protokol operatsiyasi",
+    "es": "Un evento de mercado y operación de protocolo.",
+    "fr": "Un événement de marché et une opération protocolaire",
+    "hy": "Շուկայական իրադարձություն և արձանագրային գործողություն"
+  },
+  "body": {
+    "ru": "## Рыночное событие и работа протокола\n\nРыночная цена Bitcoin и проверка его блоков связаны экономически, но отвечают на разные вопросы. Котировка показывает условия обмена на выбранной площадке; узел проверяет допустимость транзакций и доказательство работы.\n\nОтчёт CoinShares за первый квартал 2026 года показывает, как цена, сложность и комиссии вместе влияют на доход майнеров. Это конкретный датированный анализ. Он не доказывает, что у любого движения рынка есть одна причина или что следующая цена заранее известна.\n\nЛиквидации, потоки в биржевые продукты и баланс компании могут быть важны для анализа посредников. Их нельзя превращать в доказательство безопасности личного кошелька или, наоборот, недействительности Bitcoin-транзакций.\n\nВ этой главе отделим рыночную экспозицию от контроля ключей и экономику майнинга от правил проверки. Для личной безопасности полезнее уметь объяснить эти различия, чем сохранять быстро устаревающую таблицу котировок и прогнозов.\n\nДанные всегда читайте с датой, площадкой, единицей измерения и источником. Причинный вывод должен быть сильнее простого совпадения событий во времени.\n",
+    "en": "## A market event and protocol operation\n\nBitcoin's market price and block validation are economically related but answer different questions. A quote describes exchange conditions at a venue; a node checks transaction validity and proof of work.\n\nCoinShares' Q1 2026 report illustrates how price, difficulty and fees jointly affect mining revenue. It is a dated analysis, not proof that every market move has one cause or that the next price is known.\n\nLiquidations, exchange-traded product flows and company balance sheets can matter when analysing intermediaries. They do not prove a personal wallet safe or Bitcoin transactions invalid.\n\nThis chapter separates market exposure from key control, and mining economics from validation rules. Explaining those distinctions is more useful for personal security than retaining a fast-ageing table of prices and forecasts.\n\nRead data with its date, venue, unit and source. A causal claim needs more than events occurring at the same time.\n",
+    "uk": "## Ринкова подія та протокольна операція\n\nРинкова ціна Bitcoin та перевірка блоку економічно пов’язані, але відповідають на різні запитання. Котирування описує умови обміну на місці; вузол перевіряє дійсність транзакції та підтвердження роботи.\n\nЗвіт CoinShares' Q1 2026 показує, як ціна, складність і комісія спільно впливають на дохід від майнінгу. Це застарілий аналіз, а не доказ того, що кожен рух ринку має одну причину або що відома наступна ціна.\n\nПід час аналізу посередників можуть мати значення ліквідації, потоки біржових продуктів і баланси компаній. Вони не підтверджують недійсність особистого гаманця або транзакцій Bitcoin.\n\nУ цьому розділі відокремлюється вплив на ринок від контролю над ключами, а економіка майнінгу – від правил перевірки. Пояснення цих відмінностей корисніше для особистої безпеки, ніж збереження швидко старіючої таблиці цін і прогнозів.\n\nПрочитайте дані з датою, місцем, одиницею та джерелом. Для причинного твердження потрібно більше, ніж події, що відбуваються одночасно.",
+    "kk": "## Нарық оқиғасы және хаттамалық операция\n\nBitcoin нарықтық бағасы мен блокты тексеру экономикалық тұрғыдан байланысты, бірақ әртүрлі сұрақтарға жауап береді. Дәйексөз орындағы айырбастау шарттарын сипаттайды; түйін транзакцияның жарамдылығын және жұмыс дәлелін тексереді.\n\nCoinShares' 1-тоқсан 2026 есебі бағаның, қиындықтың және төлемдердің бірге тау-кен өндіруден түскен табысқа қалай әсер ететінін көрсетеді. Бұл нарықтағы әрбір қадамның бір себебі бар екенін немесе келесі баға белгілі екенін дәлелдейтін күнді талдау.\n\nТаратулар, биржалық саудадағы өнім ағындары және компания баланстары делдалдарды талдау кезінде маңызды болуы мүмкін. Олар жеке әмиян сейфін немесе Bitcoin транзакцияларды жарамсыз деп санамайды.\n\nБұл тарау негізгі бақылаудан нарыққа әсер етуді және тау-кен экономикасын тексеру ережелерінен бөледі. Бұл айырмашылықтарды түсіндіру бағалар мен болжамдардың тез қартаю кестесін сақтаудан гөрі жеке қауіпсіздік үшін пайдалырақ.\n\nДеректерді күні, орны, бірлігі және көзімен оқыңыз. Себеп-салдарлық шағым бір уақытта болып жатқан оқиғалардан көбірек қажет.",
+    "uz": "## Bozor hodisasi va protokol operatsiyasi\n\nBitcoin bozor narxi va blokni tekshirish iqtisodiy jihatdan bogʻliq, ammo turli savollarga javob beradi. Iqtibos joydagi almashinuv shartlarini tavsiflaydi; tugun tranzaktsiyaning haqiqiyligini va ishning isbotini tekshiradi.\n\nCoinSharesʻ 1-chorak 2026 hisoboti narx, qiyinchilik va toʻlovlar birgalikda qazib olish daromadiga qanday taʻsir qilishini koʻrsatadi. Bu har bir bozor harakatining bitta sababi borligi yoki keyingi narx maʻlum ekanligining isboti emas, balki sanalangan tahlil.\n\nVositachilarni tahlil qilishda tugatish, birja savdosidagi mahsulot oqimlari va kompaniya balanslari muhim boʻlishi mumkin. Ular shaxsiy hamyon seyfini yoki Bitcoin tranzaksiyalarni haqiqiy emasligini isbotlamaydi.\n\nUshbu bob bozor taʻsirini asosiy nazoratdan va togʻ-kon iqtisodiyotini tasdiqlash qoidalaridan ajratib turadi. Narxlar va prognozlarning tez qarish jadvalini saqlab qolishdan koʻra, bu farqlarni tushuntirish shaxsiy xavfsizlik uchun foydaliroqdir.\n\nSana, joy, birlik va manba bilan maʻlumotlarni oʻqing. Sabab-oqibat daʻvosi bir vaqtning oʻzida sodir boʻlgan voqealardan koʻproq narsani talab qiladi.",
+    "es": "## Un evento de mercado y operación de protocolo.\n\nEl precio de mercado de Bitcoin y la validación de bloque están relacionados económicamente pero responden preguntas diferentes. Una cotización describe las condiciones de intercambio en un lugar; un nodo verifica la validez de la transacción y la prueba de trabajo.\n\nEl informe 2026 del primer trimestre (Q1) de CoinShares ilustra cómo el precio, la dificultad y las tarifas afectan conjuntamente los ingresos mineros. Es un análisis anticuado, no una prueba de que cada movimiento del mercado tenga una causa o de que se conozca el próximo precio.\n\nLas liquidaciones, los flujos de productos negociados en bolsa y los balances de las empresas pueden ser importantes al analizar a los intermediarios. No prueban que una billetera personal sea segura ni que las transacciones Bitcoin sean inválidas.\n\nEste capítulo separa la exposición al mercado del control clave y la economía minera de las reglas de validación. Explicar esas distinciones es más útil para la seguridad personal que conservar una tabla de precios y pronósticos que envejece rápidamente.\n\nLeer datos con su fecha, lugar, unidad y fuente. Una afirmación causal necesita más que eventos que ocurran al mismo tiempo.",
+    "fr": "## Un événement de marché et une opération protocolaire\n\nLe prix du marché et la validation de bloc de Bitcoin sont économiquement liés mais répondent à des questions différentes. Un devis décrit les conditions d'échange sur un lieu ; un nœud vérifie la validité de la transaction et la preuve de travail.\n\nLe rapport CoinShares' Q1 2026 illustre comment le prix, la difficulté et les frais affectent conjointement les revenus miniers. Il s’agit d’une analyse datée et non d’une preuve que chaque mouvement du marché a une cause ou que le prochain prix est connu.\n\nLes liquidations, les flux de produits négociés en bourse et les bilans des entreprises peuvent avoir de l’importance lors de l’analyse des intermédiaires. Ils ne prouvent pas que le portefeuille personnel est sécurisé ou que les transactions Bitcoin sont invalides.\n\nCe chapitre sépare l'exposition au marché du contrôle clé, et l'économie minière des règles de validation. Expliquer ces distinctions est plus utile pour la sécurité personnelle que de conserver un tableau de prix et de prévisions qui vieillit rapidement.\n\nLisez les données avec leur date, leur lieu, leur unité et leur source. Une affirmation causale nécessite plus que des événements se produisant au même moment.",
+    "hy": "## Շուկայական իրադարձություն և արձանագրային գործողություն\n\nBitcoin-ի շուկայական գինը և բլոկի վավերացումը տնտեսապես կապված են, բայց պատասխանում են տարբեր հարցերի: Գնանշումը նկարագրում է փոխանակման պայմանները վայրում. հանգույցը ստուգում է գործարքի վավերականությունը և աշխատանքի ապացույցը։\n\nCoinShares' Q1 2026 հաշվետվությունը ցույց է տալիս, թե ինչպես են գինը, դժվարությունը և վճարները համատեղ ազդում հանքարդյունաբերության եկամուտների վրա: Դա թվագրված վերլուծություն է, ոչ թե ապացույց, որ շուկայական յուրաքանչյուր քայլ ունի մեկ պատճառ կամ հայտնի է հաջորդ գինը։\n\nԼուծարումները, բորսայում վաճառվող ապրանքների հոսքերը և ընկերությունների հաշվեկշիռները կարող են կարևոր նշանակություն ունենալ միջնորդներին վերլուծելիս: Նրանք չեն ապացուցում անձնական դրամապանակի անվտանգությունը կամ Bitcoin գործարքները անվավեր։\n\nԱյս գլուխը առանձնացնում է շուկայական ազդեցությունը հիմնական վերահսկողությունից, և հանքարդյունաբերության տնտեսագիտությունը վավերացման կանոններից: Այդ տարբերությունների բացատրությունն ավելի օգտակար է անձնական անվտանգության համար, քան գների և կանխատեսումների արագ ծերացող աղյուսակի պահպանումը։\n\nԿարդացեք տվյալները՝ իրենց ամսաթվով, վայրով, միավորով և աղբյուրով: Պատճառահետևանքային պահանջը պահանջում է ավելին, քան միաժամանակ տեղի ունեցող իրադարձությունները։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Mining",
+        "en": "Bitcoin Developer Guide — Mining",
+        "uk": "Bitcoin Developer Guide — Mining",
+        "kk": "Bitcoin Developer Guide — Mining",
+        "uz": "Bitcoin Developer Guide — Mining",
+        "es": "Bitcoin Developer Guide — Mining",
+        "fr": "Bitcoin Developer Guide — Mining",
+        "hy": "Bitcoin Developer Guide — Mining"
+      },
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "en": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "uk": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "kk": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "uz": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "es": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "fr": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "hy": "CoinShares — Bitcoin Mining Report Q1 2026"
+      },
+      "url": "https://coinshares.com/fi-en/insights/research-data/bitcoin-mining-report-q1-2026/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

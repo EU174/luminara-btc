@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=1",
+  "ck": "bitcoin-atlas-v2-ch08:s01",
+  "topic_key": "bitcoin-atlas-v2-ch08",
+  "sort": 1,
+  "title": {
+    "ru": "Сайдчейн и резерв BTC",
+    "en": "A sidechain and its BTC reserve",
+    "uk": "Сайдчейн і його BTC резерв",
+    "kk": "Бүйірлік тізбек және оның BTC резерві",
+    "uz": "Yon zanjir va uning BTC zaxirasi",
+    "es": "Una cadena lateral y su reserva BTC",
+    "fr": "Une sidechain et sa réserve BTC",
+    "hy": "Կողային շղթան և դրա BTC պահուստը"
+  },
+  "body": {
+    "ru": "## Сайдчейн и резерв BTC\n\nСайдчейн — отдельная цепочка со своими правилами. В системе с двусторонней привязкой BTC блокируются в основной сети, а в другой системе появляется соответствующее представление. При возврате нужно не только погасить это представление, но и получить BTC из резерва.\n\nLiquid — пример федеративной модели. Пользователь L-BTC опирается на работу отдельной сети и механизм вывода, которым управляют участники федерации. Это другая модель доверия, чем обычный BTC-выход, доступный владельцу его собственного ключа.\n\nСкорость и конфиденциальность внутри сайдчейна не устраняют риск резерва и подписантов. Перед использованием нужно выяснить, кто имеет право на прямой вывод, доступны ли пользователю только посреднические обмены и что происходит при остановке операций.\n",
+    "en": "## A sidechain and its BTC reserve\n\nA sidechain is a separate chain with its own rules. In a two-way peg, BTC is locked on the base chain and a corresponding representation appears elsewhere. Returning requires both extinguishing that representation and obtaining BTC from the reserve.\n\nLiquid illustrates a federated model. An L-BTC user depends on a separate network and a withdrawal mechanism operated by federation participants. This differs from an ordinary Bitcoin output controlled by the owner's own key.\n\nSpeed and confidentiality within a sidechain do not remove reserve or signer risk. Check who is eligible for direct peg-outs, whether you can only use intermediary swaps, and what happens when operations stop.\n",
+    "uk": "## Сайдчейн і його BTC резерв\n\nСайдчейн — це окремий ланцюг зі своїми правилами. У двосторонній прив’язці BTC зафіксовано на базовому ланцюжку, а відповідне представлення з’являється в іншому місці. Повернення вимагає як гасіння цього представлення, так і отримання BTC із резерву.\n\nРідина ілюструє федеративну модель. Користувач L-BTC залежить від окремої мережі та механізму вилучення коштів, яким керують учасники федерації. Це відрізняється від звичайного виведення Bitcoin, керованого власним ключем власника.\n\nШвидкість і конфіденційність у сайдчейні не усувають ризик резервування або підписувача. Перевірте, хто має право на пряме відключення, чи можна використовувати лише проміжні обміни та що станеться, коли операції припиняться.",
+    "kk": "## Бүйірлік тізбек және оның BTC резерві\n\nБүйірлік тізбек - бұл өз ережелері бар жеке тізбек. Екі жақты ілмекте BTC негізгі тізбекте бекітіледі және басқа жерде сәйкес көрініс пайда болады. Қайтару сол көріністі өшіруді және резервтен BTC алуды талап етеді.\n\nСұйықтық федеративті үлгіні көрсетеді. L-BTC пайдаланушы бөлек желіге және федерация қатысушылары басқаратын шығару механизміне байланысты. Бұл иесінің жеке кілтімен басқарылатын қарапайым Bitcoin шығысынан ерекшеленеді.\n\nБүйірлік тізбектегі жылдамдық пен құпиялылық резервтік немесе қол қоюшы тәуекелді жоймайды. Тікелей айырбастауға кімнің құқығы бар екенін, тек делдал своптарын пайдалана алатыныңызды және операциялар тоқтаған кезде не болатынын тексеріңіз.",
+    "uz": "## Yon zanjir va uning BTC zaxirasi\n\nYon zanjir - bu oʻz qoidalariga ega boʻlgan alohida zanjir. Ikki tomonlama qoziqda BTC tayanch zanjirda qulflanadi va boshqa joyda mos keladigan tasvir paydo boʻladi. Qaytish uchun bu vakillikni oʻchirish ham, zaxiradan BTC olish kerak.\n\nSuyuqlik federatsiyalangan modelni tasvirlaydi. L-BTC foydalanuvchisi alohida tarmoqqa va federatsiya ishtirokchilari tomonidan boshqariladigan pulni olib qoʻyish mexanizmiga bogʻliq. Bu egasining shaxsiy kaliti tomonidan boshqariladigan oddiy Bitcoin chiqishidan farq qiladi.\n\nYon zanjirdagi tezlik va maxfiylik zahira yoki imzolovchi xavfini olib tashlamaydi. Kim toʻgʻridan-toʻgʻri oʻtish huquqiga ega ekanligini tekshiring, siz faqat vositachi almashtirishlardan foydalana olasizmi va operatsiyalar toʻxtatilganda nima sodir boʻladi.",
+    "es": "## Una cadena lateral y su reserva BTC\n\nUna cadena lateral es una cadena separada con sus propias reglas. En una clavija bidireccional, BTC está bloqueado en la cadena base y aparece una representación correspondiente en otra parte. La devolución requiere tanto extinguir esa representación como obtener de la reserva BTC.\n\nLiquid ilustra un modelo federado. Un usuario de L-BTC depende de una red separada y de un mecanismo de retiro operado por los participantes de la federación. Esto difiere de una salida Bitcoin normal controlada por la propia llave del propietario.\n\nLa velocidad y la confidencialidad dentro de una cadena lateral no eliminan la reserva ni el riesgo del firmante. Compruebe quién es elegible para las vinculaciones directas, si solo puede utilizar swaps intermediarios y qué sucede cuando se detienen las operaciones.",
+    "fr": "## Une sidechain et sa réserve BTC\n\nUne sidechain est une chaîne distincte avec ses propres règles. Dans une cheville bidirectionnelle, BTC est verrouillé sur la chaîne de base et une représentation correspondante apparaît ailleurs. Le retour nécessite à la fois d'éteindre cette représentation et d'obtenir BTC de la réserve.\n\nLiquid illustre un modèle fédéré. Un utilisateur L-BTC dépend d'un réseau distinct et d'un mécanisme de retrait géré par les participants à la fédération. Cela diffère d'une sortie Bitcoin ordinaire contrôlée par la propre clé du propriétaire.\n\nLa rapidité et la confidentialité au sein d’une sidechain ne suppriment pas le risque de réserve ou de signataire. Vérifiez qui est éligible aux ancrages directs, si vous pouvez uniquement utiliser des swaps intermédiaires et ce qui se passe lorsque les opérations s'arrêtent.",
+    "hy": "## Կողային շղթան և դրա BTC պահուստը\n\nԿողային շղթան առանձին շղթա է՝ իր կանոններով։ Երկկողմանի կցորդում BTC-ը կողպված է բազային շղթայի վրա, և համապատասխան պատկերը հայտնվում է այլ տեղ: Վերադարձը պահանջում է և՛ մարել այդ ներկայացուցչությունը, և՛ արգելոցից BTC ստանալը։\n\nՀեղուկը ցույց է տալիս դաշնային մոդելը: L-BTC օգտվողը կախված է առանձին ցանցից և ֆեդերացիայի մասնակիցների կողմից գործարկվող դուրսբերման մեխանիզմից: Սա տարբերվում է սովորական Bitcoin ելքից, որը վերահսկվում է սեփականատիրոջ սեփական բանալիով։\n\nԱրագությունը և գաղտնիությունը կողմնակի շղթայի ներսում չեն վերացնում պահուստի կամ ստորագրողի ռիսկը: Ստուգեք, թե ով է իրավասու ուղղակի կապակցումների համար, արդյոք դուք կարող եք օգտագործել միայն միջնորդական փոխանակումներ, և ինչ է տեղի ունենում, երբ գործողությունները դադարում են։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "en": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "kk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uz": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "es": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "fr": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "hy": "Blockstream — Liquid security incident assessment, 2026-09-23"
+      },
+      "url": "https://blog.blockstream.com/liquid-network-security-incident-assessment",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

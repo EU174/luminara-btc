@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch08:s05",
+  "topic_key": "bitcoin-atlas-v2-ch08",
+  "sort": 5,
+  "title": {
+    "ru": "Пять вопросов к сайдчейну",
+    "en": "Five questions for a sidechain",
+    "uk": "П'ять запитань для сайдчейна",
+    "kk": "Бүйірлік тізбекке арналған бес сұрақ",
+    "uz": "Yon zanjir uchun beshta savol",
+    "es": "Cinco preguntas para una cadena lateral",
+    "fr": "Cinq questions pour une sidechain",
+    "hy": "Հինգ հարց կողային շղթայի համար"
+  },
+  "body": {
+    "ru": "## Пять вопросов к сайдчейну\n\nЗаполните пять строк: кто контролирует резерв; кому разрешён вывод; как проверяется соответствие балансов; кто может остановить или обновить систему; какие действия доступны владельцу при отказе.\n\nНе смешивайте наблюдение и полномочия. Возможность увидеть резерв помогает обнаружить проблему, но сама по себе не даёт ключа для вывода. Подтверждение транзакции внутри сайдчейна тоже не доказывает, что BTC уже возвращены в основную сеть.\n\nСохраните сведения о комиссии, минимальной сумме и необходимых посредниках. Они влияют на практическую возможность выйти, особенно при небольшой сумме или перегрузке сети.\n\nВопрос для размышления: если завтра федерация перестанет подписывать операции, какое конкретное действие вы сможете выполнить сами? Ответ должен описывать доступную процедуру, а не надежду на будущую компенсацию.\n",
+    "en": "## Five questions for a sidechain\n\nComplete five lines: who controls the reserve; who may withdraw; how balances and backing are checked; who can pause or upgrade the system; and what the owner can do during a failure.\n\nDo not confuse observation with authority. Seeing the reserve helps detect a problem but does not provide a withdrawal key. Confirmation within a sidechain does not prove BTC has already returned to Bitcoin.\n\nRecord fees, minimum amounts and required intermediaries. They affect whether exit is practical, particularly for small balances or during congestion.\n\nIf the federation stopped signing tomorrow, what exact action could you perform yourself? Describe an available procedure rather than an expectation of eventual compensation.\n",
+    "uk": "## П'ять запитань для сайдчейна\n\nComplete п'ять рядків: хто контролює заповідник; хто може відмовитися; як перевіряються баланси та забезпечення; хто може призупинити або оновити систему; і що може зробити власник під час аварії.\n\nНе плутайте спостереження з авторитетом. Перегляд резерву допомагає виявити проблему, але не надає ключа виведення. Підтвердження в бічному ланцюжку не доводить, що BTC вже повернувся до Bitcoin.\n\nЗаписуйте комісії, мінімальні суми та необхідних посередників. Вони впливають на практичність виходу, особливо для невеликих залишків або під час заторів.\n\nЯкби федерація припинила підписання завтра, яку саме дію ви могли б зробити самі? Опишіть доступну процедуру, а не очікування остаточної компенсації.",
+    "kk": "## Бүйірлік тізбекке арналған бес сұрақ\n\nComplete бес жол: резервті кім басқарады; кім бас тарта алады; теңгерім мен тірек қалай тексеріледі; кім жүйені кідірте алады немесе жаңарта алады; және сәтсіздік кезінде иесі не істей алады.\n\nБақылауды билікпен шатастырмаңыз. Резервті көру мәселені анықтауға көмектеседі, бірақ алу кілтін бермейді. Бүйірлік тізбектегі растау BTC әлдеқашан Bitcoin қайтарылғанын дәлелдемейді.\n\nАлымдарды, ең аз сомалар мен қажетті делдалдарды жазу. Олар шығудың практикалық екеніне әсер етеді, әсіресе шағын баланстар үшін немесе кептеліс кезінде.\n\nЕгер федерация ертең қол қоюды тоқтатса, сіз нақты қандай әрекет жасай аласыз? Ақырғы өтемақы күтудің орнына қолжетімді процедураны сипаттаңыз.",
+    "uz": "## Yon zanjir uchun beshta savol\n\nComplete besh qator: zahirani kim boshqaradi; kim chekinishi mumkin; balanslar va zaxiralar qanday tekshiriladi; kim tizimni toʻxtatib turishi yoki yangilashi mumkin; va egasi muvaffaqiyatsizlik paytida nima qilishi mumkin.\n\nKuzatishni hokimiyat bilan aralashtirib yubormang. Zaxirani koʻrish muammoni aniqlashga yordam beradi, lekin pul olish kalitini bermaydi. Yon zanjir ichidagi tasdiqlash BTC allaqachon Bitcoin ga qaytganligini tasdiqlamaydi.\n\nRoʻyxatdan oʻtish toʻlovlari, minimal miqdorlar va kerakli vositachilar. Ular, ayniqsa, kichik balanslar uchun yoki tirbandlik paytida chiqishning amaliy ekanligiga taʻsir qiladi.\n\nAgar ertaga federatsiya shartnoma imzolashni toʻxtatsa, oʻzingiz qanday harakat qila olasiz? Yakuniy kompensatsiyani kutish oʻrniga, mavjud protsedurani tavsiflang.",
+    "es": "## Cinco preguntas para una cadena lateral\n\nComplete cinco líneas: quién controla la reserva; quién puede retirarse; cómo se verifican los saldos y respaldos; quién puede pausar o actualizar el sistema; y lo que el propietario puede hacer durante una falla.\n\nNo confundas observación con autoridad. Ver la reserva ayuda a detectar un problema pero no proporciona una clave de retiro. La confirmación dentro de una cadena lateral no prueba que BTC ya haya regresado a Bitcoin.\n\nTarifas récord, montos mínimos e intermediarios requeridos. Afectan si la salida es práctica, particularmente para saldos pequeños o durante la congestión.\n\nSi la federación dejara de firmar mañana, ¿qué acción exacta podrías realizar tú mismo? Describa un procedimiento disponible en lugar de una expectativa de una eventual compensación.",
+    "fr": "## Cinq questions pour une sidechain\n\nComplete cinq lignes : qui contrôle la réserve ; qui peut se retirer ; comment les soldes et les garanties sont vérifiés ; qui peut suspendre ou mettre à niveau le système ; et ce que le propriétaire peut faire en cas de panne.\n\nNe confondez pas observation et autorité. Voir la réserve permet de détecter un problème mais ne fournit pas de clé de retrait. La confirmation au sein d'une sidechain ne prouve pas que BTC est déjà revenu à Bitcoin.\n\nEnregistrez les frais, les montants minimaux et les intermédiaires requis. Ils déterminent si la sortie est pratique, en particulier pour les petits soldes ou en cas de congestion.\n\nSi la fédération arrêtait de signer demain, quelle action exacte pourriez-vous entreprendre vous-même ? Décrivez une procédure disponible plutôt qu’une attente d’une éventuelle compensation.",
+    "hy": "## Հինգ հարց կողային շղթայի համար\n\nComplete հինգ տող. ով է վերահսկում պահուստը; ով կարող է դուրս գալ; ինչպես են ստուգվում մնացորդները և աջակցությունը. ով կարող է դադարեցնել կամ թարմացնել համակարգը. և ինչ կարող է անել սեփականատերը ձախողման ժամանակ։\n\nԴիտարկումը մի շփոթեք հեղինակության հետ։ Պահուստը տեսնելն օգնում է հայտնաբերել խնդիրը, բայց դուրսբերման բանալի չի տրամադրում: Կողմնակի շղթայի ներսում հաստատումը չի ապացուցում, որ BTC-ն արդեն վերադարձել է Bitcoin։\n\nԳրանցեք վճարներ, նվազագույն գումարներ և պահանջվող միջնորդներ: Դրանք ազդում են, թե արդյոք ելքը գործնական է, հատկապես փոքր մնացորդների կամ խցանումների ժամանակ։\n\nԵթե վաղը ֆեդերացիան դադարեցնի ստորագրումը, ապա կոնկրետ ի՞նչ գործողություն կարող էիք կատարել ինքներդ: Նկարագրեք հասանելի ընթացակարգը, այլ ոչ թե վերջնական փոխհատուցման ակնկալիքը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "en": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "kk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uz": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "es": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "fr": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "hy": "Blockstream — Liquid security incident assessment, 2026-09-23"
+      },
+      "url": "https://blog.blockstream.com/liquid-network-security-incident-assessment",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

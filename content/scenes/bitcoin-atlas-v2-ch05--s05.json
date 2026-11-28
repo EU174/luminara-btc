@@ -1,0 +1,89 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch05:s05",
+  "topic_key": "bitcoin-atlas-v2-ch05",
+  "sort": 5,
+  "title": {
+    "ru": "Осторожность и изменение протокола",
+    "en": "Caution and protocol change",
+    "uk": "Обережно та зміна протоколу",
+    "kk": "Абайлаңыз және протоколды өзгерту",
+    "uz": "Ehtiyotkorlik va protokolni oʻzgartirish",
+    "es": "Precaución y cambio de protocolo",
+    "fr": "Attention et changement de protocole",
+    "hy": "Զգուշացում և արձանագրության փոփոխություն"
+  },
+  "body": {
+    "ru": "## Осторожность и изменение протокола\n\nПредсказуемость денежных правил и возможность исправлять ограничения создают реальное напряжение. Одни участники предпочитают уменьшать число изменений, другие считают новые инструменты необходимыми. Это аргументы о рисках, а не доказательство, что все корпорации менее надёжны или любое изменение неизбежно.\n\nПроверяемый разговор требует конкретики: какой код меняется, какие новые условия вводятся, как проверяется совместимость и кто должен обновить программу. Открытая спецификация позволяет обсуждать эти вопросы, но не заменяет испытания.\n\nСобственный узел помогает независимо проверять состояние сети. Его установка не отменяет зависимости от кошелька, безопасного устройства и доступности данных. Выбор программы следует сопровождать проверкой подлинности и пониманием её правил.\n\nВопрос для размышления: какое подтверждение безопасности вы потребовали бы перед принятием нового правила — и какой риск возник бы при его непринятии?\n",
+    "en": "## Caution and protocol change\n\nPredictable monetary rules and the ability to address limitations create a real tension. Some participants prefer fewer changes; others consider new tools necessary. These are risk arguments, not proof that every corporation is less reliable or every upgrade inevitable.\n\nA checkable discussion asks what code changes, which conditions are introduced, how compatibility is tested and who must upgrade. A public specification enables discussion but does not replace testing.\n\nYour own node helps independently verify network state. Installing it does not remove dependencies on a wallet, secure device and data availability. Software choice needs authenticity checks and an understanding of its rules.\n\nWhat security evidence would you require before adopting a rule, and what risk would rejecting it create?\n",
+    "uk": "## Обережно та зміна протоколу\n\nПередбачувані монетарні правила та здатність долати обмеження створюють справжню напругу. Деякі учасники віддають перевагу меншій кількості змін; інші вважають необхідними нові інструменти. Це аргументи ризику, а не доказ того, що кожна корпорація менш надійна або що кожне оновлення неминуче.\n\nОбговорення, яке можна перевірити, запитує, які зміни в коді, які умови вводяться, як перевіряється сумісність і хто повинен оновлюватися. Публічна специфікація дозволяє обговорювати, але не замінює тестування.\n\nВаш власний вузол допомагає незалежно перевірити стан мережі. Його встановлення не знімає залежності від гаманця, безпечного пристрою та доступності даних. Вибір програмного забезпечення потребує перевірки автентичності та розуміння його правил.\n\nЯкі докази безпеки вам знадобляться, перш ніж прийняти правило, і який ризик створить його відхилення?",
+    "kk": "## Абайлаңыз және протоколды өзгерту\n\nБолжалды ақша ережелері және шектеулерді шешу мүмкіндігі нақты шиеленіс тудырады. Кейбір қатысушылар аз өзгерістерді қалайды; басқалары жаңа құралдарды қажет деп санайды. Бұл тәуекел аргументтері, әрбір корпорацияның сенімділігі төмен екенін немесе әрбір жаңартудың сөзсіз екенін дәлелдемейді.\n\nТексерілетін талқылау қандай кодтың өзгеретінін, қандай шарттар енгізілгенін, үйлесімділік қалай тексерілетінін және кім жаңарту керектігін сұрайды. Қоғамдық спецификация талқылауға мүмкіндік береді, бірақ тестілеуді алмастырмайды.\n\nЖеке түйін желі күйін тәуелсіз тексеруге көмектеседі. Оны орнату әмиянға, қауіпсіз құрылғыға және деректер қолжетімділігіне тәуелділіктерді жоймайды. Бағдарламалық жасақтаманы таңдау түпнұсқалықты тексеруді және оның ережелерін түсінуді қажет етеді.\n\nЕрежені қабылдамас бұрын сізге қандай қауіпсіздік дәлелін талап етер едіңіз және одан бас тарту қандай қауіп тудырады?",
+    "uz": "## Ehtiyotkorlik va protokolni oʻzgartirish\n\nBashorat qilinadigan pul qoidalari va cheklovlarni hal qilish qobiliyati haqiqiy keskinlikni keltirib chiqaradi. Baʻzi ishtirokchilar kamroq oʻzgarishlarni afzal koʻrishadi; boshqalar yangi vositalarni zarur deb hisoblaydilar. Bu xavf dalillari, har bir korporatsiya kamroq ishonchli yoki har bir yangilanish muqarrar ekanligini isbotlamaydi.\n\nTekshirish mumkin boʻlgan muhokamada qanday kod oʻzgarishi, qaysi shartlar kiritilganligi, muvofiqlik qanday sinovdan oʻtkazilishi va kim yangilashi kerakligi soʻraladi. Ommaviy spetsifikatsiya muhokama qilish imkonini beradi, lekin test oʻrnini bosmaydi.\n\nSizning tuguningiz tarmoq holatini mustaqil ravishda tekshirishga yordam beradi. Uni oʻrnatish hamyonga, xavfsiz qurilmaga va maʻlumotlar mavjudligiga bogʻliqlikni olib tashlamaydi. Dasturiy taʻminot tanlovi haqiqiyligini tekshirish va uning qoidalarini tushunishni talab qiladi.\n\nQoidani qabul qilishdan oldin qanday xavfsizlik dalillarini talab qilasiz va uni rad etish qanday xavf tugʻdiradi?",
+    "es": "## Precaución y cambio de protocolo\n\nLas reglas monetarias predecibles y la capacidad de abordar las limitaciones crean una tensión real. Algunos participantes prefieren menos cambios; otros consideran necesarias nuevas herramientas. Estos son argumentos de riesgo, no pruebas de que cada corporación sea menos confiable o de que cada actualización sea inevitable.\n\nUna discusión verificable pregunta qué cambios en el código, qué condiciones se introducen, cómo se prueba la compatibilidad y quién debe actualizar. Una especificación pública permite la discusión pero no reemplaza las pruebas.\n\nSu propio nodo ayuda a verificar de forma independiente el estado de la red. Su instalación no elimina las dependencias de una billetera, un dispositivo seguro y la disponibilidad de datos. La elección del software necesita controles de autenticidad y comprensión de sus reglas.\n\n¿Qué evidencia de seguridad necesitaría antes de adoptar una regla y qué riesgo crearía rechazarla?",
+    "fr": "## Attention et changement de protocole\n\nDes règles monétaires prévisibles et la capacité de faire face aux limitations créent une réelle tension. Certains participants préfèrent moins de changements ; d'autres considèrent que de nouveaux outils sont nécessaires. Ce sont des arguments de risque, et non une preuve que chaque entreprise est moins fiable ou que chaque mise à niveau est inévitable.\n\nUne discussion vérifiable demande quel code change, quelles conditions sont introduites, comment la compatibilité est testée et qui doit effectuer la mise à niveau. Une spécification publique permet la discussion mais ne remplace pas les tests.\n\nVotre propre nœud permet de vérifier indépendamment l’état du réseau. Son installation ne supprime pas les dépendances sur un portefeuille, un appareil sécurisé et la disponibilité des données. Le choix d'un logiciel nécessite des contrôles d'authenticité et une compréhension de ses règles.\n\nDe quelles preuves de sécurité auriez-vous besoin avant d’adopter une règle, et quel risque entraînerait son rejet ?",
+    "hy": "## Զգուշացում և արձանագրության փոփոխություն\n\nԿանխատեսելի դրամավարկային կանոնները և սահմանափակումները լուծելու ունակությունը իրական լարվածություն են ստեղծում: Որոշ մասնակիցներ նախընտրում են ավելի քիչ փոփոխություններ. մյուսներն անհրաժեշտ են համարում նոր գործիքներ: Սրանք ռիսկի փաստարկներ են, այլ ոչ թե ապացույց, որ յուրաքանչյուր կորպորացիա պակաս հուսալի է կամ ցանկացած բարելավում անխուսափելի է։\n\nՍտուգելի քննարկումը հարցնում է, թե ինչ ծածկագիր է փոխվում, ինչ պայմաններ են ներդրվում, ինչպես է փորձարկվում համատեղելիությունը և ով պետք է թարմացվի: Հանրային հստակեցումը հնարավորություն է տալիս քննարկել, բայց չի փոխարինում թեստավորումը։\n\nՁեր սեփական հանգույցն օգնում է ինքնուրույն ստուգել ցանցի վիճակը: Դրա տեղադրումը չի վերացնում կախվածությունը դրամապանակից, անվտանգ սարքից և տվյալների հասանելիությունից: Ծրագրային ապահովման ընտրությունը պահանջում է իսկության ստուգում և դրա կանոնների ըմբռնում։\n\nԱնվտանգության ի՞նչ ապացույցներ կպահանջեք նախքան կանոն ընդունելը, և ի՞նչ վտանգ կստեղծի այն մերժելը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Core 30.0 — Release notes",
+        "en": "Bitcoin Core 30.0 — Release notes",
+        "uk": "Bitcoin Core 30.0 — Release notes",
+        "kk": "Bitcoin Core 30.0 — Release notes",
+        "uz": "Bitcoin Core 30.0 — Release notes",
+        "es": "Bitcoin Core 30.0 — Release notes",
+        "fr": "Bitcoin Core 30.0 — Release notes",
+        "hy": "Bitcoin Core 30.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/30.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 3 — Updated BIP Process",
+        "en": "BIP 3 — Updated BIP Process",
+        "uk": "BIP 3 — Updated BIP Process",
+        "kk": "BIP 3 — Updated BIP Process",
+        "uz": "BIP 3 — Updated BIP Process",
+        "es": "BIP 3 — Updated BIP Process",
+        "fr": "BIP 3 — Updated BIP Process",
+        "hy": "BIP 3 — Updated BIP Process"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0003.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

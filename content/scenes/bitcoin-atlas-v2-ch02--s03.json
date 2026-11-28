@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch02&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch02:s03",
+  "topic_key": "bitcoin-atlas-v2-ch02",
+  "sort": 3,
+  "title": {
+    "ru": "Механика самостоятельного хранения",
+    "en": "The mechanics of self-custody",
+    "uk": "Механіка самоохорони",
+    "kk": "Өзін-өзі ұстау механикасы",
+    "uz": "Oʻz-oʻzini saqlash mexanikasi",
+    "es": "La mecánica de la autocustodia",
+    "fr": "Les mécanismes de l'autoconservation",
+    "hy": "Ինքնապահպանման մեխանիզմը"
+  },
+  "body": {
+    "ru": "## Механика самостоятельного хранения\n\nСамостоятельное хранение начинается с вопроса, кто может подписать перевод. У обычного некастодиального кошелька ключи находятся у владельца; у кастодиального сервиса перевод зависит от оператора. Название приложения само по себе ничего не гарантирует: нужно проверить конкретный режим хранения.\n\nДля небольших повседневных сумм удобен программный кошелёк. Его ключи доступны на устройстве, подключённом к сети, поэтому вредоносная программа или разблокированный телефон могут поставить деньги под угрозу. Резервную фразу нельзя вводить по ссылке из сообщения поддержки или отправлять другому человеку.\n\nАппаратный подписывающий прибор отделяет ключи от компьютера, но не делает любую операцию безопасной. На его экране нужно проверять получателя, сумму и комиссию. Резервная копия остаётся необходимой: поломка прибора не должна означать потерю доступа.\n\nMultisig распределяет право подписи между несколькими ключами. Это может убрать одну точку отказа, но добавляет требования к резервным копиям и восстановлению. Кроме ключей, обычно нужны параметры кошелька: набор публичных ключей, порядок, порог и тип скрипта. Сначала проверьте восстановление учебного кошелька; усложняйте схему только тогда, когда умеете её обслуживать.\n",
+    "en": "## The mechanics of self-custody\n\nSelf-custody starts with a question: who can sign a payment? In an ordinary non-custodial wallet, the owner holds the keys; with a custodial service, payment depends on the operator. An app's name is not evidence: check the custody model of the particular product and mode you use.\n\nA software wallet is convenient for small everyday amounts. Its keys are available on a connected device, so malware or an unlocked phone can put funds at risk. Never enter a recovery phrase through a support-message link or send it to another person.\n\nA hardware signing device separates keys from the computer but cannot make every operation safe. Check the recipient, amount and fee on its screen. Backups still matter: a broken device must not mean losing access.\n\nMultisig distributes signing authority across several keys. It can remove a single point of failure, while adding recovery requirements. Besides keys, recovery normally needs the wallet configuration: public keys, ordering, threshold and script type. Practise restoring a learning wallet first. Add complexity only when you can maintain it.\n",
+    "uk": "## Механіка самоохорони\n\nСамоохорона починається з питання: хто може підписати платіж? У звичайному гаманці, який не є кастодіальним, власник тримає ключі; з кастодіальною послугою оплата залежить від оператора. Назва програми не є доказом: перевірте модель зберігання конкретного продукту та режим, який ви використовуєте.\n\nПрограмний гаманець зручний для невеликих щоденних сум. Його ключі доступні на підключеному пристрої, тому зловмисне програмне забезпечення або розблокований телефон можуть поставити під загрозу кошти. Ніколи не вводьте фразу для відновлення через посилання на повідомлення служби підтримки та не надсилайте її іншій особі.\n\nПристрій апаратного підпису відокремлює ключі від комп’ютера, але не може зробити кожну операцію безпечною. Перевірте одержувача, суму та комісію на його екрані. Резервне копіювання все ще має значення: зламаний пристрій не означає втрату доступу.\n\nMultisig розподіляє повноваження підпису між кількома ключами. Він може видалити єдину точку відмови, одночасно додаючи вимоги відновлення. Окрім ключів, для відновлення зазвичай потрібна конфігурація гаманця: відкритий ключ, порядок, поріг і тип сценарію. Спочатку потренуйтеся відновити навчальний гаманець. Додавайте складності лише тоді, коли ви зможете це зберегти.",
+    "kk": "## Өзін-өзі ұстау механикасы\n\nӨзін-өзі ұстау сұрақтан басталады: төлемге кім қол қоя алады? Кәдімгі қамаудан тыс әмиянның иесі кілттерді ұстайды; кастодиандық қызметпен төлем операторға байланысты. Қолданбаның атауы дәлел емес: сіз қолданатын белгілі бір өнімнің сақтау үлгісін және режимін тексеріңіз.\n\nБағдарламалық әмиян күнделікті шағын сомаға ыңғайлы. Оның кілттері қосылған құрылғыда қолжетімді, сондықтан зиянды бағдарлама немесе құлпы ашылған телефон қаражатқа қауіп төндіруі мүмкін. Ешқашан қолдау-хабарлама сілтемесі арқылы қалпына келтіру фразасын енгізбеңіз немесе оны басқа адамға жібермеңіз.\n\nАппараттық қол қою құрылғысы кілттерді компьютерден бөледі, бірақ әрбір операцияны қауіпсіз ете алмайды. Оның экранында алушыны, соманы және комиссияны тексеріңіз. Сақтық көшірмелер әлі де маңызды: сынған құрылғы кіру мүмкіндігін жоғалтуды білдірмеуі керек.\n\nMultisig қол қою өкілеттігін бірнеше кілттерге таратады. Ол қалпына келтіру талаптарын қоса отырып, бір сәтсіздік нүктесін жоя алады. Кілттерден басқа, қалпына келтіру әдетте әмиян конфигурациясын қажет етеді: ашық кілттер, тапсырыс беру, шекті мән және сценарий түрі. Алдымен оқу әмиянын қалпына келтіруді үйреніңіз. Күрделілікті тек оны сақтай алатын кезде ғана қосыңыз.",
+    "uz": "## Oʻz-oʻzini saqlash mexanikasi\n\nOʻz-oʻzini himoya qilish savol bilan boshlanadi: kim toʻlovni imzolashi mumkin? Oddiy hibsga olinmagan hamyonda kalitlar egasiga tegishli; saqlash xizmati bilan toʻlov operatorga bogʻliq. Ilova nomi dalil emas: siz foydalanadigan mahsulot va rejimning saqlash modelini tekshiring.\n\nDasturiy taʻminot hamyoni kundalik kichik miqdorlar uchun qulaydir. Uning kalitlari ulangan qurilmada mavjud, shuning uchun zararli dastur yoki qulfdan chiqarilgan telefon mablagʻlarni xavf ostiga qoʻyishi mumkin. Hech qachon qoʻllab-quvvatlash xabari havolasi orqali tiklash iborasini kiritmang yoki uni boshqa shaxsga yubormang.\n\nUskunani imzolash qurilmasi kalitlarni kompyuterdan ajratib turadi, lekin har bir operatsiyani xavfsiz qila olmaydi. Qabul qiluvchini, miqdorni va toʻlovni uning ekranida tekshiring. Zaxira nusxalari hali ham muhim: buzilgan qurilma kirishni yoʻqotishni anglatmasligi kerak.\n\nMultisig imzolash vakolatini bir nechta kalitlarga taqsimlaydi. Qayta tiklash talablarini qoʻshib, bitta nosozlik nuqtasini olib tashlashi mumkin. Kalitlardan tashqari, tiklash odatda hamyon konfiguratsiyasini talab qiladi: ochiq kalitlar, buyurtma, chegara va skript turi. Avval oʻquv hamyonini tiklashni mashq qiling. Murakkablikni faqat uni saqlab qolganingizda qoʻshing.",
+    "es": "## La mecánica de la autocustodia\n\nLa autocustodia comienza con una pregunta: ¿quién puede firmar un pago? En una billetera ordinaria sin custodia, el propietario guarda las llaves; con un servicio de custodia, el pago depende del operador. El nombre de una aplicación no es una prueba: verifique el modelo de custodia del producto en particular y el modo que utiliza.\n\nUna billetera de software es conveniente para pequeñas cantidades diarias. Sus claves están disponibles en un dispositivo conectado, por lo que el malware o un teléfono desbloqueado pueden poner en riesgo los fondos. Nunca ingrese una frase de recuperación a través de un enlace de mensaje de soporte ni se la envíe a otra persona.\n\nUn dispositivo de firma de hardware separa las claves de la computadora, pero no puede hacer que todas las operaciones sean seguras. Consulta el destinatario, importe y tarifa en su pantalla. Las copias de seguridad siguen siendo importantes: un dispositivo averiado no debe significar perder el acceso.\n\nMultisig distribuye la autoridad de firma entre varias claves. Puede eliminar un único punto de falla y al mismo tiempo agregar requisitos de recuperación. Además de las claves, la recuperación normalmente necesita la configuración de la billetera: claves públicas, orden, umbral y tipo de script. Primero practique restaurar una billetera de aprendizaje. Agregue complejidad solo cuando pueda mantenerla.",
+    "fr": "## Les mécanismes de l'autoconservation\n\nL'autoconservation commence par une question : qui peut signer un paiement ? Dans un portefeuille ordinaire non dépositaire, le propriétaire détient les clés ; avec un service de garde, le paiement dépend de l'opérateur. Le nom d'une application ne constitue pas une preuve : vérifiez le modèle de conservation du produit particulier et le mode que vous utilisez.\n\nUn portefeuille logiciel est pratique pour les petites sommes du quotidien. Ses clés sont disponibles sur un appareil connecté, donc un malware ou un téléphone déverrouillé peut mettre les fonds en danger. Ne saisissez jamais de phrase de récupération via un lien de message d'assistance et ne l'envoyez jamais à une autre personne.\n\nUn périphérique de signature matériel sépare les clés de l'ordinateur mais ne peut pas sécuriser chaque opération. Vérifiez le destinataire, le montant et les frais sur son écran. Les sauvegardes sont toujours importantes : un appareil en panne ne doit pas signifier une perte d'accès.\n\nMultisig distribue l'autorité de signature sur plusieurs clés. Il peut supprimer un point de défaillance unique, tout en ajoutant des exigences de récupération. Outre les clés, la récupération nécessite normalement la configuration du portefeuille : clés publiques, ordre, seuil et type de script. Entraînez-vous d’abord à restaurer un portefeuille d’apprentissage. Ajoutez de la complexité uniquement lorsque vous pouvez la maintenir.",
+    "hy": "## Ինքնապահպանման մեխանիզմը\n\nԻնքնապահպանությունը սկսվում է հարցից՝ ո՞վ կարող է ստորագրել վճարումը։ Սովորական ոչ պահառության դրամապանակում սեփականատերը պահում է բանալիները. Պահպանության ծառայության դեպքում վճարումը կախված է օպերատորից: Հավելվածի անունը ապացույց չէ. ստուգեք ձեր օգտագործած կոնկրետ արտադրանքի պահպանման մոդելը և ռեժիմը։\n\nԾրագրային դրամապանակը հարմար է ամենօրյա փոքր գումարների համար: Դրա բանալիները հասանելի են միացված սարքում, ուստի չարամիտ ծրագրերը կամ ապակողպված հեռախոսը կարող են ֆինանսական միջոցները վտանգի ենթարկել: Երբեք մի մուտքագրեք վերականգնման արտահայտություն աջակցության հաղորդագրության հղման միջոցով կամ ուղարկեք այն մեկ այլ անձի։\n\nՍարքավորումների ստորագրման սարքը բաժանում է բանալիները համակարգչից, բայց չի կարող բոլոր գործողությունները անվտանգ դարձնել: Ստուգեք ստացողին, գումարը և վճարը դրա էկրանին: Պահուստավորումը դեռևս կարևոր է. կոտրված սարքը չպետք է նշանակի մուտքի կորուստ։\n\nMultisig-ը բաժանում է ստորագրման հեղինակությունը մի քանի ստեղների վրա: Այն կարող է հեռացնել ձախողման մեկ կետ՝ միաժամանակ ավելացնելով վերականգնման պահանջները: Բացի բանալիներից, վերականգնման համար սովորաբար անհրաժեշտ է դրամապանակի կոնֆիգուրացիա՝ հանրային բանալիներ, պատվերներ, շեմ և սցենարի տեսակ: Սկզբում պրակտիկա վերականգնեք ուսումնական դրամապանակը: Բարդություն ավելացրեք միայն այն դեպքում, երբ կարող եք պահպանել այն։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 174 — PSBT",
+        "en": "BIP 174 — PSBT",
+        "uk": "BIP 174 — PSBT",
+        "kk": "BIP 174 — PSBT",
+        "uz": "BIP 174 — PSBT",
+        "es": "BIP 174 — PSBT",
+        "fr": "BIP 174 — PSBT",
+        "hy": "BIP 174 — PSBT"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

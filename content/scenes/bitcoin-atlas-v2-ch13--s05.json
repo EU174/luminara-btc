@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch13:s05",
+  "topic_key": "bitcoin-atlas-v2-ch13",
+  "sort": 5,
+  "title": {
+    "ru": "Личный план: проверить и сохранить",
+    "en": "A personal plan: verify and preserve",
+    "uk": "Особистий план: перевірити та зберегти",
+    "kk": "Жеке жоспар: тексеру және сақтау",
+    "uz": "Shaxsiy reja: tekshiring va saqlang",
+    "es": "Un plan personal: verificar y preservar",
+    "fr": "Un projet personnel : vérifier et préserver",
+    "hy": "Անձնական պլան՝ ստուգել և պահպանել"
+  },
+  "body": {
+    "ru": "## Личный план: проверить и сохранить\n\nВыберите два действия, которые можете проверить без реальных средств: восстановление учебного кошелька и разбор платёжного запроса. Затем опишите свою рабочую схему хранения без публикации адресов, сумм и секретов.\n\nУбедитесь, что резервная процедура учитывает конфигурацию кошелька, а для сложных протоколов — необходимые данные состояния. Не добавляйте multisig или таймлок только ради сложности: ошибочная схема восстановления сама становится риском.\n\nПеред любым новым сервисом вернитесь к пяти вопросам главы 7. При недоступности оператора у вас должны оставаться понятные действия, а не только обещание поддержки.\n\nВопрос для размышления: какие две зависимости вы уже умеете проверить самостоятельно и какую следующую проверку выполните в безопасной учебной среде? Это и есть практический результат второго курса.\n",
+    "en": "## A personal plan: verify and preserve\n\nChoose two actions you can test without real funds: restoring a practice wallet and examining a payment request. Describe your real custody arrangement without publishing addresses, balances or secrets.\n\nEnsure recovery includes wallet configuration and, for complex protocols, necessary state data. Do not add multisig or a timelock merely for complexity: a mistaken recovery design creates its own risk.\n\nBefore using any new service, return to Chapter 7's five questions. If its operator becomes unavailable, you should retain understandable actions rather than only a support promise.\n\nWhich two dependencies can you already verify independently, and what will you test next in a safe learning environment? That is the second course's practical outcome.\n",
+    "uk": "## Особистий план: перевірити та зберегти\n\nВиберіть дві дії, які ви можете перевірити без реальних коштів: відновлення гаманця для тренування та розгляд платіжного запиту. Опишіть свою справжню опіку без публікації адрес, балансів чи секретів.\n\nПереконайтеся, що відновлення включає конфігурацію гаманця та, для складних протоколів, необхідні дані стану. Не додавайте multisig або блокування часу лише для ускладнення: помилковий дизайн відновлення створює власний ризик.\n\nПерш ніж користуватися будь-якою новою послугою, поверніться до п’яти запитань розділу 7. Якщо його оператор стає недоступним, ви повинні зберегти зрозумілі дії, а не лише обіцянку підтримки.\n\nЯкі дві залежності ви вже можете перевірити незалежно, і що ви будете перевіряти далі в безпечному навчальному середовищі? Це практичний результат другого курсу.",
+    "kk": "## Жеке жоспар: тексеру және сақтау\n\nНақты қаражатсыз сынауға болатын екі әрекетті таңдаңыз: тәжірибелік әмиянды қалпына келтіру және төлем сұрауын тексеру. Мекен-жайларды, теңгерімдерді немесе құпияларды жарияламай, нақты қамқорлық туралы келісіміңізді сипаттаңыз.\n\nҚалпына келтіру әмиян конфигурациясын және күрделі протоколдар үшін қажетті күй деректерін қамтитынына көз жеткізіңіз. Тек күрделілік үшін мультисиг немесе уақыт құлпын қоспаңыз: қате қалпына келтіру дизайны өз тәуекелін тудырады.\n\nКез келген жаңа қызметті пайдаланбас бұрын, 7 тарауының бес сұрағына оралыңыз. Егер оның операторы қолжетімсіз болса, сіз тек қолдау уәдесін емес, түсінікті әрекеттерді сақтауыңыз керек.\n\nҚандай екі тәуелділікті дербес тексере аласыз және қауіпсіз оқу ортасында келесіде нені тексересіз? Бұл екінші курстың практикалық нәтижесі.",
+    "uz": "## Shaxsiy reja: tekshiring va saqlang\n\nHaqiqiy mablagʻlarsiz sinab koʻrishingiz mumkin boʻlgan ikkita harakatni tanlang: amaliyot hamyonini tiklash va toʻlov soʻrovini tekshirish. Manzillar, balanslar yoki sirlarni eʻlon qilmasdan, haqiqiy qamoqqa olish tartibini tasvirlab bering.\n\nQayta tiklash hamyon konfiguratsiyasini va murakkab protokollar uchun zaruriy holat maʻlumotlarini oʻz ichiga olganligiga ishonch hosil qiling. Multisig yoki vaqt blokirovkasini faqat murakkablik uchun qoʻshmang: notoʻgʻri tiklash dizayni oʻz xavfini keltirib chiqaradi.\n\nHar qanday yangi xizmatdan foydalanishdan oldin 7 bobidagi beshta savolga qayting. Agar uning operatori mavjud boʻlmasa, siz faqat qoʻllab-quvvatlash vaʻdasidan koʻra tushunarli harakatlarni bajarishingiz kerak.\n\nQaysi ikkita bogʻliqlikni mustaqil ravishda tekshirishingiz mumkin va xavfsiz oʻquv muhitida keyin nimani sinab koʻrasiz? Bu ikkinchi kursning amaliy natijasidir.",
+    "es": "## Un plan personal: verificar y preservar\n\nElija dos acciones que pueda probar sin fondos reales: restaurar una billetera de práctica y examinar una solicitud de pago. Describe tu acuerdo de custodia real sin publicar direcciones, saldos o secretos.\n\nAsegúrese de que la recuperación incluya la configuración de la billetera y, para protocolos complejos, los datos de estado necesarios. No agregue multifirma o un bloqueo de tiempo simplemente por complejidad: un diseño de recuperación incorrecto crea su propio riesgo.\n\nAntes de utilizar cualquier servicio nuevo, regrese a las cinco preguntas del Capítulo 7. Si su operador deja de estar disponible, debe conservar acciones comprensibles en lugar de limitarse a una promesa de soporte.\n\n¿Qué dos dependencias ya puedes verificar de forma independiente y qué probarás a continuación en un entorno de aprendizaje seguro? Ése es el resultado práctico del segundo curso.",
+    "fr": "## Un projet personnel : vérifier et préserver\n\nChoisissez deux actions que vous pouvez tester sans fonds réels : restaurer un portefeuille d'entraînement et examiner une demande de paiement. Décrivez votre véritable accord de garde sans publier d'adresses, de soldes ou de secrets.\n\nAssurez-vous que la récupération inclut la configuration du portefeuille et, pour les protocoles complexes, les données d'état nécessaires. N'ajoutez pas de multisig ou de timelock simplement pour des raisons de complexité : une conception de récupération erronée crée son propre risque.\n\nAvant d'utiliser un nouveau service, revenez aux cinq questions du chapitre 7. Si son opérateur devient indisponible, vous devez conserver des actions compréhensibles plutôt qu'une simple promesse de support.\n\nQuelles sont les deux dépendances que vous pouvez déjà vérifier indépendamment, et qu'allez-vous tester ensuite dans un environnement d'apprentissage sécurisé ? C'est le résultat pratique du deuxième cours.",
+    "hy": "## Անձնական պլան՝ ստուգել և պահպանել\n\nԸնտրեք երկու գործողություն, որոնք կարող եք փորձարկել առանց իրական միջոցների. վերականգնել պրակտիկայի դրամապանակը և ուսումնասիրել վճարման հայտը: Նկարագրեք ձեր իրական խնամակալության պայմանավորվածությունը՝ առանց հասցեների, մնացորդների կամ գաղտնիքների հրապարակման։\n\nՀամոզվեք, որ վերականգնումը ներառում է դրամապանակի կազմաձևումը և բարդ արձանագրությունների համար՝ անհրաժեշտ վիճակի տվյալները: Մի ավելացրեք multisig կամ timelock զուտ բարդության համար. վերականգնման սխալ դիզայնը ստեղծում է իր ռիսկը։\n\nՆախքան որևէ նոր ծառայություն օգտագործելը, վերադարձեք Գլուխ 7-ի հինգ հարցերին: Եթե դրա օպերատորը դառնում է անհասանելի, դուք պետք է պահպանեք հասկանալի գործողությունները, այլ ոչ միայն աջակցության խոստումը։\n\nՈ՞ր երկու կախվածությունն արդեն կարող եք ստուգել ինքնուրույն, և ի՞նչ եք փորձարկելու հետո անվտանգ ուսումնական միջավայրում: Դա երկրորդ դասընթացի գործնական արդյունքն է։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 360 — Pay-to-Merkle-Root",
+        "en": "BIP 360 — Pay-to-Merkle-Root",
+        "uk": "BIP 360 — Pay-to-Merkle-Root",
+        "kk": "BIP 360 — Pay-to-Merkle-Root",
+        "uz": "BIP 360 — Pay-to-Merkle-Root",
+        "es": "BIP 360 — Pay-to-Merkle-Root",
+        "fr": "BIP 360 — Pay-to-Merkle-Root",
+        "hy": "BIP 360 — Pay-to-Merkle-Root"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

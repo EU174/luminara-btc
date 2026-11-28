@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch13:s03",
+  "topic_key": "bitcoin-atlas-v2-ch13",
+  "sort": 3,
+  "title": {
+    "ru": "Три сценария отказа",
+    "en": "Three failure scenarios",
+    "uk": "Три сценарії невдачі",
+    "kk": "Үш сәтсіздік сценарийі",
+    "uz": "Uchta muvaffaqiyatsizlik stsenariysi",
+    "es": "Tres escenarios de falla",
+    "fr": "Trois scénarios d'échec",
+    "hy": "Երեք ձախողման սցենար"
+  },
+  "body": {
+    "ru": "## Три сценария отказа\n\nВместо прогноза рынка разберём три бытовых сценария.\n\nПервый: телефон потерян. Нужны доступ к резервной копии и понятная инструкция восстановления, которая не раскрывает секреты случайному помощнику.\n\nВторой: сервис недоступен. Нужно заранее знать, есть ли самостоятельный выход, какие данные нужны и как отличить настоящий отказ от фишингового сообщения о «срочном восстановлении».\n\nТретий: комиссия выросла, а платёж срочный. Полезно понимать состояние уже отправленной операции, поддерживаемые способы изменения комиссии и пределы выбранного платёжного протокола.\n\nДля каждого сценария запишите первое безопасное действие. Хороший план не требует вспоминать сложную процедуру в момент стресса и не начинается с передачи резервной фразы постороннему.\n",
+    "en": "## Three failure scenarios\n\nReplace market forecasts with three everyday failure scenarios.\n\nFirst: the phone is lost. You need an accessible backup and a recovery procedure that does not expose secrets to a casual helper.\n\nSecond: a service is unavailable. Know in advance whether independent exit exists, what data it needs and how to distinguish a real failure from an “urgent recovery” phishing message.\n\nThird: fees rise while a payment is urgent. Understand the existing payment's state, supported fee-adjustment methods and your protocol's limits.\n\nWrite the first safe action for each scenario. A good plan does not require recalling a complex procedure under stress or handing a recovery phrase to a stranger.\n",
+    "uk": "## Три сценарії невдачі\n\nЗамініть ринкові прогнози трьома щоденними сценаріями невдачі.\n\nПерше: телефон загубився. Вам потрібна доступна резервна копія та процедура відновлення, яка не розкриває секрети випадковому помічнику.\n\nДруге: послуга недоступна. Дізнайтеся заздалегідь, чи існує незалежний вихід, які дані йому потрібні та як відрізнити реальний збій від фішингового повідомлення «термінового відновлення».\n\nПо-третє: комісії зростають, коли платіж є терміновим. Зрозумійте поточний стан платежу, підтримувані методи коригування комісії та ліміти вашого протоколу.\n\nНапишіть першу безпечну дію для кожного сценарію. Хороший план не вимагає згадувати складну процедуру під час стресу або передати фразу для відновлення незнайомій людині.",
+    "kk": "## Үш сәтсіздік сценарийі\n\nНарық болжамдарын үш күнделікті сәтсіздік сценарийімен ауыстырыңыз.\n\nБірінші: телефон жоғалды. Сізге қолжетімді сақтық көшірме және кездейсоқ көмекшіге құпияларды ашпайтын қалпына келтіру процедурасы қажет.\n\nЕкінші: қызмет қолжетімді емес. Тәуелсіз шығудың бар-жоғын, оған қандай деректер қажет екенін және нақты сәтсіздікті «шұғыл қалпына келтіру» фишингтік хабарламасынан қалай ажыратуға болатынын алдын ала біліңіз.\n\nҮшіншіден: төлем шұғыл болған кезде комиссиялар көтеріледі. Қолданыстағы төлемнің күйін, қолдау көрсетілетін төлемді реттеу әдістерін және хаттаманың шектеулерін түсініңіз.\n\nӘрбір сценарий үшін бірінші қауіпсіз әрекетті жазыңыз. Жақсы жоспар стресс жағдайында күрделі процедураны еске түсіруді немесе бейтаныс адамға қалпына келтіру фразасын беруді қажет етпейді.",
+    "uz": "## Uchta muvaffaqiyatsizlik stsenariysi\n\nBozor prognozlarini uchta kundalik muvaffaqiyatsizlik stsenariysi bilan almashtiring.\n\nBirinchisi: telefon yoʻqolgan. Sizga qulay zaxira nusxasi va tasodifiy yordamchiga sirlarni oshkor qilmaydigan tiklash jarayoni kerak.\n\nIkkinchidan: xizmat mavjud emas. Mustaqil chiqish mavjudligini, unga qanday maʻlumotlar kerakligini va haqiqiy muvaffaqiyatsizlikni \"shoshilinch tiklash\" fishing xabaridan qanday ajratish mumkinligini oldindan bilib oling.\n\nUchinchidan: toʻlov shoshilinch boʻlganda toʻlovlar koʻtariladi. Mavjud toʻlov holati, qoʻllab-quvvatlanadigan toʻlovni sozlash usullari va protokolingiz chegaralarini tushuning.\n\nHar bir stsenariy uchun birinchi xavfsiz harakatni yozing. Yaxshi reja stress ostida murakkab protsedurani esga olishni yoki notanish odamga tiklanish iborasini topshirishni talab qilmaydi.",
+    "es": "## Tres escenarios de falla\n\nReemplace los pronósticos del mercado con tres escenarios de fallas cotidianas.\n\nPrimero: el teléfono se perdió. Necesita una copia de seguridad accesible y un procedimiento de recuperación que no exponga secretos a un ayudante casual.\n\nSegundo: un servicio no está disponible. Sepa de antemano si existe una salida independiente, qué datos necesita y cómo distinguir un fallo real de un mensaje de phishing de “recuperación urgente”.\n\nTercero: las tarifas aumentan mientras el pago es urgente. Comprenda el estado del pago existente, los métodos de ajuste de tarifas admitidos y los límites de su protocolo.\n\nEscribe la primera acción segura para cada escenario. Un buen plan no requiere recordar un procedimiento complejo bajo estrés o entregar una frase de recuperación a un extraño.",
+    "fr": "## Trois scénarios d'échec\n\nRemplacez les prévisions de marché par trois scénarios d'échec quotidiens.\n\nPremièrement : le téléphone est perdu. Vous avez besoin d'une sauvegarde accessible et d'une procédure de récupération qui ne révèle pas de secrets à un assistant occasionnel.\n\nDeuxièmement : un service est indisponible. Sachez à l’avance si une sortie indépendante existe, de quelles données elle a besoin et comment distinguer un échec réel d’un message de phishing de « récupération urgente ».\n\nTroisièmement : les frais augmentent lorsqu'un paiement est urgent. Comprenez l'état du paiement existant, les méthodes d'ajustement des frais prises en charge et les limites de votre protocole.\n\nÉcrivez la première action sûre pour chaque scénario. Un bon plan ne nécessite pas de rappeler une procédure complexe sous le stress ou de transmettre une phrase de récupération à un étranger.",
+    "hy": "## Երեք ձախողման սցենար\n\nՓոխարինեք շուկայի կանխատեսումները երեք ամենօրյա ձախողման սցենարներով։\n\nՆախ՝ հեռախոսը կորել է։ Ձեզ անհրաժեշտ է մատչելի կրկնօրինակում և վերականգնման ընթացակարգ, որը գաղտնիքները չի բացահայտի պատահական օգնականին։\n\nԵրկրորդ. ծառայությունն անհասանելի է: Նախապես իմացեք, արդյոք գոյություն ունի անկախ ելք, ինչ տվյալներ են անհրաժեշտ և ինչպես տարբերել իրական ձախողումը «անհետաձգելի վերականգնման» ֆիշինգի հաղորդագրությունից։\n\nԵրրորդ. վճարները բարձրանում են, մինչդեռ վճարումը հրատապ է: Հասկացեք առկա վճարման վիճակը, աջակցվող վճարների ճշգրտման մեթոդները և ձեր արձանագրության սահմանները։\n\nԳրեք առաջին անվտանգ գործողությունը յուրաքանչյուր սցենարի համար: Լավ պլանը չի պահանջում հիշել բարդ պրոցեդուրան սթրեսի ժամանակ կամ վերականգնողական արտահայտություն փոխանցել անծանոթին։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 360 — Pay-to-Merkle-Root",
+        "en": "BIP 360 — Pay-to-Merkle-Root",
+        "uk": "BIP 360 — Pay-to-Merkle-Root",
+        "kk": "BIP 360 — Pay-to-Merkle-Root",
+        "uz": "BIP 360 — Pay-to-Merkle-Root",
+        "es": "BIP 360 — Pay-to-Merkle-Root",
+        "fr": "BIP 360 — Pay-to-Merkle-Root",
+        "hy": "BIP 360 — Pay-to-Merkle-Root"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

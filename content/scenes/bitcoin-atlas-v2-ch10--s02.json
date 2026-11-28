@@ -1,0 +1,103 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch10:s02",
+  "topic_key": "bitcoin-atlas-v2-ch10",
+  "sort": 2,
+  "title": {
+    "ru": "Передача состояния и операторы",
+    "en": "State transfer and operators",
+    "uk": "Стан передачі та оператори",
+    "kk": "Мемлекеттік трансферт және операторлар",
+    "uz": "Davlat transferi va operatorlari",
+    "es": "Transferencia de estado y operadores.",
+    "fr": "Transfert d'état et opérateurs",
+    "hy": "Պետական փոխանցում և օպերատորներ"
+  },
+  "body": {
+    "ru": "## Передача состояния и операторы\n\nНекоторые платёжные системы ускоряют переводы, передавая право на существующий выход, а не создавая новый перевод в основной сети на каждом шаге. Это направление связано со стейтчейнами; Spark — один из проектов, использующих родственные идеи.\n\nПротокол нужно читать вместе с моделью операторов. Кто участвует в подписи, какие старые состояния перестают быть действительными и что произойдёт при сговоре прежнего владельца с оператором? Для разных конструкций ответы различаются.\n\nИнтеграция с Lightning не устраняет эти вопросы. Она описывает возможность платежа между системами, но не делает модель хранения одной системы тождественной другой.\n\nДля обучения сравните два пути возврата: обычный через интерфейс и аварийный при отказе сервиса. Не считайте наличие кнопки «вывести» доказательством независимого выхода.\n",
+    "en": "## State transfer and operators\n\nSome payment systems transfer authority over an existing output rather than create a new base-chain transaction for every payment. This direction is related to statechains; Spark uses related ideas.\n\nRead the protocol alongside its operator model. Who participates in signing, how are previous states superseded, and what happens if a former owner colludes with an operator? Answers differ between designs.\n\nLightning integration does not remove these questions. It describes payment interoperability, not identical custody models.\n\nCompare the routine interface withdrawal with the emergency path when the service fails. A “withdraw” button alone is not evidence of independent exit.\n",
+    "uk": "## Стан передачі та оператори\n\nДеякі платіжні системи передають повноваження на наявний вихід, а не створюють нову транзакцію базового ланцюга для кожного платежу. Цей напрямок пов'язаний з державними ланцюгами; Spark використовує пов’язані ідеї.\n\nПрочитайте протокол разом із його моделлю оператора. Хто бере участь у підписанні, як скасовується попередній стан і що відбувається, якщо колишній власник вступає в змову з оператором? Відповіді відрізняються між дизайнами.\n\nІнтеграція Lightning не знімає цих питань. Він описує сумісність платежів, а не ідентичні моделі зберігання.\n\nПорівняйте звичайне відкликання інтерфейсу з аварійним шляхом у разі збою служби. Сама по собі кнопка «вивести» не є доказом самостійного виходу.",
+    "kk": "## Мемлекеттік трансферт және операторлар\n\nКейбір төлем жүйелері әрбір төлем үшін жаңа базалық тізбек транзакциясын жасаудың орнына бұрыннан бар өнім бойынша өкілеттіктерді береді. Бұл бағыт штаттық тізбектерге қатысты; Spark байланысты идеяларды пайдаланады.\n\nПротоколды оның оператор үлгісімен бірге оқыңыз. Қол қоюға кім қатысады, бұрынғы күйлер қалай ауыстырылады және бұрынғы иеленуші оператормен келісім жасаса не болады? Жауаптар дизайн бойынша әртүрлі.\n\nНайзағай интеграциясы бұл сұрақтарды жоймайды. Ол бірдей сақтау үлгілерін емес, төлемнің өзара әрекеттесуін сипаттайды.\n\nҚызмет істемей қалған кезде, әдеттегі интерфейсті алып тастауды төтенше жолмен салыстырыңыз. Жалғыз «алып тастау» түймесі тәуелсіз шығудың дәлелі емес.",
+    "uz": "## Davlat transferi va operatorlari\n\nBaʻzi toʻlov tizimlari har bir toʻlov uchun yangi tayanch zanjirli tranzaksiya yaratish oʻrniga, mavjud mahsulot ustidan vakolatlarni oʻtkazadi. Bu yoʻnalish davlat zanjirlari bilan bogʻliq; Spark tegishli fikrlardan foydalanadi.\n\nProtokolni operator modeli bilan birga oʻqing. Imzolashda kim ishtirok etadi, avvalgi holatlar qanday almashtiriladi va agar sobiq egasi operator bilan til biriktirsa nima boʻladi? Javoblar dizaynlar orasida farq qiladi.\n\nLightning integratsiyasi bu savollarni olib tashlamaydi. U bir xil saqlash modellarini emas, balki toʻlovning oʻzaro muvofiqligini tavsiflaydi.\n\nXizmat ishlamay qolganda, odatiy interfeysni olib tashlashni favqulodda yoʻl bilan solishtiring. Faqatgina \"olib tashlash\" tugmasi mustaqil chiqishning dalili emas.",
+    "es": "## Transferencia de estado y operadores.\n\nAlgunos sistemas de pago transfieren autoridad sobre una producción existente en lugar de crear una nueva transacción de cadena base para cada pago. Esta dirección está relacionada con las cadenas estatales; Spark utiliza ideas relacionadas.\n\nLea el protocolo junto con su modelo de operador. ¿Quién participa en la firma, cómo se reemplazan los estados anteriores y qué sucede si un antiguo propietario se confabula con un operador? Las respuestas difieren entre los diseños.\n\nLa integración Lightning no elimina estas preguntas. Describe la interoperabilidad de pagos, no modelos de custodia idénticos.\n\nCompare la retirada de interfaz de rutina con la ruta de emergencia cuando falla el servicio. Un botón de “retirada” por sí solo no es prueba de una salida independiente.",
+    "fr": "## Transfert d'état et opérateurs\n\nCertains systèmes de paiement transfèrent l'autorité sur un résultat existant plutôt que de créer une nouvelle transaction de chaîne de base pour chaque paiement. Cette direction est liée aux chaînes d’état ; Spark utilise des idées connexes.\n\nLisez le protocole ainsi que son modèle d'opérateur. Qui participe à la signature, comment les États précédents sont-ils remplacés et que se passe-t-il si un ancien propriétaire s'entend avec un opérateur ? Les réponses diffèrent selon les modèles.\n\nL'intégration Lightning ne supprime pas ces questions. Il décrit l’interopérabilité des paiements, et non des modèles de conservation identiques.\n\nComparez le retrait de routine de l'interface avec le chemin d'urgence en cas de panne du service. Un bouton « retirer » à lui seul ne constitue pas une preuve d’une sortie indépendante.",
+    "hy": "## Պետական փոխանցում և օպերատորներ\n\nՈրոշ վճարային համակարգեր փոխանցում են իշխանությունը գոյություն ունեցող արդյունքի վրա, այլ ոչ թե յուրաքանչյուր վճարման համար նոր բազային շղթայական գործարք ստեղծելու փոխարեն: Այս ուղղությունը կապված է պետական շղթաների հետ. Spark-ն օգտագործում է հարակից գաղափարներ։\n\nԿարդացեք արձանագրությունը օպերատորի մոդելի հետ մեկտեղ: Ո՞վ է մասնակցում ստորագրմանը, ինչպե՞ս են փոխարինվում նախկին պետությունները, և ի՞նչ է տեղի ունենում, եթե նախկին սեփականատերը պայմանավորվում է օպերատորի հետ: Պատասխանները տարբերվում են դիզայնի միջև։\n\nLightning ինտեգրումը չի հեռացնում այս հարցերը: Այն նկարագրում է վճարումների փոխգործունակությունը, այլ ոչ թե պահառության նույնական մոդելները։\n\nՀամեմատեք սովորական միջերեսի դուրսբերումը արտակարգ իրավիճակների ուղու հետ, երբ ծառայությունը ձախողվում է: Միայն «հանում» կոճակը անկախ ելքի վկայություն չէ։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Statechains",
+        "en": "Bitcoin Optech — Statechains",
+        "uk": "Bitcoin Optech — Statechains",
+        "kk": "Bitcoin Optech — Statechains",
+        "uz": "Bitcoin Optech — Statechains",
+        "es": "Bitcoin Optech — Statechains",
+        "fr": "Bitcoin Optech — Statechains",
+        "hy": "Bitcoin Optech — Statechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/statechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Cashu — NUT specifications",
+        "en": "Cashu — NUT specifications",
+        "uk": "Cashu — NUT specifications",
+        "kk": "Cashu — NUT specifications",
+        "uz": "Cashu — NUT specifications",
+        "es": "Cashu — NUT specifications",
+        "fr": "Cashu — NUT specifications",
+        "hy": "Cashu — NUT specifications"
+      },
+      "url": "https://cashubtc.github.io/nuts/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Fedimint — Official documentation",
+        "en": "Fedimint — Official documentation",
+        "uk": "Fedimint — Official documentation",
+        "kk": "Fedimint — Official documentation",
+        "uz": "Fedimint — Official documentation",
+        "es": "Fedimint — Official documentation",
+        "fr": "Fedimint — Official documentation",
+        "hy": "Fedimint — Official documentation"
+      },
+      "url": "https://fedimint.org/users/intro",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BOLT 11 — Payment encoding",
+        "en": "BOLT 11 — Payment encoding",
+        "uk": "BOLT 11 — Payment encoding",
+        "kk": "BOLT 11 — Payment encoding",
+        "uz": "BOLT 11 — Payment encoding",
+        "es": "BOLT 11 — Payment encoding",
+        "fr": "BOLT 11 — Payment encoding",
+        "hy": "BOLT 11 — Payment encoding"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/11-payment-encoding.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

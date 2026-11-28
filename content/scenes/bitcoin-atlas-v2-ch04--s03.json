@@ -1,0 +1,89 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch04&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch04:s03",
+  "topic_key": "bitcoin-atlas-v2-ch04",
+  "sort": 3,
+  "title": {
+    "ru": "Экономика майнинга под нагрузкой",
+    "en": "Mining economics under pressure",
+    "uk": "Економіка видобутку під тиском",
+    "kk": "Тау-кен экономикасы қысым астында",
+    "uz": "Konchilik iqtisodiyoti bosim ostida",
+    "es": "Economía minera bajo presión",
+    "fr": "L’économie minière sous pression",
+    "hy": "Հանքարդյունաբերությունը ճնշման տակ"
+  },
+  "body": {
+    "ru": "## Экономика майнинга под нагрузкой\n\nПосле халвинга 2024 года субсидия за блок составляет 3,125 BTC. Доход майнера зависит также от комиссий, цены BTC, доли вычислительной мощности и условий его работы. Изменение одной величины не даёт точного прогноза прибыли.\n\nВ отчёте CoinShares за первый квартал 2026 года описан хешпрайс около 28–30 долларов за PH/s в сутки к началу марта. В том же отчёте пик сложности 155,97 T привязан к корректировке 29 октября. Это датированный отраслевой снимок и оценка автора, а не текущая котировка и не одинаковая себестоимость для всех.\n\nКогда выручка снижается, часть операторов может отключать менее эффективные устройства или продавать накопленные монеты. Для другой компании решающими могут оказаться долг, цена электроэнергии и договорённости о поставках.\n\nВывод курса — читать единицы измерения, дату и методику. Значение хешпрайса без периода или стоимость оборудования без цены энергии недостаточны для сравнения майнеров.\n",
+    "en": "## Mining economics under pressure\n\nFollowing the 2024 halving, the block subsidy is 3.125 BTC. Miner revenue also depends on fees, BTC price, hashing share and operating conditions. One variable alone cannot predict profit.\n\nCoinShares' Q1 2026 report describes hashprice around $28–30 per PH/s per day by early March. It dates a difficulty peak of 155.97 T to the October 29 adjustment. This is a dated industry snapshot and its author's analysis, not a live quote or a universal production cost.\n\nWhen revenue falls, some operators may switch off less efficient machines or sell accumulated coins. Debt, electricity prices and supply agreements can dominate another company's position.\n\nRead units, dates and methodology. Hashprice without a period, or hardware cost without energy prices, is insufficient for comparing miners.\n",
+    "uk": "## Економіка видобутку під тиском\n\nПісля халвінгу 2024 блокова субсидія становить 3.125 BTC. Дохід майнера також залежить від комісій, ціни BTC, частки хешування та умов роботи. Одна лише змінна не може передбачити прибуток.\n\nCoinShares' Q1 2026 звіт описує хеш-ціну близько $28–30 за PH/s на день до початку березня. Він датує пік складності 155.97 T жовтневим коригуванням 29. Це застарілий огляд галузі та аналіз її автора, а не цитата в реальному часі чи універсальна вартість виробництва.\n\nКоли дохід падає, деякі оператори можуть вимикати менш ефективні машини або продавати накопичені монети. Заборгованість, ціни на електроенергію та угоди про постачання можуть домінувати над позицією іншої компанії.\n\nПрочитайте одиниці, дати та методологію. Хеш-прайс без періоду або вартість обладнання без цін на енергію недостатні для порівняння майнерів.",
+    "kk": "## Тау-кен экономикасы қысым астында\n\n2024 екі еселенгеннен кейін блокты субсидиялау 3.125 BTC құрайды. Шахтер табысы сонымен қатар алымдарға, BTC бағасына, хэшинг үлесіне және жұмыс шарттарына байланысты. Бір ғана айнымалы пайданы болжай алмайды.\n\nCoinShares' 1-тоқсан 2026 есебінде наурыз айының басына қарай тәулігіне PH/с үшін $28–30 хэш бағасы сипатталған. Ол 155.97 T қиындықтың шыңы 29 қазан айындағы түзетуге дейін белгіленеді. Бұл нақты баға белгілеу немесе әмбебап өндіріс құны емес, мерзімі өткен салалық сурет және оның авторлық талдауы.\n\nТабыс төмендеген кезде кейбір операторлар тиімділігі төмен машиналарды өшіруі немесе жинақталған тиындарды сатуы мүмкін. Қарыз, электр қуатының бағасы және жеткізу келісімдері басқа компанияның позициясында үстемдік етуі мүмкін.\n\nБөлімдерді, күндерді және әдістемені оқу. Мерзімі жоқ хэш бағасы немесе энергия бағасынсыз аппараттық құрал құны кеншілерді салыстыру үшін жеткіліксіз.",
+    "uz": "## Konchilik iqtisodiyoti bosim ostida\n\n2024 yarmidan keyin blok subsidiyasi 3.125 BTC ni tashkil qiladi. Miner daromadi, shuningdek, toʻlovlar, BTC narxi, xeshing ulushi va ish sharoitlariga bogʻliq. Bitta oʻzgaruvchining oʻzi foydani bashorat qila olmaydi.\n\nCoinSharesʻ 1-chorak 2026 hisobotida mart oyi boshigacha kuniga PH/s uchun $28–30 atrofida xeshprits tasvirlangan. U 155.97 T qiyinchilik choʻqqisini 29 oktabrgacha moslashtiradi. Bu jonli taklif yoki universal ishlab chiqarish narxi emas, balki sanoatning sanasi va muallifning tahlili.\n\nDaromad pasayganda, baʻzi operatorlar kamroq samarali mashinalarni oʻchirishi yoki toʻplangan tangalarni sotishi mumkin. Qarz, elektr energiyasi narxlari va etkazib berish shartnomalari boshqa kompaniyaning pozitsiyasida ustunlik qilishi mumkin.\n\nBirliklar, sanalar va metodologiyani oʻqing. Davrsiz hashprice yoki energiya narxisiz apparat narxi konchilarni taqqoslash uchun etarli emas.",
+    "es": "## Economía minera bajo presión\n\nTras la reducción a la mitad de 2024, el subsidio en bloque es 3.125 BTC. Los ingresos de los mineros también dependen de las tarifas, el precio de BTC, la participación de hashing y las condiciones operativas. Una variable por sí sola no puede predecir las ganancias.\n\nEl informe 2026 del primer trimestre (Q1) de CoinShares describe un precio de hash de alrededor de $28–30 por PH/s por día a principios de marzo. Data un pico de dificultad de 155.97 T con el ajuste de octubre de 29. Esta es una instantánea anticuada de la industria y el análisis de su autor, no una cotización real ni un costo de producción universal.\n\nCuando los ingresos caen, algunos operadores pueden apagar máquinas menos eficientes o vender las monedas acumuladas. La deuda, los precios de la electricidad y los acuerdos de suministro pueden dominar la posición de otra empresa.\n\nLeer unidades, fechas y metodología. El precio del hash sin un punto, o el costo del hardware sin los precios de la energía, es insuficiente para comparar a los mineros.",
+    "fr": "## L’économie minière sous pression\n\nSuite à la réduction de moitié de 2024, la subvention globale est de 3.125 BTC. Les revenus des mineurs dépendent également des frais, du prix BTC, de la part de hachage et des conditions d'exploitation. Une seule variable ne peut pas prédire le profit.\n\nLe rapport CoinShares' Q1 2026 décrit le prix de hachage autour de 28–30 par PH/s et par jour début mars. Il date un pic de difficulté de 155.97 T à l'ajustement du 29 d'octobre. Il s'agit d'un instantané daté de l'industrie et de l'analyse de son auteur, et non d'un devis en direct ou d'un coût de production universel.\n\nLorsque les revenus diminuent, certains opérateurs peuvent éteindre les machines moins efficaces ou vendre les pièces accumulées. La dette, les prix de l'électricité et les accords d'approvisionnement peuvent dominer la position d'une autre entreprise.\n\nLire les unités, les dates et la méthodologie. Le prix de hachage sans période, ou le coût du matériel sans prix de l'énergie, sont insuffisants pour comparer les mineurs.",
+    "hy": "## Հանքարդյունաբերությունը ճնշման տակ\n\n2024 կիսով չափ կրճատումից հետո բլոկային սուբսիդիան կազմում է 3.125 BTC: Հանքագործի եկամուտը կախված է նաև վճարներից, BTC գնից, հեշինգի մասնաբաժնից և գործառնական պայմաններից: Միայն մեկ փոփոխական չի կարող կանխատեսել շահույթը։\n\nCoinShares' Q1 2026 հաշվետվությունը նկարագրում է հեշ գինը մոտ $28–30 օրական PH/վ-ի համար մարտի սկզբին: Այն թվագրվում է 155.97 T-ի դժվարության գագաթնակետին մինչև հոկտեմբերի 29 ճշգրտումը: Սա թվագրված արդյունաբերության լուսանկար է և դրա հեղինակի վերլուծությունը, այլ ոչ թե ուղիղ գնանշում կամ արտադրության համընդհանուր արժեք։\n\nԵրբ եկամուտը նվազում է, որոշ օպերատորներ կարող են անջատել ավելի քիչ արդյունավետ մեքենաներ կամ վաճառել կուտակված մետաղադրամներ: Պարտքը, էլեկտրաէներգիայի գները և մատակարարման պայմանագրերը կարող են գերակշռել մեկ այլ ընկերության դիրքում։\n\nԿարդացեք միավորները, ամսաթվերը և մեթոդաբանությունը: Hashprin առանց ժամկետի, կամ ապարատային արժեքը առանց էներգիայի գների, անբավարար են հանքագործներին համեմատելու համար։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Mining",
+        "en": "Bitcoin Developer Guide — Mining",
+        "uk": "Bitcoin Developer Guide — Mining",
+        "kk": "Bitcoin Developer Guide — Mining",
+        "uz": "Bitcoin Developer Guide — Mining",
+        "es": "Bitcoin Developer Guide — Mining",
+        "fr": "Bitcoin Developer Guide — Mining",
+        "hy": "Bitcoin Developer Guide — Mining"
+      },
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core 31.0 — Release notes",
+        "en": "Bitcoin Core 31.0 — Release notes",
+        "uk": "Bitcoin Core 31.0 — Release notes",
+        "kk": "Bitcoin Core 31.0 — Release notes",
+        "uz": "Bitcoin Core 31.0 — Release notes",
+        "es": "Bitcoin Core 31.0 — Release notes",
+        "fr": "Bitcoin Core 31.0 — Release notes",
+        "hy": "Bitcoin Core 31.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/31.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "en": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "uk": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "kk": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "uz": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "es": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "fr": "CoinShares — Bitcoin Mining Report Q1 2026",
+        "hy": "CoinShares — Bitcoin Mining Report Q1 2026"
+      },
+      "url": "https://coinshares.com/fi-en/insights/research-data/bitcoin-mining-report-q1-2026/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "en": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "uk": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "kk": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "uz": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "es": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "fr": "Bitcoin Core v31.0 — GetBlockSubsidy",
+        "hy": "Bitcoin Core v31.0 — GetBlockSubsidy"
+      },
+      "url": "https://github.com/bitcoin/bitcoin/blob/v31.0/src/validation.cpp",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

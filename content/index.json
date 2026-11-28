@@ -1,9 +1,9 @@
 {
   "status": "EDUCATIONAL_CONTENT_SNAPSHOT",
-  "basis": "Accepted manifest v9 CMS snapshot of 13 November 2026, reused unchanged by hosted v2.15: 40 exact BTC versions and display projection; no CMS identifiers, credentials or account data.",
+  "basis": "63 Foundations scenes from the accepted v2.15 snapshot, 11 Bitcoin Atlas chapters with the reviewed Russian and Armenian edition, and 65 Bitcoin Infrastructure scenes. Both Bitcoin courses were checked against hosted v2.16 and use the v10 release titles.",
   "license": "CC-BY-SA-4.0",
   "licenseScope": "Luminara-owned contributions;third-party exceptions retained",
-  "grantScenes": 74,
+  "grantScenes": 139,
   "aiScenesOutsideGrant": 53,
   "scenes": [
     {
@@ -375,6 +375,331 @@
       "ck": "web30:5",
       "file": "scenes/web30--5.json",
       "url": "https://luminarabtc.academy/atlas#/scene?c=web30&g=foundations&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch01--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch01&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch01--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch01&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch01--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch01&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch01--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch01&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch01:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch01--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch01&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch02--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch02&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch02--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch02&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch02--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch02&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch02--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch02&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch02:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch02--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch02&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch03--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch03&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch03--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch03&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch03--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch03&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch03--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch03&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch03:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch03--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch03&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch04--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch04&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch04--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch04&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch04--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch04&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch04--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch04&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch04:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch04--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch04&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch05--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch05--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch05--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch05--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch05:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch05--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch06--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch06&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch06--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch06&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch06--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch06&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch06--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch06&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch06:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch06--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch06&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch07--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch07--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch07--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch07--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch07:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch07--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch08--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch08--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch08--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch08--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch08:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch08--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch09--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch09--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch09--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch09--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch09:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch09--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch10--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch10--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch10--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch10--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch10:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch10--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch11--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch11--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch11--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch11--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch11:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch11--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch12--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch12--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch12--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch12--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch12:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch12--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=5"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s01",
+      "file": "scenes/bitcoin-atlas-v2-ch13--s01.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=1"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s02",
+      "file": "scenes/bitcoin-atlas-v2-ch13--s02.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=2"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s03",
+      "file": "scenes/bitcoin-atlas-v2-ch13--s03.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=3"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s04",
+      "file": "scenes/bitcoin-atlas-v2-ch13--s04.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=4"
+    },
+    {
+      "ck": "bitcoin-atlas-v2-ch13:s05",
+      "file": "scenes/bitcoin-atlas-v2-ch13--s05.json",
+      "url": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch13&g=ecosystems&s=5"
     }
   ]
 }

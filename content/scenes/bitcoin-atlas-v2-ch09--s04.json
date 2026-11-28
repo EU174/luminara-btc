@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch09:s04",
+  "topic_key": "bitcoin-atlas-v2-ch09",
+  "sort": 4,
+  "title": {
+    "ru": "Демонстрация и работающая система",
+    "en": "A demonstration and an operating system",
+    "uk": "Демонстрація та операційна система",
+    "kk": "Демонстрация және операциялық жүйе",
+    "uz": "Namoyish va operatsion tizim",
+    "es": "Una demostración y un sistema operativo",
+    "fr": "Une démonstration et un système d'exploitation",
+    "hy": "Ցուցադրում և օպերացիոն համակարգ"
+  },
+  "body": {
+    "ru": "## Демонстрация и работающая система\n\nПубликация статьи, открытый код, тестовая сеть и продукт с реальными BTC — разные стадии. Успешный тест подтверждает конкретный сценарий, но не доказывает устойчивость ко всем атакам или возможность обслужить массовый выход.\n\nДля каждого заявления сохраните дату и версию. Спросите, доступны ли воспроизводимые тесты, независимый разбор кода и описание известных ограничений. Аудит снижает неопределённость в проверенном объёме, но не является гарантией возврата денег.\n\nУчиться удобно на testnet или signet, если выбранный инструмент их поддерживает. У этих сетей свои адреса и учебные монеты. Не отправляйте реальные BTC на адрес из инструкции для тестовой среды и не вводите рабочую резервную фразу в экспериментальную сборку.\n",
+    "en": "## A demonstration and an operating system\n\nA paper, open source repository, test network and product holding real BTC are different stages. A successful test demonstrates a particular scenario, not resistance to every attack or capacity for a mass exit.\n\nRecord the date and version of each claim. Look for reproducible tests, independent code review and known limitations. An audit reduces uncertainty within its scope; it is not a repayment guarantee.\n\nUse testnet or signet for learning when the tool supports them. They have their own addresses and practice coins. Never send real BTC to an address in a test-environment tutorial or enter a real recovery phrase into an experimental build.\n",
+    "uk": "## Демонстрація та операційна система\n\nПапір, сховище з відкритим вихідним кодом, тестова мережа та продукт, що містить справжній BTC, — це різні етапи. Успішний тест демонструє певний сценарій, а не стійкість до кожної атаки чи здатність до масового виходу.\n\nЗапишіть дату та версію кожної претензії. Шукайте відтворювані тести, незалежну перевірку коду та відомі обмеження. Аудит зменшує невизначеність у своїй сфері; це не гарантія повернення.\n\nВикористовуйте testnet або signet для навчання, якщо інструмент їх підтримує. Вони мають власні адреси і практикують монети. Ніколи не надсилайте справжній BTC на адресу, зазначену в посібнику з тестового середовища, і не вводьте справжню фразу відновлення в експериментальну збірку.",
+    "kk": "## Демонстрация және операциялық жүйе\n\nҚағаз, ашық бастапқы репозиторий, сынақ желісі және нақты BTC өнім холдингі әртүрлі кезеңдер. Сәтті сынақ әрбір шабуылға немесе жаппай шығу мүмкіндігіне қарсы тұруды емес, белгілі бір сценарийді көрсетеді.\n\nӘрбір шағымның күні мен нұсқасын жазып алыңыз. Қайталанатын сынақтарды, тәуелсіз кодты шолуды және белгілі шектеулерді іздеңіз. Аудит өз ауқымындағы белгісіздікті азайтады; бұл өтеу кепілдігі емес.\n\nҚұрал оларға қолдау көрсетсе, үйрену үшін testnet немесе signet пайдаланыңыз. Олардың өз мекен-жайлары және монеталары бар. Ешқашан нақты BTC сынақ ортасындағы оқулықтағы мекенжайға жібермеңіз немесе тәжірибелік құрастыруға нақты қалпына келтіру фразасын енгізбеңіз.",
+    "uz": "## Namoyish va operatsion tizim\n\nQogʻoz, ochiq manba ombori, test tarmogʻi va haqiqiy BTC mahsulot xoldingi turli bosqichlardir. Muvaffaqiyatli sinov har bir hujumga qarshilik yoki ommaviy chiqish imkoniyatini emas, balki maʻlum bir stsenariyni namoyish etadi.\n\nHar bir daʻvoning sanasi va versiyasini yozib oling. Qayta tiklanadigan testlarni, mustaqil kodni koʻrib chiqishni va maʻlum cheklovlarni qidiring. Audit oʻz doirasidagi noaniqlikni kamaytiradi; bu toʻlov kafolati emas.\n\nAsbob ularni qoʻllab-quvvatlasa, oʻrganish uchun testnet yoki signet foydalaning. Ularning oʻz manzillari va amaliyot tangalari bor. Hech qachon haqiqiy BTC ni sinov muhiti qoʻllanmasidagi manzilga yubormang yoki eksperimental tuzilishga haqiqiy tiklash iborasini kiritmang.",
+    "es": "## Una demostración y un sistema operativo\n\nUn documento, un repositorio de código abierto, una red de prueba y un producto con un BTC real son etapas diferentes. Una prueba exitosa demuestra un escenario particular, no la resistencia a cada ataque o la capacidad para una salida masiva.\n\nRegistre la fecha y la versión de cada reclamo. Busque pruebas reproducibles, revisión de código independiente y limitaciones conocidas. Una auditoría reduce la incertidumbre dentro de su alcance; no es una garantía de pago.\n\nUtilice testnet o signet para saber cuándo la herramienta los admite. Tienen sus propias direcciones y practican monedas. Nunca envíe BTC real a una dirección en un tutorial de entorno de prueba ni ingrese una frase de recuperación real en una compilación experimental.",
+    "fr": "## Une démonstration et un système d'exploitation\n\nUn papier, un référentiel open source, un réseau de test et un produit contenant le vrai BTC sont différentes étapes. Un test réussi démontre un scénario particulier, et non une résistance à chaque attaque ou une capacité de sortie massive.\n\nEnregistrez la date et la version de chaque réclamation. Recherchez des tests reproductibles, une révision indépendante du code et des limitations connues. Un audit réduit l'incertitude dans son champ d'application ; ce n'est pas une garantie de remboursement.\n\nUtilisez testnet ou signet pour apprendre lorsque l'outil les prend en charge. Ils ont leurs propres adresses et pratiquent les pièces. N'envoyez jamais de vrai BTC à une adresse dans un didacticiel d'environnement de test et n'entrez jamais une vraie phrase de récupération dans une version expérimentale.",
+    "hy": "## Ցուցադրում և օպերացիոն համակարգ\n\nԹուղթը, բաց կոդով պահոցը, փորձարկման ցանցը և իրական BTC պահող արտադրանքը տարբեր փուլեր են: Հաջող փորձարկումը ցույց է տալիս որոշակի սցենար, այլ ոչ թե դիմադրություն յուրաքանչյուր հարձակման կամ զանգվածային ելքի հնարավորությունների։\n\nԳրանցեք յուրաքանչյուր պահանջի ամսաթիվը և տարբերակը: Փնտրեք վերարտադրելի թեստեր, անկախ կոդի վերանայում և հայտնի սահմանափակումներ: Աուդիտը նվազեցնում է անորոշությունը իր շրջանակում. դա մարման երաշխիք չէ։\n\nՍովորելու համար օգտագործեք թեստային ցանց կամ նշան, երբ գործիքն աջակցում է դրանք: Նրանք ունեն իրենց սեփական հասցեները և զբաղվում են մետաղադրամներով: Երբեք մի ուղարկեք իրական BTC հասցեին թեստային միջավայրի ձեռնարկում կամ մուտքագրեք իրական վերականգնման արտահայտություն փորձարարական կառուցվածքում։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "BitVM2 — Permissionless verification on Bitcoin",
+        "en": "BitVM2 — Permissionless verification on Bitcoin",
+        "uk": "BitVM2 — Permissionless verification on Bitcoin",
+        "kk": "BitVM2 — Permissionless verification on Bitcoin",
+        "uz": "BitVM2 — Permissionless verification on Bitcoin",
+        "es": "BitVM2 — Permissionless verification on Bitcoin",
+        "fr": "BitVM2 — Permissionless verification on Bitcoin",
+        "hy": "BitVM2 — Permissionless verification on Bitcoin"
+      },
+      "url": "https://bitvm.org/bitvm2",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "en": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "kk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uz": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "es": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "fr": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "hy": "BitVM2 — Bridging Bitcoin to Second Layers"
+      },
+      "url": "https://bitvm.org/bitvm_bridge.pdf",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch09&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch09:s02",
+  "topic_key": "bitcoin-atlas-v2-ch09",
+  "sort": 2,
+  "title": {
+    "ru": "Что означает «один честный участник»",
+    "en": "What “one honest participant” means",
+    "uk": "Що означає «один чесний учасник».",
+    "kk": "«Бір адал қатысушы» нені білдіреді",
+    "uz": "“Bitta halol ishtirokchi” nimani anglatadi",
+    "es": "¿Qué significa “un participante honesto”?",
+    "fr": "Que signifie « un participant honnête »",
+    "hy": "Ինչ է նշանակում «մեկ ազնիվ մասնակից»։"
+  },
+  "body": {
+    "ru": "## Что означает «один честный участник»\n\nУсловие «достаточно одного честного участника» всегда нужно дочитать до конца. Кто может оспаривать результат? Должен ли этот участник присутствовать при подготовке? Какие данные, время и средства нужны ему для спора?\n\nВ BitVM2 разрешённое протоколом оспаривание отличается от обязанностей заранее определённых операторов моста. Поэтому безопасность проверки вычисления и доступность вывода — два отдельных утверждения. Не переносите свойства одной части конструкции на весь продукт.\n\nДля проверки сервиса найдите описание именно его версии моста. Изучите список ролей и предположения об их честности. Если документация не позволяет ответить, кто обеспечивает возврат при отказе операторов, это незакрытый вопрос, даже если доказательство вычисления математически корректно.\n",
+    "en": "## What “one honest participant” means\n\nAlways finish reading the phrase “one honest participant is enough.” Who may challenge? Must that participant be present at setup? What data, time and funds do they need for a dispute?\n\nIn BitVM2, the ability to challenge assertions differs from the responsibilities of predefined bridge operators. Computational verification and withdrawal availability are separate claims. Do not transfer one component's properties to the entire product.\n\nFind documentation for the particular bridge version. List its roles and honesty assumptions. If it cannot explain who ensures return when operators fail, that question remains open even if the computation proof is mathematically correct.\n",
+    "uk": "## Що означає «один чесний учасник».\n\nЗавжди дочитайте фразу «достатньо одного чесного учасника». Хто може кинути виклик? Чи повинен цей учасник бути присутнім під час налаштування? Які дані, час і кошти їм потрібні для диспуту?\n\nУ BitVM2 здатність оскаржувати твердження відрізняється від обов’язків попередньо визначених операторів мосту. Обчислювальна перевірка та доступність зняття є окремими вимогами. Не переносьте властивості одного компонента на весь продукт.\n\nЗнайдіть документацію для конкретної версії мосту. Перелічіть його ролі та припущення щодо чесності. Якщо він не може пояснити, хто забезпечує повернення, коли оператори виходять з ладу, це питання залишається відкритим, навіть якщо підтвердження обчислення є математично правильним.",
+    "kk": "## «Бір адал қатысушы» нені білдіреді\n\nӘрқашан «бір адал қатысушы жеткілікті» деген сөйлемді оқуды аяқтаңыз. Кім қарсыласуы мүмкін? Орнату кезінде бұл қатысушы болуы керек пе? Дау үшін оларға қандай деректер, уақыт және қаражат қажет?\n\nBitVM2-де бекітулерге қарсы шығу мүмкіндігі алдын ала анықталған көпір операторларының міндеттерінен ерекшеленеді. Есептік тексеру және қайтарып алу мүмкіндігі бөлек шағымдар болып табылады. Бір компоненттің қасиеттерін бүкіл өнімге бермеңіз.\n\nАрнайы көпір нұсқасы үшін құжаттаманы табыңыз. Оның рөлдері мен адалдық болжамдарын көрсетіңіз. Операторлар сәтсіз болғанда қайтаруды кім қамтамасыз ететінін түсіндіре алмаса, есептеу дәлелі математикалық тұрғыдан дұрыс болса да, бұл сұрақ ашық қалады.",
+    "uz": "## “Bitta halol ishtirokchi” nimani anglatadi\n\nHar doim \"bitta halol ishtirokchi kifoya qiladi\" iborasini oʻqib chiqing. Kim daʻvo qilishi mumkin? Ushbu ishtirokchi sozlashda boʻlishi kerakmi? Bahs uchun ularga qanday maʻlumotlar, vaqt va mablagʻ kerak?\n\nBitVM2 da daʻvolarga eʻtiroz bildirish qobiliyati oldindan belgilangan koʻprik operatorlarining masʻuliyatidan farq qiladi. Hisob-kitoblarni tekshirish va pul olish imkoniyati alohida daʻvolardir. Bir komponentning xususiyatlarini butun mahsulotga oʻtkazmang.\n\nMuayyan koʻprik versiyasi uchun hujjatlarni toping. Uning rollari va halollik taxminlarini sanab oʻting. Agar operatorlar muvaffaqiyatsizlikka uchraganida qaytishni kim taʻminlashini tushuntirib bera olmasa, hisoblash isboti matematik jihatdan toʻgʻri boʻlsa ham, bu savol ochiq qoladi.",
+    "es": "## ¿Qué significa “un participante honesto”?\n\nTermine siempre de leer la frase “un participante honesto es suficiente”. ¿Quién puede desafiar? ¿Ese participante debe estar presente en la instalación? ¿Qué datos, tiempo y fondos necesitan para una disputa?\n\nEn BitVM2, la capacidad de cuestionar afirmaciones difiere de las responsabilidades de los operadores de puentes predefinidos. La verificación computacional y la disponibilidad de retiro son afirmaciones separadas. No transfiera las propiedades de un componente a todo el producto.\n\nEncuentre documentación para la versión del puente en particular. Enumere sus funciones y supuestos de honestidad. Si no puede explicar quién garantiza el retorno cuando los operadores fallan, esa pregunta permanece abierta incluso si la prueba del cálculo es matemáticamente correcta.",
+    "fr": "## Que signifie « un participant honnête »\n\nFinissez toujours de lire la phrase « un participant honnête suffit ». Qui peut contester ? Ce participant doit-il être présent lors de l’installation ? De quelles données, de quel temps et de quels fonds ont-ils besoin en cas de litige ?\n\nDans BitVM2, la capacité de contester les assertions diffère des responsabilités des opérateurs de pont prédéfinis. La vérification informatique et la disponibilité des retraits sont des revendications distinctes. Ne transférez pas les propriétés d'un composant à l'ensemble du produit.\n\nRecherchez la documentation pour la version de pont particulière. Énumérez ses rôles et ses hypothèses d’honnêteté. S’il ne peut pas expliquer qui assure le retour lorsque les opérateurs échouent, cette question reste ouverte même si la preuve du calcul est mathématiquement correcte.",
+    "hy": "## Ինչ է նշանակում «մեկ ազնիվ մասնակից»։\n\nՄիշտ ավարտեք «մեկ ազնիվ մասնակիցը բավական է» արտահայտությունը: Ո՞վ կարող է մարտահրավեր նետել: Պե՞տք է այդ մասնակիցը ներկա լինի տեղադրմանը: Ի՞նչ տվյալներ, ժամանակ և միջոցներ են անհրաժեշտ նրանց վեճի համար։\n\nBitVM2-ում պնդումները վիճարկելու ունակությունը տարբերվում է կամուրջների նախապես սահմանված օպերատորների պարտականություններից: Հաշվարկային ստուգումը և դուրսբերման առկայությունը առանձին պահանջներ են: Մի բաղադրիչի հատկությունները մի փոխանցեք ամբողջ արտադրանքին։\n\nԳտեք փաստաթղթեր կոնկրետ կամրջի տարբերակի համար: Թվարկեք դրա դերերը և ազնվության ենթադրությունները: Եթե այն չի կարող բացատրել, թե ով է ապահովում վերադարձը, երբ օպերատորները ձախողվում են, այդ հարցը մնում է բաց, նույնիսկ եթե հաշվարկային ապացույցը մաթեմատիկորեն ճիշտ է։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "BitVM2 — Permissionless verification on Bitcoin",
+        "en": "BitVM2 — Permissionless verification on Bitcoin",
+        "uk": "BitVM2 — Permissionless verification on Bitcoin",
+        "kk": "BitVM2 — Permissionless verification on Bitcoin",
+        "uz": "BitVM2 — Permissionless verification on Bitcoin",
+        "es": "BitVM2 — Permissionless verification on Bitcoin",
+        "fr": "BitVM2 — Permissionless verification on Bitcoin",
+        "hy": "BitVM2 — Permissionless verification on Bitcoin"
+      },
+      "url": "https://bitvm.org/bitvm2",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "en": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "kk": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "uz": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "es": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "fr": "BitVM2 — Bridging Bitcoin to Second Layers",
+        "hy": "BitVM2 — Bridging Bitcoin to Second Layers"
+      },
+      "url": "https://bitvm.org/bitvm_bridge.pdf",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

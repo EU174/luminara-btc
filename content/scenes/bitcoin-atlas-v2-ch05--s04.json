@@ -1,0 +1,89 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch05:s04",
+  "topic_key": "bitcoin-atlas-v2-ch05",
+  "sort": 4,
+  "title": {
+    "ru": "Ковенанты: предложения и ограничения",
+    "en": "Covenants: proposals and constraints",
+    "uk": "Угоди: пропозиції та обмеження",
+    "kk": "Пакт: ұсыныстар мен шектеулер",
+    "uz": "Kelishuvlar: takliflar va cheklovlar",
+    "es": "Pactos: propuestas y limitaciones",
+    "fr": "Covenants : propositions et contraintes",
+    "hy": "Ուխտեր. առաջարկներ և սահմանափակումներ"
+  },
+  "body": {
+    "ru": "## Ковенанты: предложения и ограничения\n\nBitcoin-скрипт уже умеет проверять подписи и некоторые временные условия. Ковенанты расширяли бы способы ограничить дальнейшее расходование выхода, например заранее задать форму следующей транзакции. Разные предложения делают это по-разному.\n\nBIP-119 описывает OP_CHECKTEMPLATEVERIFY; в проверенном документе его статус — Draft. BIP-347 описывает OP_CAT в Tapscript и имеет статус Complete. Complete означает состояние спецификации, а не доказательство активации операции в Bitcoin.\n\nПредлагаемые применения включают хранилища и более эффективные офчейн-конструкции. Их безопасность зависит от самой схемы и условий восстановления. Нельзя обещать, что добавление одного opcode автоматически решит кражу ключей или масштабирование.\n\nПеред использованием новой возможности нужно отдельно проверить поддержку в программном обеспечении и правилах сети. Статья о клиенте с окном сигнализации не равна согласованному обновлению всех участников.\n",
+    "en": "## Covenants: proposals and constraints\n\nBitcoin Script already checks signatures and some time conditions. Covenants would extend restrictions on subsequent spending, for example by committing to a next transaction's shape. Proposals differ in how they do this.\n\nBIP-119 describes OP_CHECKTEMPLATEVERIFY and has status Draft in the checked document. BIP-347 describes OP_CAT in Tapscript and has status Complete. Complete describes specification status, not proof that the operation has activated on Bitcoin.\n\nProposed uses include vaults and more efficient off-chain constructions. Their security depends on the arrangement and recovery conditions. One added opcode does not automatically solve key theft or scaling.\n\nCheck software support and network rules separately before using a new capability. A client announcing a signalling window is not an agreed network-wide upgrade.\n",
+    "uk": "## Угоди: пропозиції та обмеження\n\nBitcoin Script вже перевіряє підписи та деякі умови часу. Угоди розширять обмеження на наступні витрати, наприклад, шляхом зобов’язання щодо форми наступної транзакції. Пропозиції відрізняються тим, як вони це роблять.\n\nBIP-119 описує OP_CHECKTEMPLATEVERIFY і має статус Draft у перевіреному документі. BIP-347 описує OP_CAT в Tapscript і має статус Complete. Complete описує статус специфікації, а не доказ того, що операція активована на Bitcoin.\n\nПропоновані варіанти використання включають сховища та більш ефективні конструкції поза мережею. Їх безпека залежить від розташування та умов відновлення. Один доданий код операції не вирішує автоматично крадіжку ключа або масштабування.\n\nПеревірте підтримку програмного забезпечення та правила мережі окремо перед використанням нової можливості. Клієнт, який оголошує вікно сигналізації, не є узгодженим оновленням у всій мережі.",
+    "kk": "## Пакт: ұсыныстар мен шектеулер\n\nBitcoin Script қолтаңбаларды және кейбір уақыт шарттарын тексеріп жатыр. Келісімшарттар келесі шығыстарға шектеулерді кеңейтеді, мысалы, келесі транзакция пішінін бекіту арқылы. Ұсыныстар мұны қалай жасауына байланысты ерекшеленеді.\n\nBIP-119 OP_CHECKTEMPLATEVERIFY сипаттайды және тексерілген құжатта Draft күйіне ие. BIP-347 Tapscript бағдарламасында OP_CAT сипаттайды және Complete күйіне ие. Complete спецификация күйін сипаттайды, Bitcoin параметрінде операция белсендірілгенін дәлелдемейді.\n\nҰсынылған пайдаланулар қоймалар мен одан да тиімді тізбектен тыс конструкцияларды қамтиды. Олардың қауіпсіздігі орналастыру мен қалпына келтіру шарттарына байланысты. Бір қосылған операция коды кілттерді ұрлауды немесе масштабтауды автоматты түрде шешпейді.\n\nЖаңа мүмкіндікті пайдаланбас бұрын бағдарламалық құралды қолдау мен желі ережелерін бөлек тексеріңіз. Сигнал беру терезесін жариялайтын клиент желі бойынша келісілген жаңарту болып табылмайды.",
+    "uz": "## Kelishuvlar: takliflar va cheklovlar\n\nBitcoin Script allaqachon imzolarni va baʻzi vaqt shartlarini tekshiradi. Shartnomalar, masalan, keyingi tranzaksiya shaklini belgilash orqali keyingi xarajatlarga nisbatan cheklovlarni kengaytiradi. Takliflar buni qanday qilishlari bilan farqlanadi.\n\nBIP-119 OP_CHECKTEMPLATEVERIFY ni tavsiflaydi va tekshirilgan hujjatda Draft holatiga ega. BIP-347 Tapscriptda OP_CAT ni tavsiflaydi va Complete holatiga ega. Complete spetsifikatsiya holatini tavsiflaydi, Bitcoin da operatsiya faollashtirilganligini tasdiqlovchi dalil emas.\n\nTavsiya etilgan foydalanishga omborlar va yanada samarali zanjirli konstruktsiyalar kiradi. Ularning xavfsizligi tartibga solish va tiklash shartlariga bogʻliq. Bitta qoʻshilgan opkod kalitlarni oʻgʻirlash yoki oʻlchovni avtomatik ravishda hal qilmaydi.\n\nYangi imkoniyatdan foydalanishdan oldin dasturiy taʻminotni qoʻllab-quvvatlash va tarmoq qoidalarini alohida tekshiring. Signal oynasini eʻlon qiladigan mijoz tarmoq boʻylab kelishilgan yangilanish emas.",
+    "es": "## Pactos: propuestas y limitaciones\n\nBitcoin Script ya verifica firmas y algunas condiciones de tiempo. Los pactos ampliarían las restricciones al gasto posterior, por ejemplo comprometiéndose a la forma de la próxima transacción. Las propuestas difieren en cómo lo hacen.\n\nBIP-119 describe OP_CHECKTEMPLATEVERIFY y tiene el estado Draft en el documento verificado. BIP-347 describe OP_CAT en Tapscript y tiene el estado Complete. Complete describe el estado de la especificación, no prueba de que la operación se haya activado en Bitcoin.\n\nLos usos propuestos incluyen bóvedas y construcciones fuera de cadena más eficientes. Su seguridad depende del arreglo y de las condiciones de recuperación. Un código de operación agregado no resuelve automáticamente el robo o escalado de claves.\n\nVerifique el soporte de software y las reglas de red por separado antes de utilizar una nueva capacidad. Un cliente que anuncia una ventana de señalización no es una actualización acordada en toda la red.",
+    "fr": "## Covenants : propositions et contraintes\n\nBitcoin Script vérifie déjà les signatures et certaines conditions de temps. Les clauses étendraient les restrictions sur les dépenses ultérieures, par exemple en s'engageant sur la forme d'une prochaine transaction. Les propositions diffèrent dans la manière dont elles procèdent.\n\nBIP-119 décrit OP_CHECKTEMPLATEVERIFY et a le statut Draft dans le document vérifié. BIP-347 décrit OP_CAT dans Tapscript et a le statut Complete. Complete décrit l'état de la spécification, et non la preuve que l'opération a été activée sur Bitcoin.\n\nLes utilisations proposées incluent des coffres-forts et des constructions hors chaîne plus efficaces. Leur sécurité dépend de l'aménagement et des conditions de récupération. Un opcode ajouté ne résout pas automatiquement le vol ou la mise à l'échelle des clés.\n\nVérifiez séparément la prise en charge logicielle et les règles réseau avant d’utiliser une nouvelle fonctionnalité. Un client annonçant une fenêtre de signalisation ne constitue pas une mise à niveau convenue à l’échelle du réseau.",
+    "hy": "## Ուխտեր. առաջարկներ և սահմանափակումներ\n\nBitcoin Script արդեն ստուգում է ստորագրությունները և որոշ ժամանակային պայմաններ: Ուխտերը կընդլայնեն հետագա ծախսերի սահմանափակումները, օրինակ՝ հաջորդ գործարքի ձևին հավատարիմ մնալով: Առաջարկները տարբերվում են նրանով, թե ինչպես են դա անում։\n\nBIP-119-ը նկարագրում է OP_CHECKTEMPLATEVERIFY-ը և ստուգված փաստաթղթում ունի Draft կարգավիճակ: BIP-347-ը նկարագրում է OP_CAT-ը Tapscript-ում և ունի Complete կարգավիճակ: Complete-ը նկարագրում է սպեցիֆիկացիայի կարգավիճակը, այլ ոչ թե ապացույց, որ գործողությունն ակտիվացել է Bitcoin-ում։\n\nԱռաջարկվող օգտագործումը ներառում է պահոցներ և ավելի արդյունավետ շղթայից դուրս շինություններ: Նրանց անվտանգությունը կախված է պայմանավորվածությունից և վերականգնման պայմաններից: Մեկ ավելացված օպկոդը ավտոմատ կերպով չի լուծում բանալիների գողությունը կամ մասշտաբը։\n\nԱռանձին ստուգեք ծրագրային ապահովման աջակցությունը և ցանցի կանոնները՝ նախքան նոր հնարավորություն օգտագործելը: Հաճախորդը, որը հայտարարում է ազդանշանային պատուհան, համաձայնեցված թարմացում չէ ամբողջ ցանցում։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Core 30.0 — Release notes",
+        "en": "Bitcoin Core 30.0 — Release notes",
+        "uk": "Bitcoin Core 30.0 — Release notes",
+        "kk": "Bitcoin Core 30.0 — Release notes",
+        "uz": "Bitcoin Core 30.0 — Release notes",
+        "es": "Bitcoin Core 30.0 — Release notes",
+        "fr": "Bitcoin Core 30.0 — Release notes",
+        "hy": "Bitcoin Core 30.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/30.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 347 — OP_CAT in Tapscript",
+        "en": "BIP 347 — OP_CAT in Tapscript",
+        "uk": "BIP 347 — OP_CAT in Tapscript",
+        "kk": "BIP 347 — OP_CAT in Tapscript",
+        "uz": "BIP 347 — OP_CAT in Tapscript",
+        "es": "BIP 347 — OP_CAT in Tapscript",
+        "fr": "BIP 347 — OP_CAT in Tapscript",
+        "hy": "BIP 347 — OP_CAT in Tapscript"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0347.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=5",
+  "ck": "bitcoin-atlas-v2-ch07:s05",
+  "topic_key": "bitcoin-atlas-v2-ch07",
+  "sort": 5,
+  "title": {
+    "ru": "Как провести свою проверку",
+    "en": "How to conduct your own check",
+    "uk": "Як провести власну перевірку",
+    "kk": "Өз тексеруіңізді қалай жүргізуге болады",
+    "uz": "Oʻz tekshiruvingizni qanday oʻtkazish kerak",
+    "es": "Cómo realizar su propio control",
+    "fr": "Comment effectuer votre propre contrôle",
+    "hy": "Ինչպես անցկացնել ձեր սեփական ստուգումը"
+  },
+  "body": {
+    "ru": "## Как провести свою проверку\n\nВозьмите один сервис, которым уже пользуетесь, и заполните карточку из пяти вопросов. Сначала описывайте обычную операцию, затем отказ: оператор исчез, доступ к приложению потерян, комиссия в основной сети выросла.\n\nОтделяйте безопасность от доступности. Протокол может препятствовать краже, но временно не позволять получить деньги. И наоборот, быстрый вывод через посредника может требовать доверия, которого нет в медленном аварийном выходе.\n\nПроверьте, сохраняются ли необходимые данные вне устройства. Публичный адрес не всегда заменяет резервную копию состояния канала, а резервная фраза не описывает автоматически все условия сложного кошелька.\n\nВ следующих главах применим этот подход к сайдчейнам, оспариваемым вычислениям и платёжным протоколам. Вопрос для размышления: какое условие выхода вы способны проверить сами, а какое пока принимаете со слов разработчиков?\n",
+    "en": "## How to conduct your own check\n\nChoose one service you already use and complete a five-question record. Describe normal operation first, then a failure: the operator disappears, access to the app is lost, or base-chain fees rise.\n\nSeparate safety from availability. A protocol can prevent theft yet temporarily prevent withdrawal. Conversely, a fast intermediary-assisted withdrawal can require trust that a slower emergency exit does not.\n\nCheck that necessary data survives device loss. A public address is not always a substitute for a channel backup, and a seed phrase does not automatically describe every condition in a complex wallet.\n\nThe next chapters apply this approach to sidechains, disputed computation and payment protocols. Which exit condition can you verify yourself, and which are you currently accepting on the developers' word?\n",
+    "uk": "## Як провести власну перевірку\n\nВиберіть одну послугу, якою ви вже користуєтесь, і заповніть запис із п’яти питань. Спочатку опишіть нормальну роботу, а потім збій: зникає оператор, втрачається доступ до програми або підвищується плата за базову мережу.\n\nВідокремте безпеку від доступності. Протокол може запобігти крадіжці, але тимчасово запобігти вилученню. І навпаки, швидке вилучення за допомогою посередника може вимагати довіри, а повільніший аварійний вихід — ні.\n\nПереконайтеся, що необхідні дані збереглися після втрати пристрою. Публічна адреса не завжди замінює резервне копіювання каналу, а початкова фраза не описує автоматично всі умови складного гаманця.\n\nУ наступних розділах цей підхід застосовується до бічних ланцюгів, спірних обчислень і платіжних протоколів. Яку умову виходу ви можете перевірити самостійно, а яку погоджуєтеся з розробниками?",
+    "kk": "## Өз тексеруіңізді қалай жүргізуге болады\n\nБұрыннан пайдаланып жүрген бір қызметті таңдап, бес сұрақтан тұратын жазбаны толтырыңыз. Алдымен қалыпты жұмысты, содан кейін сәтсіздікті сипаттаңыз: оператор жоғалады, қолданбаға қолжетімділік жоғалады немесе базалық тізбек төлемдері көтеріледі.\n\nҚауіпсіздікті қол жетімділіктен бөліңіз. Протокол ұрлықтың алдын алады, бірақ уақытша қайтарып алуды болдырмайды. Керісінше, делдалдың көмегімен жылдам шығу үшін баяу төтенше жағдайдан шығу сенімсіз болуы мүмкін.\n\nҚажетті деректер құрылғының жоғалуынан аман қалғанын тексеріңіз. Жалпыға ортақ адрес әрқашан арнаның сақтық көшірмесін алмастыра бермейді және негізгі сөйлем күрделі әмияндағы әрбір жағдайды автоматты түрде сипаттамайды.\n\nКелесі тараулар бұл тәсілді бүйірлік тізбектерге, даулы есептеулерге және төлем хаттамаларына қолданады. Сіз қандай шығу шартын өзіңізді тексере аласыз және әзірлеушілердің сөзі бойынша қайсысын қабылдайсыз?",
+    "uz": "## Oʻz tekshiruvingizni qanday oʻtkazish kerak\n\nSiz allaqachon foydalanayotgan bitta xizmatni tanlang va beshta savoldan iborat yozuvni toʻldiring. Avval normal ishlashni, keyin nosozlikni tasvirlab bering: operator yoʻqoladi, ilovaga kirish yoʻqoladi yoki asosiy zanjir toʻlovlari koʻtariladi.\n\nXavfsizlikni mavjudligidan ajrating. Protokol oʻgʻirlikning oldini oladi, ammo vaqtincha olib qoʻyishning oldini oladi. Aksincha, vositachi yordami bilan tez olib qoʻyish ishonchni talab qilishi mumkin, ammo favqulodda vaziyatdan chiqish sekinroq boʻlmaydi.\n\nKerakli maʻlumotlar qurilma yoʻqolishidan omon qolganligini tekshiring. Ommaviy manzil har doim ham kanalning zaxira nusxasini oʻrnini bosa olmaydi va urug ʻiborasi murakkab hamyondagi har bir holatni avtomatik ravishda tasvirlamaydi.\n\nKeyingi boblarda ushbu yondashuv yon zanjirlar, bahsli hisoblash va toʻlov protokollariga nisbatan qoʻllaniladi. Qaysi chiqish shartini oʻzingiz tekshirishingiz mumkin va hozirda ishlab chiquvchilarning soʻzlariga koʻra qaysi birini qabul qilyapsiz?",
+    "es": "## Cómo realizar su propio control\n\nElija un servicio que ya utilice y complete un registro de cinco preguntas. Describa primero el funcionamiento normal y luego una falla: el operador desaparece, se pierde el acceso a la aplicación o aumentan las tarifas de la cadena base.\n\nSepare la seguridad de la disponibilidad. Un protocolo puede prevenir el robo y al mismo tiempo impedir temporalmente el retiro. Por el contrario, una retirada rápida asistida por un intermediario puede requerir una confianza que una salida de emergencia más lenta no requiere.\n\nVerifique que los datos necesarios sobrevivan a la pérdida del dispositivo. Una dirección pública no siempre sustituye a una copia de seguridad de un canal, y una frase inicial no describe automáticamente todas las condiciones en una billetera compleja.\n\nLos siguientes capítulos aplican este enfoque a cadenas laterales, protocolos de pago y computación en disputa. ¿Qué condición de salida puede verificar usted mismo y cuál está aceptando actualmente según la palabra de los desarrolladores?",
+    "fr": "## Comment effectuer votre propre contrôle\n\nChoisissez un service que vous utilisez déjà et remplissez un formulaire de cinq questions. Décrivez d'abord le fonctionnement normal, puis une panne : l'opérateur disparaît, l'accès à l'application est perdu ou les frais de base de la chaîne augmentent.\n\nSéparez la sécurité de la disponibilité. Un protocole peut empêcher le vol mais empêcher temporairement le retrait. À l’inverse, un retrait rapide assisté par un intermédiaire peut exiger une confiance qu’une sortie de secours plus lente n’exige pas.\n\nVérifiez que les données nécessaires survivent à la perte de l'appareil. Une adresse publique ne remplace pas toujours une sauvegarde de canal, et une phrase de départ ne décrit pas automatiquement toutes les conditions d'un portefeuille complexe.\n\nLes chapitres suivants appliquent cette approche aux sidechains, aux protocoles de calcul et de paiement contestés. Quelle condition de sortie pouvez-vous vérifier vous-même et laquelle acceptez-vous actuellement sur parole des développeurs ?",
+    "hy": "## Ինչպես անցկացնել ձեր սեփական ստուգումը\n\nԸնտրեք մեկ ծառայություն, որն արդեն օգտագործում եք և լրացրեք հինգ հարցից բաղկացած գրառումը: Սկզբում նկարագրեք նորմալ աշխատանքը, այնուհետև ձախողումը. օպերատորն անհետանում է, հավելվածի հասանելիությունը կորցնում է կամ բազային շղթայի վճարները բարձրանում են։\n\nԱռանձնացնել անվտանգությունը հասանելիությունից: Արձանագրությունը կարող է կանխել գողությունը, սակայն ժամանակավորապես կանխել դուրսբերումը: Ընդհակառակը, միջնորդի օգնությամբ արագ դուրսբերումը կարող է պահանջել վստահություն, որը չի պահանջում ավելի դանդաղ վթարային ելքը։\n\nՍտուգեք, որ անհրաժեշտ տվյալները պահպանում են սարքի կորուստը: Հանրային հասցեն միշտ չէ, որ փոխարինում է ալիքի կրկնօրինակին, և սկզբնական արտահայտությունը ինքնաբերաբար չի նկարագրում բարդ դրամապանակի բոլոր պայմանները։\n\nՀաջորդ գլուխները կիրառում են այս մոտեցումը կողմնակի շղթաների, վիճելի հաշվարկների և վճարման արձանագրությունների նկատմամբ: Ելքի ո՞ր պայմանը կարող եք ինքներդ ստուգել, և ո՞րն եք ներկայումս ընդունում մշակողների խոսքի վրա։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch05&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch05:s02",
+  "topic_key": "bitcoin-atlas-v2-ch05",
+  "sort": 2,
+  "title": {
+    "ru": "OP_RETURN: политика и консенсус",
+    "en": "OP_RETURN: policy and consensus",
+    "uk": "OP_RETURN: політика та консенсус",
+    "kk": "OP_RETURN: саясат және консенсус",
+    "uz": "OP_RETURN: siyosat va konsensus",
+    "es": "OP_RETURN: política y consenso",
+    "fr": "OP_RETURN : politique et consensus",
+    "hy": "OP_RETURN՝ քաղաքականություն և կոնսենսուս"
+  },
+  "body": {
+    "ru": "## OP_RETURN: политика и консенсус\n\nOP_RETURN делает соответствующий выход непригодным для расходования и позволяет включать в скрипт данные. Это не отдельное разрешение менять правила выпуска BTC.\n\nВ release notes Bitcoin Core 30.0 указано увеличение параметра datacarriersize до 100 000 по умолчанию и возможность нескольких таких выходов в стандартной транзакции. Для возврата к прежнему значению настройки указан datacarriersize=83. Смешивать 80 байт полезных данных и размер скрипта в одном сравнении было бы неточно.\n\nЭто изменение политики ретрансляции и построения блока, а не новое правило консенсуса. Объём транзакции и блока по-прежнему имеет другие ограничения. Пользователь не может выводить допустимость блока только из того, примет ли его транзакцию чужой мемпул.\n\nРазные операторы могут выбирать разные политики. Для оценки конкретного узла нужны его версия и настройки; доля доступных узлов в одном наблюдении не равна доле всех пользователей или вычислительной мощности.\n",
+    "en": "## OP_RETURN: policy and consensus\n\nOP_RETURN makes its output unspendable and allows data in the script. It does not grant separate permission to change BTC issuance rules.\n\nBitcoin Core 30.0 release notes increase the default datacarriersize setting to 100,000 and permit several such outputs in a standard transaction. They specify datacarriersize=83 to restore the earlier setting. Comparing an 80-byte payload directly with script size would be imprecise.\n\nThis changes relay and block-template policy, not consensus. Other transaction and block limits still apply. Whether a remote mempool accepts a transaction does not alone establish block validity.\n\nOperators can choose different policies. Assess a particular node using its version and settings; a share of reachable nodes is not a share of all users or hashing power.\n",
+    "uk": "## OP_RETURN: політика та консенсус\n\nOP_RETURN робить свій вихід невитраченим і дозволяє дані в сценарії. Він не надає окремого дозволу на зміну правил видачі BTC.\n\nBitcoin Core 30.0 примітки до випуску збільшують налаштування datacarriersize за замовчуванням до 100,000 і дозволяють кілька таких виходів у стандартній транзакції. Вони вказують datacarriersize=83, щоб відновити попередні налаштування. Порівнювати корисне навантаження розміром 80 байт безпосередньо з розміром сценарію було б неточно.\n\nЦе змінює політику ретрансляції та блокування шаблонів, а не консенсус. Інші обмеження на транзакції та блокування все ще застосовуються. Те, чи приймає віддалений мемпул транзакцію, не визначає дійсність блоку.\n\nОператори можуть вибрати різні політики. Оцінити певний вузол, використовуючи його версію та налаштування; частка доступних вузлів не є часткою всіх користувачів або потужністю хешування.",
+    "kk": "## OP_RETURN: саясат және консенсус\n\nOP_RETURN оның шығысын шығынсыз етеді және сценарийдегі деректерге мүмкіндік береді. Ол BTC шығару ережелерін өзгертуге бөлек рұқсат бермейді.\n\nBitcoin Core 30.0 шығарылым жазбалары әдепкі datacarriersize параметрін 100,000 дейін арттырады және стандартты транзакцияда осындай бірнеше шығыстарға рұқсат береді. Олар бұрынғы параметрді қалпына келтіру үшін datacarriersize=83 көрсетеді. 80-байт пайдалы жүктемені тікелей сценарий өлшемімен салыстыру дәл емес болар еді.\n\nБұл консенсусты емес, реле және блок-үлгі саясатын өзгертеді. Басқа транзакция және блок шектеулері әлі де қолданылады. Қашықтағы мемпул транзакцияны қабылдай ма, тек блоктың жарамдылығын белгілемейді.\n\nОператорлар әртүрлі саясаттарды таңдай алады. Нұсқасы мен параметрлері арқылы белгілі бір түйінді бағалаңыз; қол жетімді түйіндердің үлесі барлық пайдаланушылардың үлесі немесе хэшинг күші емес.",
+    "uz": "## OP_RETURN: siyosat va konsensus\n\nOP_RETURN uning chiqishini sarflab boʻlmaydigan qiladi va skriptdagi maʻlumotlarga ruxsat beradi. U BTC chiqarish qoidalarini oʻzgartirish uchun alohida ruxsat bermaydi.\n\nBitcoin Core 30.0 chiqarish eslatmalari standart datacarriersize sozlamasini 100,000 ga oshiradi va standart tranzaksiyada bir nechta shunday chiqishlarga ruxsat beradi. Ular oldingi sozlamani tiklash uchun datacarriersize=83 ni belgilaydi. 80-baytli foydali yukni toʻgʻridan-toʻgʻri skript hajmi bilan solishtirish aniq boʻlmaydi.\n\nBu konsensusni emas, balki relay va blok-shablon siyosatini oʻzgartiradi. Boshqa tranzaksiya va blokirovka cheklovlari hali ham amal qiladi. Masofaviy mempul tranzaksiyani qabul qiladimi yoki yoʻqmi, faqat blokning haqiqiyligini belgilamaydi.\n\nOperatorlar turli xil siyosatlarni tanlashlari mumkin. Muayyan tugunni uning versiyasi va sozlamalari yordamida baholang; erishish mumkin boʻlgan tugunlarning ulushi barcha foydalanuvchilarning ulushi yoki xesh quvvati emas.",
+    "es": "## OP_RETURN: política y consenso\n\nOP_RETURN hace que su salida sea inutilizable y permite datos en el script. No otorga permiso por separado para cambiar las reglas de emisión de BTC.\n\nLas notas de la versión Bitcoin Core 30.0 aumentan la configuración predeterminada de datacarriersize a 100,000 y permiten varias salidas de este tipo en una transacción estándar. Especifican datacarriersize=83 para restaurar la configuración anterior. Comparar una carga útil de bytes 80 directamente con el tamaño del script sería impreciso.\n\nEsto cambia la política de retransmisión y plantilla de bloque, no el consenso. Aún se aplican otros límites de transacciones y bloqueos. El hecho de que un mempool remoto acepte una transacción no establece por sí solo la validez del bloque.\n\nLos operadores pueden elegir diferentes políticas. Evaluar un nodo en particular usando su versión y configuración; una proporción de nodos accesibles no es una proporción de todos los usuarios o del poder de hash.",
+    "fr": "## OP_RETURN : politique et consensus\n\nOP_RETURN rend sa sortie inutile et autorise les données dans le script. Il n'accorde pas d'autorisation distincte pour modifier les règles d'émission BTC.\n\nLes notes de version Bitcoin Core 30.0 augmentent le paramètre par défaut datacarriersize à 100,000 et autorisent plusieurs sorties de ce type dans une transaction standard. Ils spécifient datacarriersize=83 pour restaurer le paramètre précédent. Comparer une charge utile de 80 octets directement avec la taille du script serait imprécis.\n\nCela change la politique des relais et des modèles de blocs, pas le consensus. D'autres limites de transactions et de blocages s'appliquent toujours. Le fait qu'un pool de mémoire distant accepte une transaction n'établit pas à lui seul la validité du bloc.\n\nLes opérateurs peuvent choisir différentes politiques. Évaluer un nœud particulier à l'aide de sa version et de ses paramètres ; une part de nœuds accessibles n’est pas une part de tous les utilisateurs ou de la puissance de hachage.",
+    "hy": "## OP_RETURN՝ քաղաքականություն և կոնսենսուս\n\nOP_RETURN-ն իր ելքը դարձնում է անսպառ և թույլ է տալիս տվյալները սկրիպտում: Այն առանձին թույլտվություն չի տալիս BTC թողարկման կանոնները փոխելու համար։\n\nBitcoin Core 30.0 թողարկման նշումները մեծացնում են նախնական datacarriersize պարամետրը 100,000 և թույլ են տալիս մի քանի նման ելքեր ստանդարտ գործարքում: Նրանք նշում են datacarriersize=83՝ նախկին կարգավորումները վերականգնելու համար: Համեմատել 80-byte բեռնվածությունը ուղղակիորեն սկրիպտի չափի հետ անճշտություն կլինի։\n\nՍա փոխում է ռելեի և արգելափակման ձևանմուշների քաղաքականությունը, այլ ոչ թե կոնսենսուսը: Գործարքների և արգելափակման այլ սահմանափակումներ դեռ գործում են: Անկախ նրանից, թե հեռակա հուշադրամն ընդունում է գործարքը, միայնակ չի հաստատում բլոկի վավերականությունը։\n\nՕպերատորները կարող են ընտրել տարբեր քաղաքականություններ: Գնահատեք որոշակի հանգույց՝ օգտագործելով դրա տարբերակը և կարգավորումները. հասանելի հանգույցների մասնաբաժինը բոլոր օգտատերերի մասնաբաժինը կամ հեշավորման հզորությունը չէ։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Core 30.0 — Release notes",
+        "en": "Bitcoin Core 30.0 — Release notes",
+        "uk": "Bitcoin Core 30.0 — Release notes",
+        "kk": "Bitcoin Core 30.0 — Release notes",
+        "uz": "Bitcoin Core 30.0 — Release notes",
+        "es": "Bitcoin Core 30.0 — Release notes",
+        "fr": "Bitcoin Core 30.0 — Release notes",
+        "hy": "Bitcoin Core 30.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/30.0/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "en": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "kk": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "uz": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "es": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "fr": "BIP 119 — CHECKTEMPLATEVERIFY",
+        "hy": "BIP 119 — CHECKTEMPLATEVERIFY"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

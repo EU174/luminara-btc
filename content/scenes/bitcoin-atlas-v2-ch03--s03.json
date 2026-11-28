@@ -1,0 +1,103 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch03&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch03:s03",
+  "topic_key": "bitcoin-atlas-v2-ch03",
+  "sort": 3,
+  "title": {
+    "ru": "Приватность в обычном платеже",
+    "en": "Privacy in an ordinary payment",
+    "uk": "Privacy in an ordinary payment",
+    "kk": "Қарапайым төлемдегі құпиялылық",
+    "uz": "Oddiy toʻlovda maxfiylik",
+    "es": "Privacidad en un pago ordinario",
+    "fr": "Confidentialité lors d'un paiement ordinaire",
+    "hy": "Գաղտնիություն սովորական վճարման մեջ"
+  },
+  "body": {
+    "ru": "## Приватность в обычном платеже\n\nPayjoin позволяет получателю добавить собственный вход в платёж. В таком случае общие входы не указывают на одного владельца. Это осложняет анализ, но не доказывает, что любой платёж снаружи неотличим от любого другого.\n\nBIP 78 описывает первоначальный механизм, BIP 77 — асинхронный вариант обмена. Совместимость зависит от конкретных кошельков и версий; наличие спецификации не означает поддержку во всех продуктах.\n\nSilent Payments, описанные в BIP 352, позволяют публиковать постоянный платёжный идентификатор и получать средства на разные выходные ключи. Это уменьшает утечки, связанные с повторным использованием обычного адреса, но не скрывает транзакции Bitcoin и не устраняет сведения, известные отправителю.\n\nСетевой слой рассматривают отдельно. Private broadcast через Tor или I2P в Bitcoin Core 31.0 уменьшает раскрытие источника отправки; содержание подтверждённой транзакции остаётся публичным.\n\nЭти методы решают разные задачи. Проверяйте, какие из них реально использует ваш кошелёк и какие данные всё равно видят его сервер и получатель.\n",
+    "en": "## Privacy in an ordinary payment\n\nPayjoin lets a recipient add an input to a payment. Shared inputs then do not identify a single owner. This complicates analysis; it does not prove that every payment is indistinguishable from every other payment.\n\nBIP 78 describes the initial mechanism and BIP 77 an asynchronous exchange. Compatibility depends on wallets and versions; a specification does not imply support in every product.\n\nSilent Payments, described in BIP 352, allow a persistent payment identifier with different receiving output keys. This reduces leakage from reusing an ordinary address, but does not hide Bitcoin transactions or erase what a sender knows.\n\nTreat the network layer separately. Private broadcast through Tor or I2P in Bitcoin Core 31.0 reduces disclosure of transaction origin; confirmed transaction contents remain public.\n\nThese methods address different problems. Check which your wallet actually uses and what its server and the recipient still observe.\n",
+    "uk": "## Privacy in an ordinary payment\n\nPayjoin дозволяє одержувачу додати вхід до платежу. Тоді спільні вхідні дані не ідентифікують одного власника. This complicates analysis; це не доводить, що кожен платіж не відрізняється від будь-якого іншого платежу.\n\nBIP 78 описує початковий механізм, а BIP 77 — асинхронний обмін. Compatibility depends on wallets and versions; специфікація не означає підтримку в кожному продукті.\n\nSilent Payments, описаний у BIP 352, дозволяє використовувати постійний ідентифікатор платежу з різними вихідними ключами отримання. Це зменшує витік через повторне використання звичайної адреси, але не приховує транзакції Bitcoin і не стирає те, що відомо відправнику.\n\nTreat the network layer separately. Приватна трансляція через Tor або I2P у Bitcoin Core 31.0 зменшує розкриття походження транзакції; confirmed transaction contents remain public.\n\nThese methods address different problems. Перевірте, що насправді використовує ваш гаманець і що все ще спостерігають його сервер і одержувач.",
+    "kk": "## Қарапайым төлемдегі құпиялылық\n\nPayjoin алушыға төлемге кіріс қосуға мүмкіндік береді. Ортақ енгізулер бір иесін анықтамайды. Бұл талдауды қиындатады; бұл әрбір төлемнің басқа төлемдерден айырмашылығы жоқ екенін дәлелдемейді.\n\nBIP 78 бастапқы механизмді және BIP 77 асинхронды алмасуды сипаттайды. Үйлесімділік әмияндар мен нұсқаларға байланысты; спецификация әрбір өнімде қолдауды білдірмейді.\n\nBIP 352 бөлімінде сипатталған Silent Payments әртүрлі қабылдаушы шығыс кілттері бар тұрақты төлем идентификаторына мүмкіндік береді. Бұл қарапайым мекенжайды қайта пайдаланудан ағып кетуді азайтады, бірақ Bitcoin транзакцияларын жасырмайды немесе жіберуші білетін нәрсені өшірмейді.\n\nЖелі деңгейін бөлек өңдеңіз. Tor немесе I2P арқылы Bitcoin Core 31.0 арқылы жеке таратылым транзакцияның шығуын ашуды азайтады; расталған транзакция мазмұны ашық болып қалады.\n\nБұл әдістер әртүрлі мәселелерді шешеді. Әмияныңыздың қайсысын нақты пайдаланатынын және оның сервері мен алушысы әлі де нені байқайтынын тексеріңіз.",
+    "uz": "## Oddiy toʻlovda maxfiylik\n\nPayjoin oluvchiga toʻlovga kirish kiritish imkonini beradi. Birgalikda kiritilgan maʻlumotlar bitta egani aniqlamaydi. Bu tahlilni murakkablashtiradi; har bir toʻlovni boshqa har qanday toʻlovdan ajratib boʻlmasligini isbotlamaydi.\n\nBIP 78 boshlangʻich mexanizmni va BIP 77 asinxron almashinuvni tavsiflaydi. Moslik hamyonlar va versiyalarga bogʻliq; spetsifikatsiya har bir mahsulotda qoʻllab-quvvatlashni anglatmaydi.\n\nBIP 352 da tavsiflangan Silent Payments turli xil qabul qiluvchi chiqish kalitlari bilan doimiy toʻlov identifikatoriga ruxsat beradi. Bu oddiy manzilni qayta ishlatishda sizib chiqishni kamaytiradi, lekin Bitcoin tranzaksiyalarini yashirmaydi yoki joʻnatuvchi bilgan narsalarni oʻchirilmaydi.\n\nTarmoq qatlamini alohida koʻrib chiqing. Tor yoki I2P orqali Bitcoin Core 31.0 orqali xususiy translyatsiya tranzaktsiya kelib chiqishini oshkor qilishni kamaytiradi; tasdiqlangan tranzaksiya mazmuni ochiq qoladi.\n\nUshbu usullar turli muammolarni hal qiladi. Sizning hamyoningiz qaysi birini ishlatishini va uning serveri va qabul qiluvchisi hali ham nimani kuzatishini tekshiring.",
+    "es": "## Privacidad en un pago ordinario\n\nPayjoin permite a un destinatario agregar una entrada a un pago. Las aportaciones compartidas no identifican entonces a un único propietario. Esto complica el análisis; no prueba que cada pago sea indistinguible de cualquier otro pago.\n\nBIP 78 describe el mecanismo inicial y BIP 77 un intercambio asíncrono. La compatibilidad depende de las carteras y las versiones; una especificación no implica soporte en todos los productos.\n\nSilent Payments, descrito en BIP 352, permite un identificador de pago persistente con diferentes claves de salida de recepción. Esto reduce las fugas por la reutilización de una dirección normal, pero no oculta las transacciones Bitcoin ni borra lo que sabe el remitente.\n\nTrate la capa de red por separado. La transmisión privada a través de Tor o I2P en Bitcoin Core 31.0 reduce la divulgación del origen de la transacción; El contenido de la transacción confirmada permanece público.\n\nEstos métodos abordan diferentes problemas. Compruebe qué utiliza realmente su billetera y qué observan aún su servidor y el destinatario.",
+    "fr": "## Confidentialité lors d'un paiement ordinaire\n\nPayjoin permet à un destinataire d'ajouter une entrée à un paiement. Les entrées partagées n’identifient alors pas un seul propriétaire. Cela complique l’analyse ; cela ne prouve pas que chaque paiement soit indiscernable de tout autre paiement.\n\nBIP 78 décrit le mécanisme initial et BIP 77 un échange asynchrone. La compatibilité dépend des portefeuilles et des versions ; une spécification n’implique pas un support pour chaque produit.\n\nSilent Payments, décrit dans BIP 352, permet un identifiant de paiement persistant avec différentes clés de sortie de réception. Cela réduit les fuites liées à la réutilisation d’une adresse ordinaire, mais ne masque pas les transactions Bitcoin ni n’efface ce que sait l’expéditeur.\n\nTraitez la couche réseau séparément. La diffusion privée via Tor ou I2P dans Bitcoin Core 31.0 réduit la divulgation de l'origine de la transaction ; le contenu de la transaction confirmée reste public.\n\nCes méthodes répondent à différents problèmes. Vérifiez ce que votre portefeuille utilise réellement et ce que son serveur et le destinataire observent encore.",
+    "hy": "## Գաղտնիություն սովորական վճարման մեջ\n\nPayjoin-ը ստացողին թույլ է տալիս մուտքագրում ավելացնել վճարմանը: Համօգտագործվող մուտքերը չեն նույնականացնում մեկ սեփականատիրոջը: Սա բարդացնում է վերլուծությունը. դա չի ապացուցում, որ յուրաքանչյուր վճարում չի տարբերվում ցանկացած այլ վճարումից։\n\nBIP 78-ը նկարագրում է սկզբնական մեխանիզմը, իսկ BIP 77 ասինխրոն փոխանակումը: Համատեղելիությունը կախված է դրամապանակներից և տարբերակներից. Հստակեցումը չի ենթադրում աջակցություն յուրաքանչյուր ապրանքի համար։\n\nSilent Payments, նկարագրված BIP 352-ում, թույլ է տալիս մշտական վճարման նույնացուցիչ՝ տարբեր ստացող ելքային բանալիներով: Սա նվազեցնում է արտահոսքը սովորական հասցեի վերօգտագործումից, բայց չի թաքցնում Bitcoin գործարքները և չի ջնջում այն, ինչ գիտի ուղարկողը։\n\nԱռանձին վերաբերվեք ցանցային շերտին: Մասնավոր հեռարձակումը Tor-ի կամ I2P-ի միջոցով Bitcoin Core 31.0-ով նվազեցնում է գործարքի ծագման բացահայտումը; հաստատված գործարքի բովանդակությունը մնում է հրապարակային։\n\nԱյս մեթոդները լուծում են տարբեր խնդիրներ: Ստուգեք, թե որն է իրականում օգտագործում ձեր դրամապանակը, և ինչ են պահպանում դրա սերվերը և ստացողը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Protect your privacy",
+        "en": "Bitcoin.org — Protect your privacy",
+        "uk": "Bitcoin.org — Protect your privacy",
+        "kk": "Bitcoin.org — Protect your privacy",
+        "uz": "Bitcoin.org — Protect your privacy",
+        "es": "Bitcoin.org — Protect your privacy",
+        "fr": "Bitcoin.org — Protect your privacy",
+        "hy": "Bitcoin.org — Protect your privacy"
+      },
+      "url": "https://bitcoin.org/en/protect-your-privacy",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 78 — Payjoin",
+        "en": "BIP 78 — Payjoin",
+        "uk": "BIP 78 — Payjoin",
+        "kk": "BIP 78 — Payjoin",
+        "uz": "BIP 78 — Payjoin",
+        "es": "BIP 78 — Payjoin",
+        "fr": "BIP 78 — Payjoin",
+        "hy": "BIP 78 — Payjoin"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0078.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 77 — Async Payjoin",
+        "en": "BIP 77 — Async Payjoin",
+        "uk": "BIP 77 — Async Payjoin",
+        "kk": "BIP 77 — Async Payjoin",
+        "uz": "BIP 77 — Async Payjoin",
+        "es": "BIP 77 — Async Payjoin",
+        "fr": "BIP 77 — Async Payjoin",
+        "hy": "BIP 77 — Async Payjoin"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0077.md",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 352 — Silent Payments",
+        "en": "BIP 352 — Silent Payments",
+        "uk": "BIP 352 — Silent Payments",
+        "kk": "BIP 352 — Silent Payments",
+        "uz": "BIP 352 — Silent Payments",
+        "es": "BIP 352 — Silent Payments",
+        "fr": "BIP 352 — Silent Payments",
+        "hy": "BIP 352 — Silent Payments"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Core 31.0 — Release notes",
+        "en": "Bitcoin Core 31.0 — Release notes",
+        "uk": "Bitcoin Core 31.0 — Release notes",
+        "kk": "Bitcoin Core 31.0 — Release notes",
+        "uz": "Bitcoin Core 31.0 — Release notes",
+        "es": "Bitcoin Core 31.0 — Release notes",
+        "fr": "Bitcoin Core 31.0 — Release notes",
+        "hy": "Bitcoin Core 31.0 — Release notes"
+      },
+      "url": "https://bitcoincore.org/en/releases/31.0/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

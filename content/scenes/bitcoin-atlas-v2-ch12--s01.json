@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=1",
+  "ck": "bitcoin-atlas-v2-ch12:s01",
+  "topic_key": "bitcoin-atlas-v2-ch12",
+  "sort": 1,
+  "title": {
+    "ru": "Карта собственной инфраструктуры",
+    "en": "A map of your own infrastructure",
+    "uk": "Карта вашої власної інфраструктури",
+    "kk": "Жеке инфрақұрылымыңыздың картасы",
+    "uz": "Shaxsiy infratuzilmangiz xaritasi",
+    "es": "Un mapa de tu propia infraestructura",
+    "fr": "Une carte de votre propre infrastructure",
+    "hy": "Ձեր սեփական ենթակառուցվածքի քարտեզ"
+  },
+  "body": {
+    "ru": "## Карта собственной инфраструктуры\n\nВместо каталога сетей составим карту компонентов, от которых зависит ваш Bitcoin. Начните с четырёх задач: создать платёж, подписать его, проверить состояние сети и восстановить доступ после сбоя.\n\nЭти задачи могут выполняться разными устройствами и программами. Наличие ключа не означает, что кошелёк независимо проверяет блоки. Собственный узел не означает, что на нём безопасно хранить резервную фразу.\n\nОтметьте каждый компонент и его владельца: телефон, подписывающий прибор, сервер кошелька, узел, сетевое соединение и место хранения копий. Затем найдите общие зависимости. Две программы на одном заражённом компьютере не создают два независимых уровня защиты.\n",
+    "en": "## A map of your own infrastructure\n\nInstead of a catalogue of networks, map the components your Bitcoin depends on. Start with four tasks: constructing a payment, signing it, verifying network state and recovering access after a failure.\n\nDifferent devices and programs may perform these tasks. Holding a key does not mean the wallet independently validates blocks. Running a node does not make it a safe place for a recovery phrase.\n\nList the owner of each component: phone, signer, wallet server, node, network connection and backup location. Look for shared dependencies. Two programs on one compromised computer are not two independent security layers.\n",
+    "uk": "## Карта вашої власної інфраструктури\n\nЗамість каталогу мереж зіставте компоненти, від яких залежить ваш Bitcoin. Почніть із чотирьох завдань: створення платежу, його підписання, перевірка стану мережі та відновлення доступу після збою.\n\nЦі завдання можуть виконувати різні пристрої та програми. Наявність ключа не означає, що гаманець самостійно перевіряє блоки. Запуск вузла не робить його безпечним місцем для фрази відновлення.\n\nПерелічіть власника кожного компонента: телефон, підписувач, сервер гаманця, вузол, мережеве підключення та резервне місце розташування. Шукайте спільні залежності. Дві програми на одному зламаному комп’ютері не є двома незалежними рівнями безпеки.",
+    "kk": "## Жеке инфрақұрылымыңыздың картасы\n\nЖелілер каталогының орнына Bitcoin тәуелді құрамдастарды салыстырыңыз. Төрт тапсырмадан бастаңыз: төлем жасау, оған қол қою, желі күйін тексеру және сәтсіздіктен кейін қол жеткізуді қалпына келтіру.\n\nБұл тапсырмаларды әртүрлі құрылғылар мен бағдарламалар орындауы мүмкін. Кілтті ұстау әмиянның блоктарды дербес тексеретінін білдірмейді. Түйінді іске қосу оны қалпына келтіру фразасы үшін қауіпсіз орынға айналдырмайды.\n\nӘрбір құрамдастың иесін көрсетіңіз: телефон, қол қоюшы, әмиян сервері, түйін, желі қосылымы және сақтық көшірме жасау орны. Ортақ тәуелділіктерді іздеңіз. Бір бұзылған компьютердегі екі бағдарлама екі тәуелсіз қауіпсіздік қабаты емес.",
+    "uz": "## Shaxsiy infratuzilmangiz xaritasi\n\nTarmoqlar katalogi oʻrniga Bitcoin bogʻliq boʻlgan komponentlarni xaritada koʻring. Toʻrtta vazifadan boshlang: toʻlovni qurish, imzolash, tarmoq holatini tekshirish va nosozlikdan keyin kirishni tiklash.\n\nTurli xil qurilmalar va dasturlar bu vazifalarni bajarishi mumkin. Kalitni ushlab turish hamyon bloklarni mustaqil ravishda tasdiqlashini anglatmaydi. Tugunni ishga tushirish uni tiklash iborasi uchun xavfsiz joyga aylantirmaydi.\n\nHar bir komponentning egasini sanab oʻting: telefon, imzolovchi, hamyon serveri, tugun, tarmoq ulanishi va zaxira joylashuvi. Umumiy bogʻliqliklarni qidiring. Bitta buzilgan kompyuterdagi ikkita dastur ikkita mustaqil xavfsizlik qatlami emas.",
+    "es": "## Un mapa de tu propia infraestructura\n\nEn lugar de un catálogo de redes, asigne los componentes de los que depende su Bitcoin. Comience con cuatro tareas: construir un pago, firmarlo, verificar el estado de la red y recuperar el acceso después de una falla.\n\nDiferentes dispositivos y programas pueden realizar estas tareas. Tener una clave no significa que la billetera valide los bloques de forma independiente. Ejecutar un nodo no lo convierte en un lugar seguro para una frase de recuperación.\n\nEnumere el propietario de cada componente: teléfono, firmante, servidor de billetera, nodo, conexión de red y ubicación de respaldo. Busque dependencias compartidas. Dos programas en una computadora comprometida no son dos capas de seguridad independientes.",
+    "fr": "## Une carte de votre propre infrastructure\n\nAu lieu d'un catalogue de réseaux, mappez les composants dont dépend votre Bitcoin. Commencez par quatre tâches : établir un paiement, le signer, vérifier l'état du réseau et récupérer l'accès après une panne.\n\nDifférents appareils et programmes peuvent effectuer ces tâches. Détenir une clé ne signifie pas que le portefeuille valide indépendamment les blocs. L’exécution d’un nœud n’en fait pas un endroit sûr pour une phrase de récupération.\n\nRépertoriez le propriétaire de chaque composant : téléphone, signataire, serveur de portefeuille, nœud, connexion réseau et emplacement de sauvegarde. Recherchez les dépendances partagées. Deux programmes sur un ordinateur compromis ne constituent pas deux couches de sécurité indépendantes.",
+    "hy": "## Ձեր սեփական ենթակառուցվածքի քարտեզ\n\nՑանցերի կատալոգի փոխարեն քարտեզագրեք այն բաղադրիչները, որոնցից կախված է ձեր Bitcoin-ը: Սկսեք չորս առաջադրանքից՝ վճարման կառուցում, ստորագրում, ցանցի վիճակի ստուգում և խափանումից հետո մուտքի վերականգնում։\n\nՏարբեր սարքեր և ծրագրեր կարող են կատարել այս խնդիրները: Բանալին պահելը չի նշանակում, որ դրամապանակն ինքնուրույն վավերացնում է բլոկները: Հանգույցի գործարկումը այն ապահով վայր չի դարձնում վերականգնման արտահայտության համար։\n\nԹվարկե՛ք յուրաքանչյուր բաղադրիչի սեփականատիրոջը՝ հեռախոս, ստորագրող, դրամապանակի սերվեր, հանգույց, ցանցային միացում և պահեստային տեղադրություն: Փնտրեք ընդհանուր կախվածություններ: Մեկ վտանգված համակարգչի երկու ծրագրերը անվտանգության երկու անկախ շերտեր չեն։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 174 — PSBT",
+        "en": "BIP 174 — PSBT",
+        "uk": "BIP 174 — PSBT",
+        "kk": "BIP 174 — PSBT",
+        "uz": "BIP 174 — PSBT",
+        "es": "BIP 174 — PSBT",
+        "fr": "BIP 174 — PSBT",
+        "hy": "BIP 174 — PSBT"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch06&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch06:s04",
+  "topic_key": "bitcoin-atlas-v2-ch06",
+  "sort": 4,
+  "title": {
+    "ru": "BIP-361: миграция и восстановление",
+    "en": "BIP-361: migration and rescue",
+    "uk": "BIP-361: міграція та відновлення доступу",
+    "kk": "BIP-361: көшу және қолжетімділікті қалпына келтіру",
+    "uz": "BIP-361: koʻchish va kirishni tiklash",
+    "es": "BIP-361: migración y recuperación",
+    "fr": "BIP-361 : migration et récupération",
+    "hy": "BIP-361․ անցում և հասանելիության վերականգնում"
+  },
+  "body": {
+    "ru": "## BIP-361: миграция и восстановление\n\nBIP-361 обсуждает миграцию от уязвимых подписей после появления подходящего постквантового типа выхода. В проверенной редакции это Draft, а не действующее ограничение доступа к BTC.\n\nФаза A предлагает запретить новые переводы на уязвимые типы выходов. Фаза B обсуждает дополнительные требования к расходованию старых выходов и квантово-устойчивые механизмы восстановления для настоящих владельцев. Возможность охватить ими разные старые кошельки остаётся предметом исследования.\n\nПоэтому прежний пересказ «через пять лет монеты автоматически заморозят» неточен и устарел. Нельзя также обещать, что одного знания резервной фразы уже достаточно для работающего универсального спасения: исследование и доступная пользователю процедура — разные стадии.\n\nСпор касается и безопасности, и прав владельцев, которые не успеют или не смогут мигрировать. Курс показывает проблему, не объявляя предложенный механизм принятым решением Bitcoin.\n",
+    "en": "## BIP-361: migration and rescue\n\nBIP-361 discusses migration from vulnerable signatures after a suitable post-quantum output type exists. The checked version is Draft, not a current restriction on BTC access.\n\nPhase A proposes prohibiting new payments to vulnerable output types. Phase B discusses additional conditions for legacy spending and quantum-safe rescue mechanisms for authentic holders. Coverage of different old wallet types remains a research question.\n\nThe earlier summary that “coins will automatically be frozen after five years” is therefore imprecise and outdated. Nor can knowledge of a recovery phrase be presented as an already available universal rescue procedure: research and an operational user procedure are different stages.\n\nThe debate concerns security and the rights of owners unable to migrate. The course explains the issue without declaring the proposal an adopted Bitcoin decision.\n",
+    "uk": "## BIP-361: міграція та відновлення доступу\n\nBIP-361 розглядає перехід від уразливих підписів після появи відповідного постквантового типу виходу. Перевірена редакція має статус Draft: це не чинне обмеження доступу до BTC.\n\nФаза A пропонує заборонити нові платежі на уразливі типи виходів. Фаза B обговорює додаткові умови витрачання старих виходів і квантово-стійкі механізми відновлення для справжніх власників. Можливість охопити різні старі типи гаманців залишається предметом дослідження.\n\nТому попередній переказ «через п’ять років монети автоматично заморозять» неточний і застарілий. Знання фрази відновлення також не можна подавати як уже готову універсальну процедуру порятунку: дослідження і доступна користувачеві процедура — різні етапи.\n\nДискусія стосується безпеки та прав власників, які не можуть мігрувати. Курс пояснює проблему, не оголошуючи пропозицію ухваленим рішенням Bitcoin.\n",
+    "kk": "## BIP-361: көшу және қолжетімділікті қалпына келтіру\n\nBIP-361 қолайлы посткванттық шығыс түрі пайда болғаннан кейін осал қолтаңбалардан көшуді талқылайды. Тексерілген нұсқаның мәртебесі — Draft; бұл BTC-ге қолжетімділікті шектейтін қолданыстағы ереже емес.\n\nA кезеңі осал шығыс түрлеріне жаңа төлемдерге тыйым салуды ұсынады. B кезеңі бұрынғы шығыстарды жұмсауға қосымша шарттар мен шынайы иелерге арналған кванттық шабуылға төзімді қалпына келтіру тетіктерін талқылайды. Әртүрлі ескі әмиян түрлерін қамту мүмкіндігі әлі зерттелуде.\n\nСондықтан «бес жылдан кейін монеталар автоматты түрде бұғатталады» деген бұрынғы түсіндіру дәл емес және ескірген. Қалпына келтіру фразасын білу де дайын әмбебап құтқару рәсімі ретінде көрсетілмеуі керек: зерттеу мен пайдаланушы орындай алатын рәсім — екі бөлек кезең.\n\nТалқылау қауіпсіздік пен көше алмайтын иелердің құқықтарына қатысты. Курс мәселені түсіндіреді, бірақ ұсынысты Bitcoin қабылдаған шешім деп жарияламайды.\n",
+    "uz": "## BIP-361: koʻchish va kirishni tiklash\n\nBIP-361 mos postkvant chiqish turi paydo boʻlganidan keyin zaif imzolardan koʻchishni muhokama qiladi. Tekshirilgan tahrir Draft holatida: bu BTCga kirishni cheklaydigan amaldagi qoida emas.\n\nA bosqichi zaif chiqish turlariga yangi toʻlovlarni taqiqlashni taklif qiladi. B bosqichi eski chiqishlarni sarflashga qoʻshimcha shartlar va haqiqiy egalari uchun kvant hujumiga chidamli tiklash mexanizmlarini muhokama qiladi. Turli eski hamyonlarni qamrab olish imkoniyati hali tadqiqot masalasidir.\n\nShuning uchun «besh yildan keyin tangalar avtomatik muzlatiladi» degan oldingi izoh noaniq va eskirgan. Tiklash iborasini bilish ham allaqachon tayyor universal qutqarish tartibi sifatida koʻrsatilmasligi kerak: tadqiqot va foydalanuvchi bajara oladigan tartib boshqa-boshqa bosqichlardir.\n\nBahs xavfsizlik va koʻcha olmaydigan egalarning huquqlariga taalluqli. Kurs muammoni tushuntiradi, ammo taklifni Bitcoin qabul qilgan qaror deb eʻlon qilmaydi.\n",
+    "es": "## BIP-361: migración y recuperación\n\nBIP-361 estudia la migración desde firmas vulnerables una vez que exista un tipo de salida poscuántica adecuado. La versión comprobada tiene estado Draft; no es una restricción vigente del acceso a BTC.\n\nLa fase A propone prohibir nuevos pagos a tipos de salida vulnerables. La fase B estudia condiciones adicionales para gastar salidas antiguas y mecanismos de recuperación resistentes a ataques cuánticos para sus auténticos titulares. La cobertura de distintos tipos de monederos antiguos sigue siendo objeto de investigación.\n\nPor tanto, el resumen anterior de que «las monedas se congelarán automáticamente al cabo de cinco años» es impreciso y está desactualizado. Conocer una frase de recuperación tampoco constituye un procedimiento universal de rescate ya disponible: la investigación y un procedimiento operativo para el usuario son etapas distintas.\n\nEl debate afecta a la seguridad y a los derechos de quienes no puedan migrar. El curso explica el problema sin presentar la propuesta como una decisión adoptada por Bitcoin.\n",
+    "fr": "## BIP-361 : migration et récupération\n\nBIP-361 examine la migration depuis des signatures vulnérables après la mise au point d’un type de sortie post-quantique approprié. La version vérifiée porte le statut Draft : il ne s’agit pas d’une restriction actuellement applicable à l’accès aux BTC.\n\nLa phase A propose d’interdire les nouveaux paiements vers des types de sorties vulnérables. La phase B étudie des conditions supplémentaires pour dépenser les anciennes sorties et des mécanismes de récupération résistants aux attaques quantiques pour leurs véritables propriétaires. La couverture des différents anciens types de portefeuilles reste un sujet de recherche.\n\nLe résumé antérieur selon lequel « les pièces seront automatiquement gelées après cinq ans » est donc imprécis et dépassé. Connaître une phrase de récupération ne constitue pas non plus une procédure universelle de sauvetage déjà disponible : la recherche et une procédure utilisable sont deux étapes distinctes.\n\nLe débat concerne la sécurité et les droits des propriétaires incapables de migrer. Le cours explique le problème sans présenter la proposition comme une décision adoptée par Bitcoin.\n",
+    "hy": "## BIP-361․ անցում և հասանելիության վերականգնում\n\nBIP-361-ը քննարկում է խոցելի ստորագրություններից անցումը համապատասխան հետքվանտային ելքի տեսակի առկայությունից հետո։ Ստուգված տարբերակի կարգավիճակը Draft է․ դա BTC-ի հասանելիության գործող սահմանափակում չէ։\n\nA փուլն առաջարկում է արգելել նոր վճարումները խոցելի ելքերի տեսակներին։ B փուլը քննարկում է հին ելքերի ծախսման լրացուցիչ պայմաններ և իրական սեփականատերերի համար քվանտային հարձակումներին դիմակայող վերականգնման մեխանիզմներ։ Տարբեր հին դրամապանակների ընդգրկումը դեռ հետազոտության հարց է։\n\nՈւստի «հինգ տարի անց մետաղադրամներն ինքնաբերաբար կսառեցվեն» նախկին ամփոփումը ճշգրիտ չէ և հնացած է։ Վերականգնման արտահայտության իմացությունը նույնպես չի կարելի ներկայացնել որպես արդեն հասանելի համընդհանուր փրկության ընթացակարգ․ հետազոտությունը և կիրառելի ընթացակարգը տարբեր փուլեր են։\n\nՔննարկումը վերաբերում է անվտանգությանն ու անցում կատարել չկարողացող սեփականատերերի իրավունքներին։ Դասընթացը բացատրում է խնդիրը՝ առաջարկը չներկայացնելով որպես Bitcoin-ի ընդունած որոշում։\n"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "BIP 360 — Pay-to-Merkle-Root",
+        "en": "BIP 360 — Pay-to-Merkle-Root",
+        "uk": "BIP 360 — Pay-to-Merkle-Root",
+        "kk": "BIP 360 — Pay-to-Merkle-Root",
+        "uz": "BIP 360 — Pay-to-Merkle-Root",
+        "es": "BIP 360 — Pay-to-Merkle-Root",
+        "fr": "BIP 360 — Pay-to-Merkle-Root",
+        "hy": "BIP 360 — Pay-to-Merkle-Root"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Quantum resistance",
+        "en": "Bitcoin Optech — Quantum resistance",
+        "uk": "Bitcoin Optech — Quantum resistance",
+        "kk": "Bitcoin Optech — Quantum resistance",
+        "uz": "Bitcoin Optech — Quantum resistance",
+        "es": "Bitcoin Optech — Quantum resistance",
+        "fr": "Bitcoin Optech — Quantum resistance",
+        "hy": "Bitcoin Optech — Quantum resistance"
+      },
+      "url": "https://bitcoinops.org/en/topics/quantum-resistance/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "en": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "uk": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "kk": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "uz": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "es": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "fr": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset",
+        "hy": "BIP 361 — Post Quantum Migration and Legacy Signature Sunset"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

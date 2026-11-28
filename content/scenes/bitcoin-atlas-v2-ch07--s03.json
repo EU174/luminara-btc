@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch07:s03",
+  "topic_key": "bitcoin-atlas-v2-ch07",
+  "sort": 3,
+  "title": {
+    "ru": "Карта моделей доверия",
+    "en": "A map of trust models",
+    "uk": "Карта моделей довіри",
+    "kk": "Сенім үлгілерінің картасы",
+    "uz": "Ishonchli modellar xaritasi",
+    "es": "Un mapa de modelos de confianza",
+    "fr": "Une carte des modèles de confiance",
+    "hy": "Վստահության մոդելների քարտեզ"
+  },
+  "body": {
+    "ru": "## Карта моделей доверия\n\nКанал Lightning, федеративный сайдчейн и монетный двор ecash могут показывать пользователю баланс в сатоши. При этом права пользователя различаются.\n\nВ некастодиальном канале участник хранит состояние и может инициировать закрытие в основной сети; важны наблюдение, сроки и резервные механизмы. В федеративном сайдчейне BTC резерва контролирует группа подписантов. У ecash пользователь держит обязательство эмитента, а не ключ к отдельному BTC-выходу.\n\nЕсть и конструкции с общими UTXO, передачей состояния или оспариванием вычислений. Их нельзя считать одинаково безопасными по одному слову «некастодиальный»: условия выхода зависят от конкретного протокола и реализации.\n\nИспользуйте эту карту для сравнения ограничений. Она не является рейтингом продуктов и не превращает экспериментальную технологию в место для хранения сбережений.\n",
+    "en": "## A map of trust models\n\nA Lightning channel, federated sidechain and ecash mint can all display a balance in satoshis. The user's rights differ.\n\nIn a non-custodial channel, the participant keeps state and can initiate an on-chain close; monitoring, deadlines and backup mechanisms matter. A federated sidechain's BTC reserve is controlled by a signing group. Ecash gives the user a claim on an issuer rather than a key to a separate Bitcoin output.\n\nOther designs share UTXOs, transfer state or dispute computations. The word “non-custodial” is insufficient to equate their safety: exit conditions depend on the protocol and implementation.\n\nUse this map to compare constraints. It is not a product ranking, and it does not turn an experimental technology into a suitable place for savings.\n",
+    "uk": "## Карта моделей довіри\n\nКанал Lightning, федеративний сайдчейн і монетний двір ecash можуть відображати баланс у сатоші. Права користувача відрізняються.\n\nУ каналі без опіки учасник зберігає стан і може ініціювати закриття ланцюга; моніторинг, терміни та резервні механізми мають значення. Резерв BTC об’єднаного бічного ланцюга контролюється групою підпису. Ecash надає користувачеві претензію до емітента, а не ключ до окремого виходу Bitcoin.\n\nІнші проекти спільно використовують UTXO, стан передачі або обчислення суперечок. Слово «не пов’язане з позбавленням волі» недостатнє для визначення їхньої безпеки: умови виходу залежать від протоколу та виконання.\n\nВикористовуйте цю карту, щоб порівняти обмеження. Це не рейтинг продуктів і не перетворює експериментальну технологію на зручне місце для заощаджень.",
+    "kk": "## Сенім үлгілерінің картасы\n\nLightning арнасы, федеративті бүйірлік тізбегі және ақша жалбызы барлығы сатошиде теңгерімді көрсете алады. Пайдаланушының құқықтары әртүрлі.\n\nҚамқорлық емес арнада қатысушы күйді сақтайды және тізбекті жабуды бастайды; бақылау, мерзімдер және резервтік механизмдер маңызды. Федерацияланған бүйірлік тізбектің BTC резервін қол қоюшы топ басқарады. Ecash пайдаланушыға жеке Bitcoin шығысының кілті емес, эмитентке шағым береді.\n\nБасқа конструкциялар UTXO, тасымалдау күйін немесе даулы есептеулерді бөліседі. Олардың қауіпсіздігін теңестіру үшін «бас бостандығынан айыруға жатпайтын» сөзі жеткіліксіз: шығу шарттары хаттамаға және іске асыруға байланысты.\n\nБұл картаны шектеулерді салыстыру үшін пайдаланыңыз. Бұл өнім рейтингісі емес және тәжірибелік технологияны үнемдеуге қолайлы орынға айналдырмайды.",
+    "uz": "## Ishonchli modellar xaritasi\n\nLightning kanali, federatsiyalangan yon zanjir va naqd pulning barchasi satoshilarda muvozanatni koʻrsatishi mumkin. Foydalanuvchi huquqlari har xil.\n\nHibsga olinmagan kanalda ishtirokchi holatini saqlab qoladi va zanjirni yopishni boshlashi mumkin; monitoring, muddatlar va zaxira mexanizmlari muhim ahamiyatga ega. Federatsiyalangan yon zanjirning BTC zaxirasi imzolash guruhi tomonidan nazorat qilinadi. Ecash foydalanuvchiga alohida Bitcoin chiqishi uchun kalit emas, balki emitentga daʻvo beradi.\n\nBoshqa dizaynlar UTXOʻlarni, uzatish holatini yoki bahsli hisoblashlarni baham koʻradi. \"Qamoqqa olinmagan\" soʻzi ularning xavfsizligini tenglashtirish uchun etarli emas: chiqish shartlari protokol va amalga oshirishga bogʻliq.\n\nCheklovlarni solishtirish uchun ushbu xaritadan foydalaning. Bu mahsulot reytingi emas va eksperimental texnologiyani tejash uchun mos joyga aylantirmaydi.",
+    "es": "## Un mapa de modelos de confianza\n\nUn canal Lightning, una cadena lateral federada y un ecash mint pueden mostrar un saldo en satoshis. Los derechos del usuario difieren.\n\nEn un canal sin custodia, el participante mantiene el estado y puede iniciar un cierre en cadena; el seguimiento, los plazos y los mecanismos de respaldo son importantes. La reserva BTC de una cadena lateral federada está controlada por un grupo de firmas. Ecash le da al usuario un reclamo sobre un emisor en lugar de una clave para una salida Bitcoin separada.\n\nOtros diseños comparten UTXO, transfieren estados o disputan cálculos. La palabra “sin custodia” es insuficiente para equiparar su seguridad: las condiciones de salida dependen del protocolo y la implementación.\n\nUtilice este mapa para comparar restricciones. No es una clasificación de productos y no convierte una tecnología experimental en un lugar adecuado para el ahorro.",
+    "fr": "## Une carte des modèles de confiance\n\nUn canal Lightning, une sidechain fédérée et un e-cash mint peuvent tous afficher un solde en satoshis. Les droits de l'utilisateur diffèrent.\n\nDans un canal non dépositaire, le participant conserve son état et peut lancer une clôture en chaîne ; la surveillance, les délais et les mécanismes de sauvegarde sont importants. La réserve BTC d'une sidechain fédérée est contrôlée par un groupe de signature. Ecash donne à l'utilisateur une créance sur un émetteur plutôt qu'une clé vers une sortie Bitcoin distincte.\n\nD'autres conceptions partagent des UTXO, des calculs d'état de transfert ou de litige. Le mot « non gardés » ne suffit pas à assimiler leur sécurité : les conditions de sortie dépendent du protocole et de sa mise en œuvre.\n\nUtilisez cette carte pour comparer les contraintes. Il ne s’agit pas d’un classement de produits et il ne transforme pas une technologie expérimentale en un lieu propice aux économies.",
+    "hy": "## Վստահության մոդելների քարտեզ\n\nLightning ալիքը, դաշնային կողային շղթան և ecash անանուխը կարող են բոլորը ցույց տալ հավասարակշռություն satoshis-ում: Օգտագործողի իրավունքները տարբերվում են։\n\nՈչ ազատազրկման ալիքում մասնակիցը պահպանում է վիճակը և կարող է նախաձեռնել շղթայական փակում. մոնիտորինգը, ժամկետները և պահեստային մեխանիզմները կարևոր են: Դաշնային կողային շղթայի BTC պահուստը վերահսկվում է ստորագրող խմբի կողմից: Ecash-ը օգտվողին տալիս է պահանջ թողարկողի նկատմամբ, այլ ոչ թե առանձին Bitcoin արդյունքի բանալի։\n\nԱյլ նմուշներ կիսում են UTXO-ները, փոխանցման վիճակի կամ վիճարկման հաշվարկները: «Ոչ ազատազրկում» բառը բավարար չէ նրանց անվտանգությունը հավասարեցնելու համար. ելքի պայմանները կախված են արձանագրությունից և իրականացումից։\n\nՕգտագործեք այս քարտեզը սահմանափակումները համեմատելու համար: Դա ապրանքների վարկանիշ չէ, և փորձարարական տեխնոլոգիան խնայողությունների համար հարմար վայրի չի վերածում։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

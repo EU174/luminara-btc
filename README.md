@@ -78,11 +78,10 @@ This public snapshot publishes the v10 declarations for audit. Its lightweight
 content handlers read `lum_scenes`; the hosted override resolver, separate CMS
 collection, and replacement map payloads belong to the hosted runtime. A
 deployment from this snapshot needs that integration to serve the declared BTC
-editions. The local content export in `content/scenes/` contains 74 current grant-scope
-scene snapshots, including available reading levels; it contains no account data
-or CMS credentials. See `content/index.json`. It does not claim completion of
-all per-course translation/third-party-rights reviews or wire this lightweight
-client to the hosted resolver.
+editions. The [open content index](content/index.json) lists 139 scenes within
+the proposed grant scope. It contains the lesson text, available reading
+levels, and bibliographic links. Accessing these files requires no account.
+The hosted override resolver remains a separate integration.
 
 This repository is a curated, single-product public audit snapshot. Its lightweight
 client is separate from the hosted application's full interface. Updating this
@@ -94,6 +93,16 @@ a personal reviewer link opens the full 192-scene catalogue. All available BTC
 reading levels, including Deep and Academic where offered, are free. The BTC
 profile has no subscription or payment routes.
 
+### Bitcoin Atlas
+
+The [original Bitcoin Atlas](https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas&g=ecosystems)
+has 11 chapters in this export. It includes the current Russian and Armenian
+edition from the hosted BTC site, with revised source passages, spelling and
+bibliographic links. The [content index](content/index.json) links to the
+chapter files and their available reading levels. The historical 95D audit
+records the earlier source package. Current export metadata is in
+[PUBLIC-SNAPSHOT.json](PUBLIC-SNAPSHOT.json).
+
 ### Bitcoin Infrastructure
 
 [Bitcoin Infrastructure](https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2&g=ecosystems)
@@ -102,15 +111,16 @@ English, Ukrainian, Kazakh, Uzbek, Spanish, French, and Armenian. It covers
 transactions and Script, self-custody, privacy, mining, Bitcoin Core governance,
 quantum risk, second layers and their exit conditions, payment verification,
 and operating and recovering your own infrastructure. The first two chapters
-include 10 scenes available without signing in. The course is available on the
-hosted site. The public repository carries its manifest and edition metadata.
+include 10 scenes available without signing in on the hosted site. The
+[open course export](content/bitcoin-infrastructure.md) contains all 65
+lessons in eight languages, free to read, download and reuse under
+[CC BY-SA 4.0](content/LICENSE) for material owned by Luminara BTC.
 
 ## OpenSats application scope
 
-The proposed grant covers Bitcoin and related digital-security education:
-63 Foundations scenes and 11 Bitcoin Atlas chapters. The 53 AI scenes remain
-accessible on the platform but are explicitly outside this application and its
-budget. This is an application-scope statement, not a claim of awarded funding.
+The proposed grant covers 63 Foundations scenes, 11 Bitcoin Atlas chapters
+and 65 Bitcoin Infrastructure scenes. The 53 AI scenes remain accessible on
+the platform and are outside the application and its budget. The scope is proposed.
 
 The current public tree excludes the five maps that the hosted BTC profile
 already denies: web3.ru.html, netocracy.ru.html, economy.ru.html,

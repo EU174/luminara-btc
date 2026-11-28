@@ -1,0 +1,103 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch10&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch10:s03",
+  "topic_key": "bitcoin-atlas-v2-ch10",
+  "sort": 3,
+  "title": {
+    "ru": "Ecash: приватность обязательства",
+    "en": "Ecash: privacy of a claim",
+    "uk": "Ecash: конфіденційність вимоги",
+    "kk": "Ecash: шағымның құпиялылығы",
+    "uz": "Ecash: daʻvoning maxfiyligi",
+    "es": "Ecash: privacidad de un derecho de cobro",
+    "fr": "Ecash : confidentialité d’une créance",
+    "hy": "Ecash. պահանջի գաղտնիություն"
+  },
+  "body": {
+    "ru": "## Ecash: приватность обязательства\n\nВ ecash пользователь получает цифровое обязательство эмитента, часто выраженное в сатоши. Криптографическая схема может уменьшать возможность связать выпуск и последующее предъявление, но не превращает обязательство в BTC-выход под ключом владельца.\n\nCashu и Fedimint используют разные модели эмитента и управления. Изучать их полезно именно как компромиссы: кто хранит обеспечение, кто может остановить погашение и какую информацию видят участники. Нельзя обещать одинаковые свойства всем продуктам на этих протоколах.\n\nПриватность обращения не доказывает наличие полного резерва. Если эмитент исчезает или отказывается погашать обязательства, одна только сохранённая копия токенов не создаёт путь к его BTC.\n\nРазделяйте платёжное удобство и хранение сбережений. Сначала проверяйте небольшой учебный цикл выпуска и погашения, а не доверяйте крупную сумму обещанию анонимности.\n",
+    "en": "## Ecash: privacy of a claim\n\nEcash gives a user a digital claim on an issuer, often denominated in satoshis. Its cryptography can make issuance harder to link to later redemption, but does not turn the claim into a Bitcoin output controlled by the holder's key.\n\nCashu and Fedimint use different issuer and governance models. Study their tradeoffs: who holds backing, who can stop redemption and what each participant observes. Do not promise identical properties for every implementation.\n\nPrivacy of circulation does not prove a full reserve. If an issuer disappears or refuses redemption, retaining tokens alone does not create a path to its BTC.\n\nSeparate payment convenience from savings custody. Start by understanding a small issuance-and-redemption cycle instead of entrusting a large sum to an anonymity claim.\n",
+    "uk": "## Ecash: конфіденційність вимоги\n\nEcash надає користувачеві цифрове право вимоги до емітента, часто виражене в сатоші. Криптографія може ускладнювати зв’язування випуску з подальшим погашенням, але не перетворює таку вимогу на вихід Bitcoin під контролем ключа власника.\n\nCashu та Fedimint використовують різні моделі емітента й управління. Перевірте компроміси: хто зберігає резерв BTC, хто може зупинити погашення та які дані бачить кожен учасник. Не обіцяйте однакових властивостей для всіх реалізацій.\n\nПриватність обігу не доводить повноти резерву. Якщо емітент зникає або відмовляється погашати вимоги, самі збережені токени не дають доступу до його BTC.\n\nВідокремлюйте зручність платежів від зберігання заощаджень. Спочатку розберіться з невеликим циклом випуску й погашення, а не довіряйте велику суму обіцянці анонімності.",
+    "kk": "## Ecash: шағымның құпиялылығы\n\nEcash пайдаланушыға эмитентке қоятын цифрлық талап береді; оның сомасы көбіне сатошимен көрсетіледі. Криптография шығаруды кейінгі өтеумен байланыстыруды қиындатуы мүмкін, бірақ бұл талапты иесінің кілтімен басқарылатын Bitcoin шығысына айналдырмайды.\n\nCashu және Fedimint эмитент пен басқарудың әртүрлі үлгілерін қолданады. Олардың шарттарын зерттеңіз: BTC резервін кім сақтайды, өтеуді кім тоқтата алады және әр қатысушы қандай деректерді көреді? Барлық іске асыруға бірдей қасиеттерді уәде етпеңіз.\n\nАйналымның құпиялылығы толық резервтің бар екенін дәлелдемейді. Эмитент жоғалса немесе өтеуден бас тартса, токендерді сақтаудың өзі оның BTC қаражатына қолжетімділік бермейді.\n\nТөлем ыңғайлылығын жинақ сақтаудан бөлек қарастырыңыз. Анонимдік уәдесіне үлкен сома сеніп тапсырмай, алдымен шағын шығару мен өтеу циклін түсініңіз.",
+    "uz": "## Ecash: daʻvoning maxfiyligi\n\nEcash foydalanuvchiga emitentdan mablagʻ talab qilishga raqamli huquq beradi; qiymat koʻpincha satoshida ifodalanadi. Kriptografiya chiqarishni keyingi qaytarish bilan bogʻlashni qiyinlashtirishi mumkin, ammo bu talabni egasining kaliti boshqaradigan Bitcoin chiqishiga aylantirmaydi.\n\nCashu va Fedimint emitent va boshqaruvning turli modellaridan foydalanadi. Ularning shartlarini oʻrganing: BTC zaxirasini kim saqlaydi, qaytarishni kim toʻxtata oladi va har bir ishtirokchi qanday maʻlumotlarni koʻradi? Barcha amalga oshirishlar uchun bir xil xususiyatlarni vaʻda qilmang.\n\nMuomalaning maxfiyligi zaxira toʻliqligini isbotlamaydi. Emitent yoʻqolsa yoki talabni qoplashdan bosh tortsa, tokenlarni saqlashning oʻzi uning BTC mablagʻlariga kirish bermaydi.\n\nToʻlov qulayligini jamgʻarmalarni saqlashdan ajrating. Anonimlik vaʻdasiga katta summa ishonib topshirishdan oldin kichik chiqarish va qaytarish siklini tushunib oling.",
+    "es": "## Ecash: privacidad de un derecho de cobro\n\nEcash proporciona al usuario un derecho de cobro digital frente a un emisor, a menudo denominado en satoshis. Su criptografía puede dificultar vincular la emisión con un canje posterior, pero no convierte ese derecho en una salida de Bitcoin controlada por la clave del titular.\n\nCashu y Fedimint utilizan modelos distintos de emisor y gobernanza. Examine sus compromisos: quién custodia la reserva de BTC, quién puede detener el canje y qué datos observa cada participante. No prometa propiedades idénticas para todas las implementaciones.\n\nLa privacidad de la circulación no demuestra que la reserva esté completa. Si el emisor desaparece o rechaza el canje, conservar los tokens no da por sí solo acceso a sus BTC.\n\nSepare la comodidad de pago de la custodia de ahorros. Empiece por comprender un pequeño ciclo de emisión y canje, en lugar de confiar una gran suma a una promesa de anonimato.",
+    "fr": "## Ecash : confidentialité d’une créance\n\nEcash donne à l’utilisateur une créance numérique sur un émetteur, souvent libellée en satoshis. Sa cryptographie peut rendre plus difficile le rapprochement entre l’émission et un remboursement ultérieur, mais ne transforme pas cette créance en une sortie Bitcoin contrôlée par la clé du détenteur.\n\nCashu et Fedimint utilisent différents modèles d’émetteur et de gouvernance. Examinez leurs compromis : qui détient la réserve de BTC, qui peut suspendre le rachat et quelles données chaque participant observe. Ne promettez pas des propriétés identiques pour toutes les implémentations.\n\nLa confidentialité de la circulation ne prouve pas que la réserve est complète. Si l’émetteur disparaît ou refuse le rachat, conserver les jetons ne donne pas à lui seul accès à ses BTC.\n\nSéparez la commodité du paiement de la conservation de l’épargne. Commencez par comprendre un petit cycle d’émission et de rachat au lieu de confier une somme importante à une promesse d’anonymat.",
+    "hy": "## Ecash. պահանջի գաղտնիություն\n\nEcash-ը օգտատիրոջը տալիս է թողարկողի նկատմամբ թվային պահանջի իրավունք, հաճախ՝ սատոշիով արտահայտված։ Դրա գաղտնագրությունը կարող է դժվարացնել թողարկումն ավելի ուշ մարման հետ կապելը, սակայն պահանջը չի դարձնում սեփականատիրոջ բանալիով վերահսկվող Bitcoin ելք։\n\nCashu-ն և Fedimint-ը օգտագործում են թողարկողի ու կառավարման տարբեր մոդելներ։ Պարզեք՝ ով է պահում BTC պահուստը, ով կարող է կասեցնել մարումը և ինչ տվյալներ է տեսնում յուրաքանչյուր մասնակից։ Մի խոստացեք նույն հատկությունները բոլոր իրականացումների համար։\n\nՇրջանառության գաղտնիությունը չի ապացուցում պահուստի ամբողջականությունը։ Եթե թողարկողն անհետանում է կամ հրաժարվում մարելուց, թոքենները պահելը ինքնին հասանելիություն չի տալիս նրա BTC-ին։\n\nՎճարման հարմարությունը տարբերակեք խնայողությունների պահպանումից։ Նախ հասկացեք փոքր թողարկման ու մարման ցիկլը, այլ ոչ թե մեծ գումար վստահեք անանունության խոստմանը։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Statechains",
+        "en": "Bitcoin Optech — Statechains",
+        "uk": "Bitcoin Optech — Statechains",
+        "kk": "Bitcoin Optech — Statechains",
+        "uz": "Bitcoin Optech — Statechains",
+        "es": "Bitcoin Optech — Statechains",
+        "fr": "Bitcoin Optech — Statechains",
+        "hy": "Bitcoin Optech — Statechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/statechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Cashu — NUT specifications",
+        "en": "Cashu — NUT specifications",
+        "uk": "Cashu — NUT specifications",
+        "kk": "Cashu — NUT specifications",
+        "uz": "Cashu — NUT specifications",
+        "es": "Cashu — NUT specifications",
+        "fr": "Cashu — NUT specifications",
+        "hy": "Cashu — NUT specifications"
+      },
+      "url": "https://cashubtc.github.io/nuts/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Fedimint — Official documentation",
+        "en": "Fedimint — Official documentation",
+        "uk": "Fedimint — Official documentation",
+        "kk": "Fedimint — Official documentation",
+        "uz": "Fedimint — Official documentation",
+        "es": "Fedimint — Official documentation",
+        "fr": "Fedimint — Official documentation",
+        "hy": "Fedimint — Official documentation"
+      },
+      "url": "https://fedimint.org/users/intro",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BOLT 11 — Payment encoding",
+        "en": "BOLT 11 — Payment encoding",
+        "uk": "BOLT 11 — Payment encoding",
+        "kk": "BOLT 11 — Payment encoding",
+        "uz": "BOLT 11 — Payment encoding",
+        "es": "BOLT 11 — Payment encoding",
+        "fr": "BOLT 11 — Payment encoding",
+        "hy": "BOLT 11 — Payment encoding"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/11-payment-encoding.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

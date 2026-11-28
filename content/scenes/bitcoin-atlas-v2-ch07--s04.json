@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch07:s04",
+  "topic_key": "bitcoin-atlas-v2-ch07",
+  "sort": 4,
+  "title": {
+    "ru": "Популярность не заменяет проверку",
+    "en": "Popularity is not verification",
+    "uk": "Популярність - це не перевірка",
+    "kk": "Танымалдық - бұл тексеру емес",
+    "uz": "Mashhurlik tekshirish emas",
+    "es": "La popularidad no es verificación",
+    "fr": "La popularité n'est pas une vérification",
+    "hy": "Հանրաճանաչությունը ստուգում չէ"
+  },
+  "body": {
+    "ru": "## Популярность не заменяет проверку\n\nЧисло пользователей, объём средств и обещанная награда рассказывают о спросе, но не доказывают сохранность BTC. Эти показатели могут расти из-за временных стимулов, а затем быстро меняться.\n\nВместо места в рейтинге найдите схему хранения и выхода. Уточните, какой именно актив показывается на балансе, кто контролирует резерв и какие условия позволяют пользователю предъявить требование. Слово «доходность» требует отдельного объяснения: откуда берутся выплаты и кто несёт убыток, если механизм перестаёт работать?\n\nBitcoin не выплачивает проценты просто за хранение монет. Дополнительное вознаграждение связано с отдельной услугой, договорённостью или риском. Не подменяйте этой наградой ответы на пять вопросов из предыдущей части.\n",
+    "en": "## Popularity is not verification\n\nUser counts, deposited value and promised rewards measure demand, not the safety of BTC. Temporary incentives can raise these figures and their removal can change them quickly.\n\nLook for the custody and exit design instead of a leaderboard position. Establish which asset the balance represents, who controls its reserve and what conditions let the user claim it. A yield claim needs its own explanation: where do payments come from, and who absorbs losses if the mechanism fails?\n\nBitcoin does not pay interest merely for holding coins. Additional rewards involve a separate service, arrangement or risk. They cannot replace answers to the five questions.\n",
+    "uk": "## Популярність - це не перевірка\n\nКількість користувачів, сума депозитів і обіцяні винагороди вимірюють попит, а не безпеку BTC. Тимчасові стимули можуть збільшити ці цифри, а їх усунення може швидко змінити їх.\n\nШукайте дизайн опіки та виходу замість позиції в таблиці лідерів. Встановіть, який актив представляє баланс, хто контролює його резерв і які умови дозволяють користувачу вимагати його. Претензія на прибутковість потребує власного пояснення: звідки надходять платежі та хто покриває збитки, якщо механізм дає збій?\n\nBitcoin не сплачує відсотки лише за зберігання монет. Додаткова винагорода передбачає окрему послугу, домовленість або ризик. Вони не можуть замінити відповіді на п'ять питань.",
+    "kk": "## Танымалдық - бұл тексеру емес\n\nПайдаланушылар саны, депозиттік құн және уәде етілген сыйақылар BTC қауіпсіздігін емес, сұранысты өлшейді. Уақытша ынталандырулар бұл сандарды көтеруі мүмкін және оларды алып тастау оларды тез өзгертуі мүмкін.\n\nКөшбасшылар тақтасының орнына сақтау және шығу дизайнын іздеңіз. Баланс қандай активті білдіретінін, оның резервін кім бақылайтынын және пайдаланушыға оны талап етуге қандай шарттар мүмкіндік беретінін анықтаңыз. Кіріс туралы шағымның өзіндік түсіндірмесі қажет: төлемдер қайдан келеді және механизм істен шыққан жағдайда шығындарды кім алады?\n\nBitcoin тек монеталарды ұстағаны үшін пайыз төлемейді. Қосымша сыйақылар бөлек қызметті, келісімді немесе тәуекелді қамтиды. Олар бес сұрақтың жауаптарын алмастыра алмайды.",
+    "uz": "## Mashhurlik tekshirish emas\n\nFoydalanuvchilar soni, omonat qiymati va vaʻda qilingan mukofotlar BTC xavfsizligini emas, balki talabni oʻlchaydi. Vaqtinchalik imtiyozlar bu raqamlarni oshirishi mumkin va ularni olib tashlash ularni tezda oʻzgartirishi mumkin.\n\nPeshqadam pozitsiyasi oʻrniga saqlash va chiqish dizaynini qidiring. Balans qaysi aktivni ifodalashini, uning zahirasini kim nazorat qilishini va qanday shartlar foydalanuvchiga daʻvo qilishiga imkon berishini aniqlang. Hosildorlik daʻvosi oʻziga xos tushuntirishga muhtoj: toʻlovlar qaerdan keladi va mexanizm ishlamay qolsa, yoʻqotishlarni kim oʻzlashtiradi?\n\nBitcoin faqat tanga ushlab turganlik uchun foiz toʻlamaydi. Qoʻshimcha mukofotlar alohida xizmat, kelishuv yoki xavfni oʻz ichiga oladi. Ular beshta savolga javoblarni almashtira olmaydi.",
+    "es": "## La popularidad no es verificación\n\nEl recuento de usuarios, el valor depositado y las recompensas prometidas miden la demanda, no la seguridad de BTC. Los incentivos temporales pueden aumentar estas cifras y su eliminación puede cambiarlas rápidamente.\n\nBusque el diseño de custodia y salida en lugar de una posición en la tabla de clasificación. Establecer qué activo representa el saldo, quién controla su reserva y en qué condiciones el usuario puede reclamarlo. Una afirmación de rendimiento necesita su propia explicación: ¿de dónde provienen los pagos y quién absorbe las pérdidas si el mecanismo falla?\n\nBitcoin no paga intereses simplemente por tener monedas. Las recompensas adicionales implican un servicio, acuerdo o riesgo separado. No pueden reemplazar las respuestas a las cinco preguntas.",
+    "fr": "## La popularité n'est pas une vérification\n\nLe nombre d'utilisateurs, la valeur déposée et les récompenses promises mesurent la demande, et non la sécurité de BTC. Des incitations temporaires peuvent faire augmenter ces chiffres et leur suppression peut les modifier rapidement.\n\nRecherchez la conception de garde et de sortie au lieu d’une position dans le classement. Déterminez quel actif représente le solde, qui contrôle sa réserve et quelles conditions permettent à l'utilisateur de le réclamer. Une revendication de rendement nécessite sa propre explication : d’où viennent les paiements et qui absorbe les pertes en cas de défaillance du mécanisme ?\n\nBitcoin ne paie pas d'intérêts simplement pour la détention de pièces. Les récompenses supplémentaires impliquent un service, un arrangement ou un risque distinct. Ils ne peuvent pas remplacer les réponses aux cinq questions.",
+    "hy": "## Հանրաճանաչությունը ստուգում չէ\n\nՕգտագործողների հաշվարկները, ավանդադրված արժեքը և խոստացված պարգևները չափում են պահանջարկը, ոչ թե BTC-ի անվտանգությունը: Ժամանակավոր խթանները կարող են բարձրացնել այս թվերը, և դրանց հեռացումը կարող է արագ փոխել դրանք։\n\nԱռաջատարների դիրքի փոխարեն փնտրեք խնամակալության և ելքի ձևավորում: Սահմանեք, թե որ ակտիվն է ներկայացնում մնացորդը, ով է վերահսկում դրա պահուստը և ինչ պայմաններ է թույլ տալիս օգտվողին պահանջել այն: Եկամտաբերության պահանջն իր բացատրության կարիքն ունի. որտեղի՞ց են գալիս վճարումները, և ո՞վ է կլանում վնասները, եթե մեխանիզմը ձախողվի։\n\nBitcoin-ը տոկոսներ չի վճարում միայն մետաղադրամներ պահելու համար: Լրացուցիչ պարգևները ներառում են առանձին ծառայություն, պայմանավորվածություն կամ ռիսկ: Նրանք չեն կարող փոխարինել հինգ հարցերի պատասխանները։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

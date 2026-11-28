@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch03&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch03:s04",
+  "topic_key": "bitcoin-atlas-v2-ch03",
+  "sort": 4,
+  "title": {
+    "ru": "Где заканчивается приватность платежа",
+    "en": "Where payment privacy ends",
+    "uk": "Де закінчується конфіденційність платежів",
+    "kk": "Төлем құпиялылығы аяқталатын жерде",
+    "uz": "Toʻlov maxfiyligi tugaydigan joyda",
+    "es": "Donde termina la privacidad de los pagos",
+    "fr": "Là où s'arrête la confidentialité des paiements",
+    "hy": "Որտեղ ավարտվում է վճարման գաղտնիությունը"
+  },
+  "body": {
+    "ru": "## Где заканчивается приватность платежа\n\nПриватность платежа складывается из нескольких слоёв. Блокчейн показывает транзакции; сервер кошелька может видеть запросы; получатель знает, от кого и за что пришла оплата. Улучшение одного слоя не стирает остальные следы.\n\nСобственный узел позволяет проверять историю без передачи списка своих адресов чужому серверу. Сетевые средства приватности могут уменьшить раскрытие IP-адреса, но не скрывают автоматически суммы и связи в публичном реестре. Новый адрес для каждого получения уменьшает повторное использование идентификаторов, однако объединение нескольких UTXO в одном переводе снова может связать их.\n\nPayjoin усложняет привычную эвристику анализа: входы одной транзакции могут принадлежать и отправителю, и получателю. Для этого нужна поддержка участников; совместимость и дополнительные расходы следует проверить заранее. Это средство уменьшения утечек, а не сертификат анонимности.\n\nПрактический вопрос: какие данные видит каждый участник вашего платежа? Отдельно перечислите кошелёк, его сервер, сетевого провайдера и получателя. Не отправляйте реальные средства в незнакомый сервис только ради обещания «невидимого» перевода.\n",
+    "en": "## Where payment privacy ends\n\nPayment privacy has several layers. The blockchain exposes transactions; a wallet server may see queries; the recipient knows who paid and why. Improving one layer does not erase the others.\n\nYour own node lets you verify history without giving an external server your address list. Network privacy tools can reduce IP exposure, but do not automatically hide amounts or relationships in the public ledger. A fresh receiving address reduces identifier reuse, while combining several UTXOs in one payment can link them again.\n\nPayjoin complicates a familiar analysis heuristic: a transaction's inputs can belong to both sender and receiver. It needs participant support, so check compatibility and possible extra costs first. It reduces information leakage; it is not a certificate of anonymity.\n\nAsk what each participant can observe. List the wallet, its server, network provider and recipient separately. Do not send real funds to an unfamiliar service solely because it promises an “invisible” payment.\n",
+    "uk": "## Де закінчується конфіденційність платежів\n\nКонфіденційність платежів має кілька рівнів. Блокчейн розкриває транзакції; сервер гаманця може бачити запити; одержувач знає, хто заплатив і чому. Поліпшення одного шару не стирає інші.\n\nВаш власний вузол дозволяє перевіряти історію, не надаючи зовнішньому серверу свій список адрес. Інструменти мережевої конфіденційності можуть зменшити доступ до IP, але не приховують автоматично суми чи зв’язки в публічній книзі. Нова адреса отримання зменшує повторне використання ідентифікатора, тоді як поєднання кількох UTXO в одному платежі може зв’язати їх знову.\n\nPayjoin ускладнює звичну евристику аналізу: вхідні дані транзакції можуть належати як відправнику, так і отримувачу. Він потребує підтримки учасників, тому спочатку перевірте сумісність і можливі додаткові витрати. Зменшує витік інформації; це не сертифікат анонімності.\n\nЗапитайте, що може спостерігати кожен учасник. Окремо вкажіть гаманець, його сервер, мережевого постачальника та одержувача. Не відправляйте реальні кошти на незнайомий сервіс лише тому, що він обіцяє «невидимий» платіж.",
+    "kk": "## Төлем құпиялылығы аяқталатын жерде\n\nТөлем құпиялылығы бірнеше қабаттардан тұрады. Блокчейн транзакцияларды көрсетеді; әмиян сервері сұрауларды көре алады; алушы кім және не үшін төлегенін біледі. Бір қабатты жақсарту басқаларды өшірмейді.\n\nСіздің жеке түйініңіз сыртқы серверге мекенжайлар тізімін бермей-ақ тарихты тексеруге мүмкіндік береді. Желілік құпиялылық құралдары IP әсерін азайтуы мүмкін, бірақ жалпы кітаптағы сомаларды немесе қатынастарды автоматты түрде жасырмайды. Жаңа қабылдау мекенжайы идентификаторды қайта пайдалануды азайтады, ал бір төлемге бірнеше UTXO біріктіру оларды қайтадан байланыстыруы мүмкін.\n\nPayjoin таныс эвристикалық талдауды қиындатады: транзакцияның кірістері жіберушіге де, алушыға да тиесілі болуы мүмкін. Оған қатысушылардың қолдауы қажет, сондықтан алдымен үйлесімділікті және ықтимал қосымша шығындарды тексеріңіз. Ақпараттың ағып кетуін азайтады; бұл анонимдік куәлік емес.\n\nӘрбір қатысушы нені байқай алатынын сұраңыз. Әмиянды, оның серверін, желі провайдерін және алушыны бөлек көрсетіңіз. Нақты қаражатты бейтаныс қызметке жібермеңіз, себебі ол «көрінбейтін» төлемді уәде етеді.",
+    "uz": "## Toʻlov maxfiyligi tugaydigan joyda\n\nToʻlov maxfiyligi bir necha qatlamlardan iborat. Blokcheyn tranzaktsiyalarni ochib beradi; hamyon serveri soʻrovlarni koʻrishi mumkin; oluvchi kim va nima uchun toʻlaganligini biladi. Bir qatlamni yaxshilash qolganlarini oʻchirilmaydi.\n\nOʻzingizning tuguningiz tashqi serverga manzillar roʻyxatini bermasdan tarixni tekshirish imkonini beradi. Tarmoq maxfiyligi vositalari IP-ga taʻsir qilishni kamaytirishi mumkin, ammo umumiy hisob kitobidagi miqdorlar yoki munosabatlarni avtomatik ravishda yashirmaydi. Yangi qabul qiluvchi manzil identifikatordan qayta foydalanishni kamaytiradi, shu bilan birga bir toʻlovda bir nechta UTXOlarni birlashtirish ularni qayta bogʻlashi mumkin.\n\nPayjoin tanish evristik tahlilni murakkablashtiradi: tranzaksiya maʻlumotlari ham joʻnatuvchiga, ham qabul qiluvchiga tegishli boʻlishi mumkin. Unga ishtirokchilar yordami kerak, shuning uchun avvalo muvofiqlik va mumkin boʻlgan qoʻshimcha xarajatlarni tekshiring. Bu maʻlumotlarning tarqalishini kamaytiradi; bu anonimlik sertifikati emas.\n\nHar bir ishtirokchi nimani kuzatishi mumkinligini soʻrang. Hamyonni, uning serverini, tarmoq provayderini va oluvchini alohida koʻrsating. Haqiqiy mablagʻlarni notanish xizmatga yubormang, chunki u \"koʻrinmas\" toʻlovni vaʻda qiladi.",
+    "es": "## Donde termina la privacidad de los pagos\n\nLa privacidad de los pagos tiene varias capas. La cadena de bloques expone las transacciones; un servidor de billetera puede ver consultas; el destinatario sabe quién pagó y por qué. Mejorar una capa no borra las demás.\n\nSu propio nodo le permite verificar el historial sin darle a un servidor externo su lista de direcciones. Las herramientas de privacidad de la red pueden reducir la exposición de la propiedad intelectual, pero no ocultan automáticamente cantidades o relaciones en el libro de contabilidad público. Una nueva dirección de recepción reduce la reutilización de identificadores, mientras que la combinación de varios UTXO en un solo pago puede vincularlos nuevamente.\n\nPayjoin complica una heurística de análisis familiar: las entradas de una transacción pueden pertenecer tanto al remitente como al receptor. Necesita el apoyo de los participantes, así que primero verifique la compatibilidad y los posibles costos adicionales. Reduce la fuga de información; no es un certificado de anonimato.\n\nPregunte qué puede observar cada participante. Enumere la billetera, su servidor, proveedor de red y destinatario por separado. No envíe fondos reales a un servicio desconocido únicamente porque promete un pago \"invisible\".",
+    "fr": "## Là où s'arrête la confidentialité des paiements\n\nLa confidentialité des paiements comporte plusieurs niveaux. La blockchain expose les transactions ; un serveur de portefeuille peut voir des requêtes ; le destinataire sait qui a payé et pourquoi. Améliorer une couche n’efface pas les autres.\n\nVotre propre nœud vous permet de vérifier l'historique sans donner votre liste d'adresses à un serveur externe. Les outils de confidentialité du réseau peuvent réduire l’exposition de la propriété intellectuelle, mais ne masquent pas automatiquement les montants ou les relations dans le grand livre public. Une nouvelle adresse de réception réduit la réutilisation des identifiants, tandis que la combinaison de plusieurs UTXO en un seul paiement peut les relier à nouveau.\n\nPayjoin complique une heuristique d'analyse familière : les entrées d'une transaction peuvent appartenir à la fois à l'expéditeur et au destinataire. Il a besoin du soutien des participants, alors vérifiez d'abord la compatibilité et les éventuels coûts supplémentaires. Cela réduit les fuites d’informations ; ce n'est pas un certificat d'anonymat.\n\nDemandez ce que chaque participant peut observer. Répertoriez séparément le portefeuille, son serveur, son fournisseur de réseau et son destinataire. N'envoyez pas de fonds réels à un service inconnu uniquement parce qu'il promet un paiement « invisible ».",
+    "hy": "## Որտեղ ավարտվում է վճարման գաղտնիությունը\n\nՎճարման գաղտնիությունը մի քանի շերտ ունի: Բլոկչեյնը բացահայտում է գործարքները. դրամապանակի սերվերը կարող է տեսնել հարցումներ. ստացողը գիտի, թե ով և ինչու է վճարել: Մեկ շերտի բարելավումը չի ջնջում մյուսները։\n\nՁեր սեփական հանգույցը թույլ է տալիս ստուգել պատմությունը՝ առանց արտաքին սերվերին ձեր հասցեների ցանկը տալու: Ցանցի գաղտնիության գործիքները կարող են նվազեցնել IP-ի բացահայտումը, բայց ինքնաբերաբար չեն թաքցնում գումարները կամ հարաբերությունները հանրային մատյանում: Ստացողի թարմ հասցեն նվազեցնում է նույնացուցիչի կրկնակի օգտագործումը, մինչդեռ մի քանի UTXO-ներ մեկ վճարման մեջ համատեղելը կարող է նորից կապել դրանք։\n\nPayjoin-ը բարդացնում է ծանոթ վերլուծության էվրիստիկա. գործարքի մուտքերը կարող են պատկանել և՛ ուղարկողին, և՛ ստացողին: Այն կարիք ունի մասնակիցների աջակցության, այնպես որ նախ ստուգեք համատեղելիությունը և հնարավոր լրացուցիչ ծախսերը: Այն նվազեցնում է տեղեկատվության արտահոսքը; դա անանունության վկայագիր չէ։\n\nՀարցրեք, թե ինչ կարող է դիտել յուրաքանչյուր մասնակից: Առանձին նշեք դրամապանակը, դրա սերվերը, ցանցի մատակարարը և ստացողը: Մի ուղարկեք իրական միջոցներ անծանոթ ծառայությանը միայն այն պատճառով, որ այն խոստանում է «անտեսանելի» վճարում։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin.org — Protect your privacy",
+        "en": "Bitcoin.org — Protect your privacy",
+        "uk": "Bitcoin.org — Protect your privacy",
+        "kk": "Bitcoin.org — Protect your privacy",
+        "uz": "Bitcoin.org — Protect your privacy",
+        "es": "Bitcoin.org — Protect your privacy",
+        "fr": "Bitcoin.org — Protect your privacy",
+        "hy": "Bitcoin.org — Protect your privacy"
+      },
+      "url": "https://bitcoin.org/en/protect-your-privacy",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 78 — Payjoin",
+        "en": "BIP 78 — Payjoin",
+        "uk": "BIP 78 — Payjoin",
+        "kk": "BIP 78 — Payjoin",
+        "uz": "BIP 78 — Payjoin",
+        "es": "BIP 78 — Payjoin",
+        "fr": "BIP 78 — Payjoin",
+        "hy": "BIP 78 — Payjoin"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0078.mediawiki",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

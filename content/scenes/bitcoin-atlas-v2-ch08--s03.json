@@ -1,0 +1,61 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch08&g=ecosystems&s=3",
+  "ck": "bitcoin-atlas-v2-ch08:s03",
+  "topic_key": "bitcoin-atlas-v2-ch08",
+  "sort": 3,
+  "title": {
+    "ru": "Восстановление после инцидента",
+    "en": "Recovery after an incident",
+    "uk": "Відновлення після інциденту",
+    "kk": "Оқиғадан кейін қалпына келтіру",
+    "uz": "Hodisadan keyin tiklanish",
+    "es": "Recuperación después de un incidente",
+    "fr": "Récupération après un incident",
+    "hy": "Վերականգնում միջադեպից հետո"
+  },
+  "body": {
+    "ru": "## Восстановление после инцидента\n\nДля разбора инцидента важно отделять несколько событий: обнаружение ошибки, остановку операций, исправление кода, восстановление цепочки и восстановление обеспечения. Они не происходят автоматически одновременно.\n\nВ первичном отчёте Blockstream от 23 сентября 2026 года описаны выпуск необеспеченных L-BTC 6 сентября и последующий вывод BTC из резерва. Возврат части средств не отменил ущерб, а возобновление производства блоков само по себе не означало возобновление вывода.\n\nЭтот отчёт фиксирует состояние на дату публикации. Из него нельзя выводить нынешний размер резерва или утверждать, что все ограничения уже сняты. Для такой фразы нужен отдельный датированный первичный источник.\n\nДля пользователя урок практический: проверяйте отдельно состояние сети, доступность выхода и обеспечение своего баланса. Сообщение «сервис снова работает» может отвечать лишь на один из этих вопросов.\n",
+    "en": "## Recovery after an incident\n\nAn incident review must separate discovery, suspension of operations, code remediation, chain recovery and reserve restoration. They do not automatically happen together.\n\nBlockstream's primary report dated September 23, 2026 describes unbacked L-BTC created on September 6 and subsequent withdrawals from the BTC reserve. Returning some funds did not erase the loss, and resuming block production did not itself mean withdrawals had resumed.\n\nThe report describes conditions at publication. It cannot establish the reserve today or prove that every restriction has been lifted; those claims require another dated primary source.\n\nCheck network operation, exit availability and backing separately. An announcement that a service is “working again” may answer only one of these questions.\n",
+    "uk": "## Відновлення після інциденту\n\nПерегляд інциденту повинен розділити виявлення, призупинення операцій, виправлення коду, відновлення ланцюжка та резервне відновлення. Вони не виникають автоматично разом.\n\nОсновний звіт Blockstream від вересня 23 2026 описує незахищений L-BTC, створений у вересні 6, і подальше вилучення з резерву BTC. Повернення частини коштів не стерло втрату, а відновлення виробництва блоків саме по собі не означало відновлення вилучення.\n\nУ звіті описуються умови публікації. Він не може створити резерв сьогодні або довести, що всі обмеження було знято; ці твердження потребують іншого датованого першоджерела.\n\nОкремо перевірте роботу мережі, доступність виходу та резервне забезпечення. Оголошення про те, що служба «знову працює», може відповісти лише на одне з цих запитань.",
+    "kk": "## Оқиғадан кейін қалпына келтіру\n\nОқиғаларды шолу табуды, операцияларды тоқтатуды, кодты түзетуді, тізбекті қалпына келтіруді және резервті қалпына келтіруді бөлуі керек. Олар автоматты түрде бірге болмайды.\n\nBlockstream-тің 2026 жылғы 23 қыркүйектегі негізгі есебінде 6 қыркүйекте жасалған қолдау көрсетілмеген L-BTC және BTC резервінен кейінгі шығулар сипатталған. Кейбір қаражатты қайтару шығынды жоймады, ал блоктық өндірісті қалпына келтірудің өзі ақша алудың қайта басталғанын білдірмейді.\n\nЕсеп жариялау кезіндегі шарттарды сипаттайды. Ол бүгін қорықты құра алмайды немесе барлық шектеулердің жойылғанын дәлелдей алмайды; бұл шағымдар басқа күні көрсетілген негізгі көзді қажет етеді.\n\nЖелі жұмысын, шығудың қолжетімділігін және қолдауды бөлек тексеріңіз. Қызметтің «қайтадан жұмыс істеп жатқаны» туралы хабарландыру осы сұрақтардың біреуіне ғана жауап бере алады.",
+    "uz": "## Hodisadan keyin tiklanish\n\nVoqealarni koʻrib chiqishda aniqlash, operatsiyalarni toʻxtatib turish, kodni tuzatish, zanjirni tiklash va zaxirani tiklashni ajratish kerak. Ular avtomatik ravishda birga sodir boʻlmaydi.\n\nBlockstream-ning 2026-yil 23-sentabrdagi birlamchi hisobotida 6-sentabrda yaratilgan qoʻllab-quvvatlanmaydigan L-BTC va keyinchalik BTC zaxirasidan olib qoʻyilgan mablagʻlar tasvirlangan. Baʻzi mablagʻlarni qaytarish yoʻqotishlarni oʻchira olmadi va blok ishlab chiqarishni qayta boshlashning oʻzi pul olish qayta boshlanganini anglatmaydi.\n\nHisobot nashr qilish shartlarini tavsiflaydi. U bugungi kunda zahirani tashkil eta olmaydi yoki har qanday cheklov olib tashlanganligini isbotlay olmaydi; bu daʻvolar boshqa sanasi koʻrsatilgan asosiy manbani talab qiladi.\n\nTarmoq ishlashini, chiqish mavjudligini va qoʻllab-quvvatlashni alohida tekshiring. Xizmat \"qayta ishlayotgani\" haqidagi eʻlon ushbu savollarning faqat bittasiga javob berishi mumkin.",
+    "es": "## Recuperación después de un incidente\n\nUna revisión de incidentes debe separar el descubrimiento, la suspensión de operaciones, la corrección del código, la recuperación de la cadena y la restauración de la reserva. No suceden automáticamente juntos.\n\nEl informe principal de Blockstream con fecha de septiembre 23, 2026 describe el L-BTC sin respaldo creado en septiembre 6 y los retiros posteriores de la reserva BTC. La devolución de algunos fondos no borró la pérdida, y la reanudación de la producción de bloques no significaba en sí misma que se hubieran reanudado los retiros.\n\nEl informe describe las condiciones en el momento de su publicación. No puede establecer la reserva hoy ni demostrar que se han levantado todas las restricciones; esas afirmaciones requieren otra fuente primaria fechada.\n\nVerifique el funcionamiento de la red, la disponibilidad de salida y el respaldo por separado. Un anuncio de que un servicio está “funcionando nuevamente” puede responder sólo una de estas preguntas.",
+    "fr": "## Récupération après un incident\n\nUn examen des incidents doit séparer la découverte, la suspension des opérations, la correction du code, la récupération de la chaîne et la restauration des réserves. Ils ne se produisent pas automatiquement ensemble.\n\nLe rapport principal de Blockstream daté du 23 septembre 2026 décrit les L-BTC non garantis créés le 6 septembre et les retraits ultérieurs de la réserve BTC. La restitution de certains fonds n’a pas effacé la perte, et la reprise de la production de blocs ne signifiait pas en soi la reprise des retraits.\n\nLe rapport décrit les conditions au moment de la publication. Elle ne peut pas établir la réserve aujourd'hui ni prouver que toutes les restrictions ont été levées ; ces affirmations nécessitent une autre source primaire datée.\n\nVérifiez le fonctionnement du réseau, quittez la disponibilité et sauvegardez séparément. Une annonce indiquant qu'un service « fonctionne à nouveau » ne peut répondre qu'à une seule de ces questions.",
+    "hy": "## Վերականգնում միջադեպից հետո\n\nՄիջադեպի վերանայումը պետք է առանձնացնի հայտնաբերումը, գործողությունների կասեցումը, ծածկագրի վերականգնումը, շղթայի վերականգնումը և պահուստի վերականգնումը: Դրանք ինքնաբերաբար միասին չեն լինում։\n\nBlockstream-ի՝ 2026 թվականի սեպտեմբերի 23-ի սկզբնաղբյուր զեկույցը նկարագրում է սեպտեմբերի 6-ին առանց ապահովման ստեղծված L-BTC-ն և BTC պահուստից հետագա դուրսբերումները։ Միջոցների մի մասի վերադարձը չի վերացրել կորուստը, իսկ բլոկների ստեղծման վերսկսումն ինքնին չի նշանակել դուրսբերումների վերսկսում։\n\nԶեկույցը նկարագրում է հրապարակման պայմանները: Այն չի կարող այսօր արգելոց ստեղծել կամ ապացուցել, որ բոլոր սահմանափակումները հանվել են. այդ պնդումները պահանջում են մեկ այլ թվագրված առաջնային աղբյուր։\n\nՍտուգեք ցանցի աշխատանքը, ելքի առկայությունն ու աջակցությունը առանձին: Հայտարարությունը, որ ծառայությունը «կրկին աշխատում է», կարող է պատասխանել այս հարցերից միայն մեկին։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "en": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "kk": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "uz": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "es": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "fr": "Blockstream — Liquid security incident assessment, 2026-09-23",
+        "hy": "Blockstream — Liquid security incident assessment, 2026-09-23"
+      },
+      "url": "https://blog.blockstream.com/liquid-network-security-incident-assessment",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

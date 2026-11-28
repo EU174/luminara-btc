@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch12:s04",
+  "topic_key": "bitcoin-atlas-v2-ch12",
+  "sort": 4,
+  "title": {
+    "ru": "Состояние каналов и выход",
+    "en": "Channel state and exit",
+    "uk": "Стан каналу та вихід",
+    "kk": "Арна күйі және шығу",
+    "uz": "Kanal holati va chiqish",
+    "es": "Estado del canal y salida",
+    "fr": "État du canal et sortie",
+    "hy": "Ալիքի վիճակը և ելքը"
+  },
+  "body": {
+    "ru": "## Состояние каналов и выход\n\nДля системы с меняющимся состоянием важно знать, какая резервная копия действительно восстанавливает доступ. Правила обычного ончейн-кошелька нельзя автоматически переносить на канал Lightning или иной офчейн-протокол.\n\nИзучите механизм резервирования своей реализации: какие данные сохраняются, что обновляется автоматически и что должен сделать владелец после потери устройства. Не восстанавливайте старое состояние канала по случайной инструкции: последствия зависят от механизма защиты конкретного протокола.\n\nОтдельно узнайте, как отслеживаются сроки и события в основной сети. Фоновая работа приложения, собственный узел и сторонний наблюдатель имеют разные зависимости.\n\nПроверку восстановления проводите в поддерживаемой учебной среде. Для рабочих средств сначала нужны документация и понимание процедуры, а не эксперимент с единственной копией данных.\n",
+    "en": "## Channel state and exit\n\nFor a stateful system, identify which backup actually restores access. On-chain wallet recovery rules do not automatically apply to a Lightning channel or another off-chain protocol.\n\nStudy your implementation's backup mechanism: what is retained, what updates automatically and what the owner must do after device loss. Do not restore stale channel state using a random tutorial; consequences depend on the protocol's protection mechanisms.\n\nSeparately establish how deadlines and base-chain events are monitored. A background app, your node and an external watcher have different dependencies.\n\nPractise recovery in a supported learning environment. Real funds require documented procedures and understanding, not experimentation on the only copy of state.\n",
+    "uk": "## Стан каналу та вихід\n\nДля системи зі збереженням стану визначте, яка резервна копія фактично відновлює доступ. Правила відновлення гаманця в ланцюзі не застосовуються автоматично до каналу Lightning або іншого протоколу поза ланцюгом.\n\nВивчіть механізм резервного копіювання вашої реалізації: що зберігається, що оновлюється автоматично та що має зробити власник після втрати пристрою. Не відновлюйте застарілий стан каналу за допомогою випадкового посібника; наслідки залежать від механізмів захисту протоколу.\n\nОкремо визначте, як відстежуються крайні терміни та події базового ланцюга. Фонова програма, ваш вузол і зовнішній спостерігач мають різні залежності.\n\nПрактикуйте відновлення в підтримуваному навчальному середовищі. Справжні кошти вимагають задокументованих процедур і розуміння, а не експериментування на єдиній копії стану.",
+    "kk": "## Арна күйі және шығу\n\nКүйі бар жүйе үшін қай сақтық көшірме шын мәнінде қол жеткізуді қалпына келтіретінін анықтаңыз. Тізбектегі әмиянды қалпына келтіру ережелері Lightning арнасына немесе басқа тізбектен тыс протоколға автоматты түрде қолданылмайды.\n\nІске асырудың сақтық көшірме жасау механизмін зерттеңіз: не сақталады, не автоматты түрде жаңартылады және құрылғы жоғалғаннан кейін иесі не істеуі керек. Кездейсоқ оқу құралы арқылы ескірген арна күйін қалпына келтірмеңіз; салдары хаттаманың қорғау механизмдеріне байланысты.\n\nМерзімдер мен негізгі тізбек оқиғалары қалай бақыланатынын бөлек белгілеңіз. Фондық қолданба, түйін және сыртқы бақылаушы әртүрлі тәуелділіктерге ие.\n\nҚолдау көрсетілетін оқу ортасында қалпына келтіру жаттығуларын жасаңыз. Нақты қорлар штаттың жалғыз көшірмесіне эксперимент емес, құжатталған процедуралар мен түсінуді талап етеді.",
+    "uz": "## Kanal holati va chiqish\n\nHolatli tizim uchun qaysi zaxira haqiqatda kirishni tiklashini aniqlang. Zanjirdagi hamyonni tiklash qoidalari Lightning kanaliga yoki boshqa zanjirdan tashqari protokolga avtomatik ravishda taalluqli emas.\n\nAmalga oshirishning zaxira mexanizmini oʻrganing: nima saqlanadi, nima avtomatik ravishda yangilanadi va qurilma yoʻqolganidan keyin egasi nima qilishi kerak. Tasodifiy qoʻllanma yordamida eskirgan kanal holatini tiklamang; oqibatlari protokolning himoya mexanizmlariga bogʻliq.\n\nBelgilangan muddatlar va asosiy zanjir voqealari qanday kuzatilishini alohida belgilang. Fon ilovasi, tuguningiz va tashqi kuzatuvchining turli bogʻliqliklari bor.\n\nQoʻllab-quvvatlanadigan oʻquv muhitida tiklanishni mashq qiling. Haqiqiy mablagʻlar davlatning yagona nusxasi boʻyicha tajriba emas, balki hujjatlashtirilgan protseduralar va tushunishni talab qiladi.",
+    "es": "## Estado del canal y salida\n\nPara un sistema con estado, identifique qué copia de seguridad realmente restaura el acceso. Las reglas de recuperación de billeteras en cadena no se aplican automáticamente a un canal Lightning u otro protocolo fuera de la cadena.\n\nEstudie el mecanismo de respaldo de su implementación: qué se conserva, qué se actualiza automáticamente y qué debe hacer el propietario después de la pérdida del dispositivo. No restaure el estado obsoleto del canal mediante un tutorial aleatorio; Las consecuencias dependen de los mecanismos de protección del protocolo.\n\nEstablezca por separado cómo se monitorean los plazos y los eventos de la cadena base. Una aplicación en segundo plano, su nodo y un observador externo tienen diferentes dependencias.\n\nPractique la recuperación en un entorno de aprendizaje apoyado. Los fondos reales requieren comprensión y procedimientos documentados, no experimentación con una única copia del estado.",
+    "fr": "## État du canal et sortie\n\nPour un système avec état, identifiez quelle sauvegarde restaure réellement l'accès. Les règles de récupération de portefeuille en chaîne ne s'appliquent pas automatiquement à un canal Lightning ou à un autre protocole hors chaîne.\n\nÉtudiez le mécanisme de sauvegarde de votre implémentation : ce qui est conservé, ce qui est mis à jour automatiquement et ce que le propriétaire doit faire après la perte de l'appareil. Ne restaurez pas l'état obsolète du canal à l'aide d'un didacticiel aléatoire ; les conséquences dépendent des mécanismes de protection du protocole.\n\nÉtablissez séparément comment les délais et les événements de la chaîne de base sont surveillés. Une application en arrière-plan, votre nœud et un observateur externe ont des dépendances différentes.\n\nPratiquez la récupération dans un environnement d’apprentissage soutenu. Les fonds réels nécessitent des procédures et une compréhension documentées, et non une expérimentation sur la seule copie de l’État.",
+    "hy": "## Ալիքի վիճակը և ելքը\n\nՊետական համակարգի համար նշեք, թե որ պահուստն իրականում վերականգնում է մուտքը: Շղթայական դրամապանակի վերականգնման կանոնները ավտոմատ կերպով չեն կիրառվում Lightning ալիքի կամ այլ շղթայական արձանագրության վրա։\n\nՈւսումնասիրեք ձեր ներդրման պահուստավորման մեխանիզմը. ինչ է պահպանվում, ինչ թարմացվում է ավտոմատ կերպով և ինչ պետք է անի սեփականատերը սարքի կորստից հետո: Մի վերականգնեք հնացած ալիքի վիճակը՝ օգտագործելով պատահական ձեռնարկը. հետևանքները կախված են արձանագրության պաշտպանության մեխանիզմներից։\n\nԱռանձին սահմանեք, թե ինչպես են վերահսկվում ժամկետները և հիմնական շղթայական իրադարձությունները: Ֆոնային հավելվածը, ձեր հանգույցը և արտաքին դիտորդը տարբեր կախվածություններ ունեն։\n\nԿատարեք վերականգնում աջակցվող ուսումնական միջավայրում: Իրական միջոցները պահանջում են փաստաթղթավորված ընթացակարգեր և հասկացողություն, այլ ոչ թե փորձարկումներ պետության միակ օրինակի վրա։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 174 — PSBT",
+        "en": "BIP 174 — PSBT",
+        "uk": "BIP 174 — PSBT",
+        "kk": "BIP 174 — PSBT",
+        "uz": "BIP 174 — PSBT",
+        "es": "BIP 174 — PSBT",
+        "fr": "BIP 174 — PSBT",
+        "hy": "BIP 174 — PSBT"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

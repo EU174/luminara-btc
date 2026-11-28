@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch07&g=ecosystems&s=1",
+  "ck": "bitcoin-atlas-v2-ch07:s01",
+  "topic_key": "bitcoin-atlas-v2-ch07",
+  "sort": 1,
+  "title": {
+    "ru": "Что проверять у второго слоя",
+    "en": "What to check in a second layer",
+    "uk": "Що перевірити на другому шарі",
+    "kk": "Екінші қабатта нені тексеру керек",
+    "uz": "Ikkinchi qatlamda nimani tekshirish kerak",
+    "es": "Qué comprobar en una segunda capa",
+    "fr": "Que vérifier dans une deuxième couche",
+    "hy": "Ինչ ստուգել երկրորդ շերտում"
+  },
+  "body": {
+    "ru": "## Что проверять у второго слоя\n\nПервый Атлас познакомил нас с каналами Lightning и вопросом выхода обратно в Bitcoin. Второй курс подробнее разбирает инфраструктуру, которая пытается сделать платежи удобнее, не лишив владельца контроля над BTC.\n\nНадпись «Bitcoin L2» не описывает единую модель безопасности. В одном случае выход обеспечивают заранее подписанные транзакции и правила Bitcoin, в другом его разрешает оператор или группа подписантов. Привязка цены к BTC тоже не означает, что пользователь держит обычный UTXO под своим ключом.\n\nПоэтому начнём с проверяемого действия: как именно вернуть средства в основную сеть, если сервис перестал отвечать? Найдите документацию, необходимые файлы, ограничения по времени и расходы. Если ответ сводится к обращению в поддержку, это существенное условие хранения, а не мелкая техническая деталь.\n",
+    "en": "## What to check in a second layer\n\nThe first Atlas introduced Lightning channels and the question of returning to Bitcoin. This course examines infrastructure that aims to make payments more usable while preserving control of BTC.\n\n“Bitcoin L2” does not describe a single security model. One design uses pre-signed transactions and Bitcoin rules for exit; another needs an operator or signing group to approve it. A BTC price peg does not mean that the user holds an ordinary UTXO under their own key.\n\nStart with an action you can investigate: how do you return funds to the base chain if the service stops responding? Find the documentation, required files, time constraints and costs. If the answer is to contact support, that is a material custody condition.\n",
+    "uk": "## Що перевірити на другому шарі\n\nПерший Атлас представив канали Lightning і питання повернення до Bitcoin. У цьому курсі розглядається інфраструктура, яка має на меті зробити платежі більш зручними, зберігаючи контроль над BTC.\n\n“Bitcoin L2” не описує одну модель безпеки. Один дизайн використовує попередньо підписані транзакції та правила Bitcoin для виходу; іншому потрібен оператор або група підписів, щоб його затвердити. Цінова прив’язка BTC не означає, що користувач тримає звичайний UTXO під власним ключем.\n\nПочніть із дії, яку ви можете дослідити: як повернути кошти в базовий ланцюг, якщо служба перестає відповідати? Знайдіть документацію, необхідні файли, часові обмеження та витрати. Якщо відповідь полягає в тому, щоб звернутися до служби підтримки, це є матеріальною умовою опіки.",
+    "kk": "## Екінші қабатта нені тексеру керек\n\nБірінші Атлас Lightning арналарын және Bitcoin қайтып оралу мәселесін ұсынды. Бұл курс BTC бақылауын сақтай отырып, төлемдерді тиімдірек етуге бағытталған инфрақұрылымды зерттейді.\n\n“Bitcoin L2” бір ғана қауіпсіздік үлгісін сипаттамайды. Бір дизайн алдын ала қол қойылған транзакцияларды және шығу үшін Bitcoin ережелерін пайдаланады; екіншісіне оны бекіту үшін оператор немесе қол қоюшы топ қажет. BTC баға ілгегі пайдаланушының өз кілтінің астында кәдімгі UTXO ұстайтынын білдірмейді.\n\nТергеуге болатын әрекеттен бастаңыз: егер қызмет жауап беруді тоқтатса, негізгі тізбекке қаражатты қалай қайтаруға болады? Құжаттарды, қажетті файлдарды, уақыт шектеулерін және шығындарды табыңыз. Жауап қолдау қызметіне хабарласу болса, бұл материалдық сақтау шарты.",
+    "uz": "## Ikkinchi qatlamda nimani tekshirish kerak\n\nBirinchi Atlas Lightning kanallarini va Bitcoin ga qaytish masalasini taqdim etdi. Ushbu kurs BTC nazoratini saqlab qolgan holda, toʻlovlarni yanada qulayroq qilishga qaratilgan infratuzilmani oʻrganadi.\n\n“Bitcoin L2” yagona xavfsizlik modelini tavsiflamaydi. Bitta dizaynda oldindan imzolangan tranzaktsiyalar va chiqish uchun Bitcoin qoidalari qoʻllaniladi; boshqasiga uni tasdiqlash uchun operator yoki imzolash guruhi kerak. BTC bahosi foydalanuvchi oʻz kaliti ostida oddiy UTXO ni ushlab turishini anglatmaydi.\n\nSiz tekshirishingiz mumkin boʻlgan amaldan boshlang: agar xizmat javob berishni toʻxtatsa, mablagʻlarni asosiy zanjirga qanday qaytarish kerak? Hujjatlarni, kerakli fayllarni, vaqt cheklovlarini va xarajatlarni toping. Agar javob qoʻllab-quvvatlash xizmatiga murojaat qilish boʻlsa, bu moddiy saqlash shartidir.",
+    "es": "## Qué comprobar en una segunda capa\n\nEl primer Atlas introdujo los canales Lightning y la cuestión de volver a Bitcoin. Este curso examina la infraestructura que tiene como objetivo hacer que los pagos sean más utilizables y al mismo tiempo preservar el control de BTC.\n\n“Bitcoin L2” no describe un único modelo de seguridad. Un diseño utiliza transacciones prefirmadas y reglas Bitcoin para la salida; otro necesita un operador o grupo firmante para aprobarlo. Un precio fijo BTC no significa que el usuario tenga un UTXO normal bajo su propia clave.\n\nComience con una acción que pueda investigar: ¿cómo se devuelven los fondos a la cadena base si el servicio deja de responder? Encuentre la documentación, archivos requeridos, limitaciones de tiempo y costos. Si la respuesta es contactar al soporte, esa es una condición de custodia material.",
+    "fr": "## Que vérifier dans une deuxième couche\n\nLe premier Atlas a introduit les canaux Lightning et la question du retour à Bitcoin. Ce cours examine l'infrastructure qui vise à rendre les paiements plus utilisables tout en préservant le contrôle de BTC.\n\n« Bitcoin L2 » ne décrit pas un seul modèle de sécurité. Une conception utilise des transactions pré-signées et des règles Bitcoin pour la sortie ; un autre a besoin d’un opérateur ou d’un groupe de signatures pour l’approuver. Un prix fixe BTC ne signifie pas que l'utilisateur détient un UTXO ordinaire sous sa propre clé.\n\nCommencez par une action sur laquelle vous pouvez enquêter : comment restituer les fonds à la chaîne de base si le service ne répond plus ? Trouvez la documentation, les fichiers requis, les contraintes de temps et les coûts. Si la réponse est de contacter l’assistance, il s’agit d’une condition de garde importante.",
+    "hy": "## Ինչ ստուգել երկրորդ շերտում\n\nԱռաջին Atlas-ը ներկայացրեց Lightning ալիքները և Bitcoin վերադառնալու հարցը: Այս դասընթացը ուսումնասիրում է ենթակառուցվածքը, որը նպատակ ունի վճարումները դարձնել ավելի օգտագործելի` միաժամանակ պահպանելով BTC-ի վերահսկողությունը։\n\n«Bitcoin L2»-ը չի նկարագրում անվտանգության մեկ մոդել: Մեկ դիզայնը օգտագործում է նախապես ստորագրված գործարքներ և Bitcoin կանոններ ելքի համար. մյուսին անհրաժեշտ է օպերատոր կամ ստորագրող խումբ՝ այն հաստատելու համար: BTC գինը չի նշանակում, որ օգտագործողը սովորական UTXO է պահում իր բանալու տակ։\n\nՍկսեք մի գործողությունից, որը կարող եք ուսումնասիրել. ինչպե՞ս եք վերադարձնում միջոցները հիմնական շղթային, եթե ծառայությունը դադարում է արձագանքել: Գտեք փաստաթղթերը, պահանջվող ֆայլերը, ժամանակի սահմանափակումները և ծախսերը: Եթե պատասխանն է կապ հաստատել աջակցության հետ, ապա դա նյութական խնամակալության պայման է։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Sidechains",
+        "en": "Bitcoin Optech — Sidechains",
+        "uk": "Bitcoin Optech — Sidechains",
+        "kk": "Bitcoin Optech — Sidechains",
+        "uz": "Bitcoin Optech — Sidechains",
+        "es": "Bitcoin Optech — Sidechains",
+        "fr": "Bitcoin Optech — Sidechains",
+        "hy": "Bitcoin Optech — Sidechains"
+      },
+      "url": "https://bitcoinops.org/en/topics/sidechains/",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Optech — Ark protocol",
+        "en": "Bitcoin Optech — Ark protocol",
+        "uk": "Bitcoin Optech — Ark protocol",
+        "kk": "Bitcoin Optech — Ark protocol",
+        "uz": "Bitcoin Optech — Ark protocol",
+        "es": "Bitcoin Optech — Ark protocol",
+        "fr": "Bitcoin Optech — Ark protocol",
+        "hy": "Bitcoin Optech — Ark protocol"
+      },
+      "url": "https://bitcoinops.org/en/topics/ark/",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

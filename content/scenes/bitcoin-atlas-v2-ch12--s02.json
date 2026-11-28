@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch12&g=ecosystems&s=2",
+  "ck": "bitcoin-atlas-v2-ch12:s02",
+  "topic_key": "bitcoin-atlas-v2-ch12",
+  "sort": 2,
+  "title": {
+    "ru": "Свой узел и чужой сервер",
+    "en": "Your node and an external server",
+    "uk": "Ваш вузол і зовнішній сервер",
+    "kk": "Сіздің түйініңіз және сыртқы сервер",
+    "uz": "Sizning tuguningiz va tashqi serveringiz",
+    "es": "Tu nodo y un servidor externo",
+    "fr": "Votre nœud et un serveur externe",
+    "hy": "Ձեր հանգույցը և արտաքին սերվերը"
+  },
+  "body": {
+    "ru": "## Свой узел и чужой сервер\n\nПолный узел проверяет блоки по выбранным правилам и позволяет получать сведения о сети без полного доверия к ответу чужого сервера. Это инструмент проверки, а не голос, автоматически меняющий правила для остальных участников.\n\nЕсли кошелёк обращается к внешнему серверу, выясните, какие адреса и запросы ему передаются. Связать кошелёк со своим узлом полезно только при корректной настройке: интерфейс должен действительно использовать этот источник.\n\nНе открывайте управляющий интерфейс узла всему интернету ради удобства подключения. Разделяйте разрешения чтения и управления, сохраняйте учётные данные в предназначенном для них месте и проверяйте инструкции именно для своей версии.\n\nУчебная задача: определить, откуда ваш кошелёк получил высоту блока, и сравнить её с независимо проверенным источником.\n",
+    "en": "## Your node and an external server\n\nA full node validates blocks under its chosen rules and provides network information without wholly trusting an external server's answer. It is a verification tool, not a vote that automatically changes other participants' rules.\n\nIf a wallet queries an external server, establish which addresses and queries it receives. Connecting a wallet to your node only helps when correctly configured: the interface must actually use that source.\n\nDo not expose a node's management interface to the internet for convenience. Separate read and administrative permissions, store credentials appropriately and follow instructions for the version you run.\n\nIdentify where your wallet obtained its block height and compare it with an independently verified source.\n",
+    "uk": "## Ваш вузол і зовнішній сервер\n\nПовний вузол перевіряє блоки відповідно до вибраних ним правил і надає інформацію про мережу, не довіряючи повністю відповіді зовнішнього сервера. Це інструмент перевірки, а не голосування, яке автоматично змінює правила інших учасників.\n\nЯкщо гаманець запитує зовнішній сервер, визначте, які адреси та запити він отримує. Підключення гаманця до вашого вузла допомагає, лише якщо його правильно налаштовано: інтерфейс має фактично використовувати це джерело.\n\nНе надавайте доступ до інтерфейсу керування вузлом Інтернету для зручності. Розділіть дозволи на читання та адміністративні дозволи, належним чином зберігайте облікові дані та дотримуйтесь інструкцій для версії, яку ви запускаєте.\n\nВизначте, звідки ваш гаманець отримав висоту блоку, і порівняйте це з незалежно перевіреним джерелом.",
+    "kk": "## Сіздің түйініңіз және сыртқы сервер\n\nТолық түйін таңдалған ережелер бойынша блоктарды тексереді және сыртқы сервердің жауабына толық сенбестен желі ақпаратын береді. Бұл басқа қатысушылардың ережелерін автоматты түрде өзгертетін дауыс беру емес, тексеру құралы.\n\nЕгер әмиян сыртқы серверге сұрау салса, ол қандай мекенжайлар мен сұрауларды алатынын анықтаңыз. Әмиянды түйінге қосу дұрыс конфигурацияланғанда ғана көмектеседі: интерфейс шын мәнінде сол көзді пайдалануы керек.\n\nЫңғайлы болу үшін түйіннің басқару интерфейсін интернетке көрсетпеңіз. Оқу және әкімшілік рұқсаттарды бөліп, тіркелгі деректерін тиісті түрде сақтаңыз және іске қосылған нұсқаға арналған нұсқауларды орындаңыз.\n\nӘмияныңыз блок биіктігін қайдан алғанын анықтаңыз және оны тәуелсіз расталған дереккөзбен салыстырыңыз.",
+    "uz": "## Sizning tuguningiz va tashqi serveringiz\n\nToʻliq tugun oʻzi tanlagan qoidalar boʻyicha bloklarni tasdiqlaydi va tashqi server javobiga toʻliq ishonmasdan tarmoq maʻlumotlarini taqdim etadi. Bu boshqa ishtirokchilar qoidalarini avtomatik ravishda oʻzgartiradigan ovoz berish emas, balki tasdiqlash vositasidir.\n\nAgar hamyon tashqi serverga soʻrov yuborsa, u qaysi manzillar va soʻrovlarni qabul qilishini belgilang. Hamyonni tuguningizga ulash faqat toʻgʻri sozlanganda yordam beradi: interfeys aslida ushbu manbadan foydalanishi kerak.\n\nQulaylik uchun tugunni boshqarish interfeysini internetga chiqarmang. Oʻqish va maʻmuriy ruxsatlarni ajrating, hisobga olish maʻlumotlarini toʻgʻri saqlang va siz ishlaydigan versiya uchun koʻrsatmalarga rioya qiling.\n\nHamyoningiz blok balandligini qayerdan olganini aniqlang va uni mustaqil ravishda tasdiqlangan manba bilan solishtiring.",
+    "es": "## Tu nodo y un servidor externo\n\nUn nodo completo valida bloques según las reglas elegidas y proporciona información de red sin confiar completamente en la respuesta de un servidor externo. Es una herramienta de verificación, no un voto que cambia automáticamente las reglas de otros participantes.\n\nSi una billetera consulta a un servidor externo, establezca qué direcciones y consultas recibe. Conectar una billetera a su nodo solo ayuda cuando está configurado correctamente: la interfaz debe usar esa fuente.\n\nNo exponga la interfaz de administración de un nodo a Internet por conveniencia. Separe los permisos administrativos y de lectura, almacene las credenciales de forma adecuada y siga las instrucciones para la versión que ejecute.\n\nIdentifique de dónde obtuvo su billetera la altura del bloque y compárelo con una fuente verificada de forma independiente.",
+    "fr": "## Votre nœud et un serveur externe\n\nUn nœud complet valide les blocs selon les règles choisies et fournit des informations sur le réseau sans faire entièrement confiance à la réponse d'un serveur externe. Il s'agit d'un outil de vérification, pas d'un vote qui modifie automatiquement les règles des autres participants.\n\nSi un portefeuille interroge un serveur externe, déterminez les adresses et les requêtes qu'il reçoit. Connecter un portefeuille à votre nœud n'est utile que s'il est correctement configuré : l'interface doit réellement utiliser cette source.\n\nN'exposez pas l'interface de gestion d'un nœud à Internet pour des raisons de commodité. Séparez les autorisations de lecture et d'administration, stockez les informations d'identification de manière appropriée et suivez les instructions correspondant à la version que vous exécutez.\n\nIdentifiez où votre portefeuille a obtenu sa hauteur de bloc et comparez-le avec une source vérifiée de manière indépendante.",
+    "hy": "## Ձեր հանգույցը և արտաքին սերվերը\n\nԱմբողջական հանգույցը վավերացնում է բլոկները՝ համաձայն իր ընտրած կանոնների և տրամադրում է ցանցի տեղեկատվություն՝ ամբողջությամբ չվստահելով արտաքին սերվերի պատասխանին: Դա ստուգման գործիք է, այլ ոչ թե քվեարկություն, որն ավտոմատ կերպով փոխում է այլ մասնակիցների կանոնները։\n\nԵթե դրամապանակը հարցում է անում արտաքին սերվերի վրա, որոշեք, թե որ հասցեներն ու հարցումներն է այն ստանում: Դրամապանակը ձեր հանգույցին միացնելն օգնում է միայն այն դեպքում, երբ այն ճիշտ կազմաձևված է. ինտերֆեյսը իրականում պետք է օգտագործի այդ աղբյուրը։\n\nՀարմարության համար մի բացահայտեք հանգույցի կառավարման միջերեսը ինտերնետին: Առանձնացրեք ընթերցման և ադմինիստրատիվ թույլտվությունները, համապատասխան կերպով պահեք հավատարմագրերը և հետևեք ձեր գործած տարբերակի հրահանգներին։\n\nԲացահայտեք, թե որտեղից է ձեր դրամապանակը ստացել իր բլոկի բարձրությունը և համեմատեք այն անկախ ստուգված աղբյուրի հետ։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "BIP 174 — PSBT",
+        "en": "BIP 174 — PSBT",
+        "uk": "BIP 174 — PSBT",
+        "kk": "BIP 174 — PSBT",
+        "uz": "BIP 174 — PSBT",
+        "es": "BIP 174 — PSBT",
+        "fr": "BIP 174 — PSBT",
+        "hy": "BIP 174 — PSBT"
+      },
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Lightning BOLTs — Introduction",
+        "en": "Lightning BOLTs — Introduction",
+        "uk": "Lightning BOLTs — Introduction",
+        "kk": "Lightning BOLTs — Introduction",
+        "uz": "Lightning BOLTs — Introduction",
+        "es": "Lightning BOLTs — Introduction",
+        "fr": "Lightning BOLTs — Introduction",
+        "hy": "Lightning BOLTs — Introduction"
+      },
+      "url": "https://github.com/lightning/bolts/blob/master/00-introduction.md",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}

@@ -1,0 +1,75 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "licenseScope": "Luminara-owned contributions; third-party references retain their own rights",
+  "canonicalUrl": "https://luminarabtc.academy/atlas#/research?t=bitcoin-atlas-v2-ch11&g=ecosystems&s=4",
+  "ck": "bitcoin-atlas-v2-ch11:s04",
+  "topic_key": "bitcoin-atlas-v2-ch11",
+  "sort": 4,
+  "title": {
+    "ru": "Цена, майнинг и правила сети",
+    "en": "Price, mining and network rules",
+    "uk": "Правила ціни, майнінгу та мережі",
+    "kk": "Баға, өндіру және желі ережелері",
+    "uz": "Narx, qazib olish va tarmoq qoidalari",
+    "es": "Precio, minería y reglas de red.",
+    "fr": "Règles de prix, de minage et de réseau",
+    "hy": "Գինը, հանքարդյունաբերությունը և ցանցի կանոնները"
+  },
+  "body": {
+    "ru": "## Цена, майнинг и правила сети\n\nРынок влияет на доход майнеров, но не переписывает правила проверки блока. Узел по-прежнему проверяет допустимость транзакций и доказательство работы. Рост вычислительной мощности не разрешает выпуск монет сверх действующих правил.\n\nЕсли часть оборудования отключается, время между блоками может измениться до очередного пересчёта сложности. Поэтому выражение «раз в десять минут» обозначает целевой средний темп, а не расписание и не обещание немедленного подтверждения.\n\nТехнические обновления тоже нужно читать отдельно от рыночных заголовков. Новая политика ретрансляции, новая версия кошелька и изменение консенсуса — разные события.\n\nДля собственного плана полезнее знать, как проверить подтверждение и комиссию, чем принимать каждое движение цены за доказательство успеха или провала протокола.\n",
+    "en": "## Price, mining and network rules\n\nMarkets affect mining revenue but do not rewrite block-validation rules. A node still checks transaction validity and proof of work. More computing power does not permit issuance beyond the rules.\n\nIf equipment goes offline, block intervals can change before the next difficulty adjustment. “Every ten minutes” is a target average, not a timetable or a promise of immediate confirmation.\n\nRead technical changes separately from market headlines. Relay policy, a wallet release and a consensus change are different events.\n\nFor your own planning, knowing how to verify confirmation and fees is more useful than treating each price move as proof that the protocol has succeeded or failed.\n",
+    "uk": "## Правила ціни, майнінгу та мережі\n\nРинки впливають на дохід від майнінгу, але не переписують правила перевірки блоків. Вузол усе ще перевіряє дійсність транзакції та підтвердження роботи. Більша обчислювальна потужність не дозволяє видавати поза правилами.\n\nЯкщо обладнання вимикається, інтервали блоків можуть змінитися до наступного налаштування складності. «Кожні десять хвилин» — це цільове середнє значення, а не розклад чи обіцянка негайного підтвердження.\n\nЧитайте технічні зміни окремо від ринкових заголовків. Політика ретрансляції, випуск гаманця та консенсусна зміна — це різні події.\n\nДля вашого власного планування знання про те, як перевірити підтвердження та комісії, є більш корисним, ніж розглядати кожну цінову зміну як доказ того, що протокол був успішним або невдалим.",
+    "kk": "## Баға, өндіру және желі ережелері\n\nНарықтар тау-кен өндіру кірісіне әсер етеді, бірақ блокты тексеру ережелерін қайта жазбайды. Түйін әлі де транзакцияның жарамдылығын және жұмыс дәлелін тексереді. Көбірек есептеу қуаты ережелерден тыс шығаруға мүмкіндік бермейді.\n\nЖабдық желіден тыс болса, блок аралықтары келесі қиындықты реттеуге дейін өзгеруі мүмкін. «Әрбір он минут» - бұл кесте немесе дереу растау уәдесі емес, мақсатты орташа көрсеткіш.\n\nТехникалық өзгерістерді нарық тақырыптарынан бөлек оқыңыз. Реле саясаты, әмиянды шығару және консенсусты өзгерту - әртүрлі оқиғалар.\n\nӨзіңіздің жеке жоспарлауыңыз үшін растауды және алымдарды қалай тексеру керектігін білу бағаның әр қозғалысын хаттаманың сәтті немесе сәтсіз аяқталуының дәлелі ретінде қарастырғаннан гөрі пайдалырақ.",
+    "uz": "## Narx, qazib olish va tarmoq qoidalari\n\nBozorlar togʻ-kon daromadlariga taʻsir qiladi, lekin bloklarni tekshirish qoidalarini qayta yozmaydi. Tugun hali ham tranzaktsiyaning haqiqiyligini va ishning isbotini tekshiradi. Koʻproq hisoblash kuchi qoidalardan tashqari chiqarishga ruxsat bermaydi.\n\nAgar uskuna oflayn rejimga oʻtsa, bloklar oraligʻi keyingi qiyinchilikni sozlashdan oldin oʻzgarishi mumkin. \"Har oʻn daqiqada\" - bu vaqt jadvali yoki darhol tasdiqlash vaʻdasi emas, balki maqsadli oʻrtacha koʻrsatkich.\n\nTexnik oʻzgarishlarni bozor sarlavhalaridan alohida oʻqing. Oʻtkazish siyosati, hamyonni chiqarish va konsensus oʻzgarishi turli xil hodisalardir.\n\nOʻzingizning rejalashtirishingiz uchun tasdiqlash va toʻlovlarni qanday tekshirishni bilish har bir narx oʻzgarishini protokol muvaffaqiyatli yoki muvaffaqiyatsiz boʻlganligining isboti sifatida koʻrib chiqishdan koʻra foydaliroqdir.",
+    "es": "## Precio, minería y reglas de red.\n\nLos mercados afectan los ingresos mineros pero no reescriben las reglas de validación de bloques. Un nodo aún verifica la validez de la transacción y la prueba de trabajo. Una mayor potencia informática no permite emitir más allá de las reglas.\n\nSi el equipo se desconecta, los intervalos de bloqueo pueden cambiar antes del siguiente ajuste de dificultad. “Cada diez minutos” es un promedio objetivo, no un cronograma ni una promesa de confirmación inmediata.\n\nLea los cambios técnicos por separado de los titulares del mercado. La política de retransmisión, la liberación de la billetera y un cambio de consenso son eventos diferentes.\n\nPara su propia planificación, saber cómo verificar la confirmación y las tarifas es más útil que tratar cada movimiento de precio como prueba de que el protocolo ha tenido éxito o ha fracasado.",
+    "fr": "## Règles de prix, de minage et de réseau\n\nLes marchés affectent les revenus miniers mais ne réécrivent pas les règles de validation des blocs. Un nœud vérifie toujours la validité de la transaction et la preuve de travail. Une plus grande puissance de calcul ne permet pas d'émettre au-delà des règles.\n\nSi l'équipement se déconnecte, les intervalles de blocage peuvent changer avant le prochain ajustement de difficulté. « Toutes les dix minutes » est un objectif moyen, et non un calendrier ou une promesse de confirmation immédiate.\n\nLisez les modifications techniques séparément des gros titres du marché. La politique de relais, la publication d'un portefeuille et un changement de consensus sont des événements différents.\n\nPour votre propre planification, savoir comment vérifier la confirmation et les frais est plus utile que de traiter chaque mouvement de prix comme une preuve que le protocole a réussi ou échoué.",
+    "hy": "## Գինը, հանքարդյունաբերությունը և ցանցի կանոնները\n\nՇուկաները ազդում են հանքարդյունաբերության եկամուտների վրա, բայց չեն վերաշարադրում բլոկի վավերացման կանոնները: Հանգույցը դեռ ստուգում է գործարքի վավերականությունը և աշխատանքի ապացույցը: Ավելի շատ հաշվողական հզորություն թույլ չի տալիս թողարկել կանոններից դուրս։\n\nԵթե սարքավորումն անցանց է, արգելափակման միջակայքերը կարող են փոխվել մինչև հաջորդ դժվարության ճշգրտումը: «Ամեն տասը րոպեն» թիրախային միջին ցուցանիշ է, այլ ոչ թե ժամանակացույց կամ անհապաղ հաստատման խոստում։\n\nԿարդացեք տեխնիկական փոփոխությունները շուկայի վերնագրերից առանձին: Ռելեի քաղաքականությունը, դրամապանակի թողարկումը և կոնսենսուսի փոփոխությունը տարբեր իրադարձություններ են։\n\nՁեր սեփական պլանավորման համար իմանալը, թե ինչպես ստուգել հաստատումը և վճարները, ավելի օգտակար է, քան յուրաքանչյուր գնի տեղափոխումը որպես ապացույց, որ արձանագրությունը հաջողվել է կամ ձախողվել։"
+  },
+  "insight": {},
+  "sources": [
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Mining",
+        "en": "Bitcoin Developer Guide — Mining",
+        "uk": "Bitcoin Developer Guide — Mining",
+        "kk": "Bitcoin Developer Guide — Mining",
+        "uz": "Bitcoin Developer Guide — Mining",
+        "es": "Bitcoin Developer Guide — Mining",
+        "fr": "Bitcoin Developer Guide — Mining",
+        "hy": "Bitcoin Developer Guide — Mining"
+      },
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin Developer Guide — Operating modes",
+        "en": "Bitcoin Developer Guide — Operating modes",
+        "uk": "Bitcoin Developer Guide — Operating modes",
+        "kk": "Bitcoin Developer Guide — Operating modes",
+        "uz": "Bitcoin Developer Guide — Operating modes",
+        "es": "Bitcoin Developer Guide — Operating modes",
+        "fr": "Bitcoin Developer Guide — Operating modes",
+        "hy": "Bitcoin Developer Guide — Operating modes"
+      },
+      "url": "https://developer.bitcoin.org/devguide/operating_modes.html",
+      "linkType": "direct"
+    },
+    {
+      "title": {
+        "ru": "Bitcoin.org — Securing your wallet",
+        "en": "Bitcoin.org — Securing your wallet",
+        "uk": "Bitcoin.org — Securing your wallet",
+        "kk": "Bitcoin.org — Securing your wallet",
+        "uz": "Bitcoin.org — Securing your wallet",
+        "es": "Bitcoin.org — Securing your wallet",
+        "fr": "Bitcoin.org — Securing your wallet",
+        "hy": "Bitcoin.org — Securing your wallet"
+      },
+      "url": "https://bitcoin.org/en/secure-your-wallet",
+      "linkType": "direct"
+    }
+  ],
+  "terms": null,
+  "tags": null
+}
